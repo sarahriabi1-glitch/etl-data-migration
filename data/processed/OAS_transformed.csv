@@ -1,0 +1,2721 @@
+reporting_month,province_territory,age_group,gender,OAS_beneficiary_count,GIS_beneficiary_count,OAS_payment_amount,GIS_payment_amount
+2025-04-01,Newfoundland and Labrador,65 - 74,Woman,39450,15670,28674000,8240000
+2025-04-01,Newfoundland and Labrador,65 - 74,Man,36970,13230,26932000,6742000
+2025-04-01,Newfoundland and Labrador,65 - 74,Unknown / Other,0,0,0,0
+2025-04-01,Newfoundland and Labrador,75+,Woman,30940,18220,24720000,9924000
+2025-04-01,Newfoundland and Labrador,75+,Man,25220,12510,20159000,5576000
+2025-04-01,Newfoundland and Labrador,75+,Unknown / Other,0,0,0,0
+2025-04-01,Newfoundland and Labrador,Unknown,Woman,0,0,0,0
+2025-04-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2025-04-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2025-04-01,Prince Edward Island,65 - 74,Woman,10410,3030,7526000,1521000
+2025-04-01,Prince Edward Island,65 - 74,Man,9310,2490,6751000,1226000
+2025-04-01,Prince Edward Island,65 - 74,Unknown / Other,0,0,0,0
+2025-04-01,Prince Edward Island,75+,Woman,8950,4140,7101000,2137000
+2025-04-01,Prince Edward Island,75+,Man,6960,2470,5531000,1078000
+2025-04-01,Prince Edward Island,75+,Unknown / Other,0,0,0,0
+2025-04-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2025-04-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2025-04-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2025-04-01,Nova Scotia,65 - 74,Woman,66990,21940,48414000,11306000
+2025-04-01,Nova Scotia,65 - 74,Man,60350,18850,43693000,9612000
+2025-04-01,Nova Scotia,65 - 74,Unknown / Other,0,0,0,0
+2025-04-01,Nova Scotia,75+,Woman,57610,24940,45692000,12421000
+2025-04-01,Nova Scotia,75+,Man,45080,15550,35743000,6357000
+2025-04-01,Nova Scotia,75+,Unknown / Other,0,0,0,0
+2025-04-01,Nova Scotia,Unknown,Woman,0,0,0,0
+2025-04-01,Nova Scotia,Unknown,Man,0,0,0,0
+2025-04-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2025-04-01,New Brunswick,65 - 74,Woman,55570,20740,40230000,10897000
+2025-04-01,New Brunswick,65 - 74,Man,51560,17690,37410000,9203000
+2025-04-01,New Brunswick,65 - 74,Unknown / Other,10,0,2000,0
+2025-04-01,New Brunswick,75+,Woman,46290,23670,36793000,12519000
+2025-04-01,New Brunswick,75+,Man,37370,15740,29737000,6886000
+2025-04-01,New Brunswick,75+,Unknown / Other,0,0,0,0
+2025-04-01,New Brunswick,Unknown,Woman,0,0,0,0
+2025-04-01,New Brunswick,Unknown,Man,0,0,0,0
+2025-04-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2025-04-01,Quebec,65 - 74,Woman,515200,185540,368158000,104641000
+2025-04-01,Quebec,65 - 74,Man,477120,163400,342268000,90561000
+2025-04-01,Quebec,65 - 74,Unknown / Other,20,10,15000,1000
+2025-04-01,Quebec,75+,Woman,482680,238660,376913000,136748000
+2025-04-01,Quebec,75+,Man,372740,146300,292170000,68575000
+2025-04-01,Quebec,75+,Unknown / Other,0,0,0,0
+2025-04-01,Quebec,Unknown,Woman,0,0,0,0
+2025-04-01,Quebec,Unknown,Man,10,0,8000,0
+2025-04-01,Quebec,Unknown,Unknown / Other,0,0,0,0
+2025-04-01,Ontario,65 - 74,Woman,765780,245960,518741000,163325000
+2025-04-01,Ontario,65 - 74,Man,681500,212930,462960000,138067000
+2025-04-01,Ontario,65 - 74,Unknown / Other,100,40,61000,28000
+2025-04-01,Ontario,75+,Woman,730890,274400,533386000,197271000
+2025-04-01,Ontario,75+,Man,562380,165680,415018000,103864000
+2025-04-01,Ontario,75+,Unknown / Other,30,10,21000,9000
+2025-04-01,Ontario,Unknown,Woman,30,10,21000,9000
+2025-04-01,Ontario,Unknown,Man,50,20,42000,14000
+2025-04-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2025-04-01,Manitoba,65 - 74,Woman,68100,18870,48236000,10483000
+2025-04-01,Manitoba,65 - 74,Man,62490,17000,44334000,9465000
+2025-04-01,Manitoba,65 - 74,Unknown / Other,0,0,0,0
+2025-04-01,Manitoba,75+,Woman,61450,23750,47783000,12546000
+2025-04-01,Manitoba,75+,Man,46000,13330,35961000,6153000
+2025-04-01,Manitoba,75+,Unknown / Other,10,0,2000,0
+2025-04-01,Manitoba,Unknown,Woman,0,0,0,0
+2025-04-01,Manitoba,Unknown,Man,10,10,4000,1000
+2025-04-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2025-04-01,Saskatchewan,65 - 74,Woman,58800,14830,42472000,8244000
+2025-04-01,Saskatchewan,65 - 74,Man,56060,13990,40677000,7850000
+2025-04-01,Saskatchewan,65 - 74,Unknown / Other,20,10,8000,4000
+2025-04-01,Saskatchewan,75+,Woman,50820,19670,40253000,9961000
+2025-04-01,Saskatchewan,75+,Man,39460,11700,31361000,5337000
+2025-04-01,Saskatchewan,75+,Unknown / Other,10,0,2000,0
+2025-04-01,Saskatchewan,Unknown,Woman,10,0,2000,0
+2025-04-01,Saskatchewan,Unknown,Man,10,0,2000,0
+2025-04-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2025-04-01,Alberta,65 - 74,Woman,200390,57930,139537000,34479000
+2025-04-01,Alberta,65 - 74,Man,189310,51050,132854000,29660000
+2025-04-01,Alberta,65 - 74,Unknown / Other,30,10,22000,7000
+2025-04-01,Alberta,75+,Woman,162720,63020,122462000,39537000
+2025-04-01,Alberta,75+,Man,129840,38870,98668000,21129000
+2025-04-01,Alberta,75+,Unknown / Other,10,0,3000,0
+2025-04-01,Alberta,Unknown,Woman,0,0,0,0
+2025-04-01,Alberta,Unknown,Man,20,10,14000,2000
+2025-04-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2025-04-01,British Columbia,65 - 74,Woman,287400,91650,194576000,58993000
+2025-04-01,British Columbia,65 - 74,Man,256470,79510,175660000,49877000
+2025-04-01,British Columbia,65 - 74,Unknown / Other,20,0,18000,0
+2025-04-01,British Columbia,75+,Woman,268240,102550,194887000,72367000
+2025-04-01,British Columbia,75+,Man,219280,67840,161124000,42956000
+2025-04-01,British Columbia,75+,Unknown / Other,10,0,8000,0
+2025-04-01,British Columbia,Unknown,Woman,20,10,15000,7000
+2025-04-01,British Columbia,Unknown,Man,20,10,11000,3000
+2025-04-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2025-04-01,Yukon,65 - 74,Woman,1970,410,1427000,230000
+2025-04-01,Yukon,65 - 74,Man,2080,520,1506000,327000
+2025-04-01,Yukon,65 - 74,Unknown / Other,0,0,0,0
+2025-04-01,Yukon,75+,Woman,1180,390,925000,202000
+2025-04-01,Yukon,75+,Man,1270,360,1005000,179000
+2025-04-01,Yukon,75+,Unknown / Other,0,0,0,0
+2025-04-01,Yukon,Unknown,Woman,0,0,0,0
+2025-04-01,Yukon,Unknown,Man,0,0,0,0
+2025-04-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2025-04-01,Northwest Territories,65 - 74,Woman,1330,370,958000,228000
+2025-04-01,Northwest Territories,65 - 74,Man,1540,440,1114000,294000
+2025-04-01,Northwest Territories,65 - 74,Unknown / Other,0,0,0,0
+2025-04-01,Northwest Territories,75+,Woman,780,330,614000,226000
+2025-04-01,Northwest Territories,75+,Man,780,310,622000,187000
+2025-04-01,Northwest Territories,75+,Unknown / Other,0,0,0,0
+2025-04-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2025-04-01,Northwest Territories,Unknown,Man,0,0,0,0
+2025-04-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2025-04-01,Nunavut,65 - 74,Woman,590,190,426000,103000
+2025-04-01,Nunavut,65 - 74,Man,680,210,491000,126000
+2025-04-01,Nunavut,65 - 74,Unknown / Other,0,0,0,0
+2025-04-01,Nunavut,75+,Woman,310,150,253000,95000
+2025-04-01,Nunavut,75+,Man,310,100,246000,49000
+2025-04-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2025-04-01,Nunavut,Unknown,Woman,0,0,0,0
+2025-04-01,Nunavut,Unknown,Man,0,0,0,0
+2025-04-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2025-04-01,Outside Canada,65 - 74,Woman,26340,60,10365000,44000
+2025-04-01,Outside Canada,65 - 74,Man,25140,80,10518000,49000
+2025-04-01,Outside Canada,65 - 74,Unknown / Other,10,0,1000,0
+2025-04-01,Outside Canada,75+,Woman,49710,120,18604000,111000
+2025-04-01,Outside Canada,75+,Man,50310,50,18896000,49000
+2025-04-01,Outside Canada,75+,Unknown / Other,0,0,0,0
+2025-04-01,Outside Canada,Unknown,Woman,10,0,2000,0
+2025-04-01,Outside Canada,Unknown,Man,10,0,2000,0
+2025-04-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2025-04-01,Unknown Residence,65 - 74,Woman,4690,3810,3352000,3449000
+2025-04-01,Unknown Residence,65 - 74,Man,5700,4710,4064000,4151000
+2025-04-01,Unknown Residence,65 - 74,Unknown / Other,0,0,0,0
+2025-04-01,Unknown Residence,75+,Woman,8330,6020,6419000,4637000
+2025-04-01,Unknown Residence,75+,Man,5080,3700,3942000,2811000
+2025-04-01,Unknown Residence,75+,Unknown / Other,0,0,0,0
+2025-04-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2025-04-01,Unknown Residence,Unknown,Man,0,0,0,0
+2025-04-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2025-04-01,Total,,,7522820,2571860,5391645000,1555397000
+2025-05-01,Newfoundland and Labrador,65 - 74,Woman,39460,15570,28689000,8186000
+2025-05-01,Newfoundland and Labrador,65 - 74,Man,36980,13140,26939000,6695000
+2025-05-01,Newfoundland and Labrador,65 - 74,Unknown / Other,10,10,6000,2000
+2025-05-01,Newfoundland and Labrador,75+,Woman,30970,18180,24750000,9891000
+2025-05-01,Newfoundland and Labrador,75+,Man,25260,12490,20193000,5580000
+2025-05-01,Newfoundland and Labrador,75+,Unknown / Other,0,0,0,0
+2025-05-01,Newfoundland and Labrador,Unknown,Woman,0,0,0,0
+2025-05-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2025-05-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2025-05-01,Prince Edward Island,65 - 74,Woman,10400,3000,7524000,1511000
+2025-05-01,Prince Edward Island,65 - 74,Man,9320,2470,6754000,1212000
+2025-05-01,Prince Edward Island,65 - 74,Unknown / Other,0,0,0,0
+2025-05-01,Prince Edward Island,75+,Woman,8980,4130,7128000,2136000
+2025-05-01,Prince Edward Island,75+,Man,6980,2470,5544000,1080000
+2025-05-01,Prince Edward Island,75+,Unknown / Other,0,0,0,0
+2025-05-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2025-05-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2025-05-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2025-05-01,Nova Scotia,65 - 74,Woman,67090,21900,48483000,11281000
+2025-05-01,Nova Scotia,65 - 74,Man,60360,18780,43712000,9588000
+2025-05-01,Nova Scotia,65 - 74,Unknown / Other,20,10,15000,1000
+2025-05-01,Nova Scotia,75+,Woman,57700,24900,45766000,12409000
+2025-05-01,Nova Scotia,75+,Man,45180,15540,35821000,6362000
+2025-05-01,Nova Scotia,75+,Unknown / Other,0,0,0,0
+2025-05-01,Nova Scotia,Unknown,Woman,0,0,0,0
+2025-05-01,Nova Scotia,Unknown,Man,0,0,0,0
+2025-05-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2025-05-01,New Brunswick,65 - 74,Woman,55590,20640,40254000,10840000
+2025-05-01,New Brunswick,65 - 74,Man,51590,17590,37437000,9159000
+2025-05-01,New Brunswick,65 - 74,Unknown / Other,10,0,5000,0
+2025-05-01,New Brunswick,75+,Woman,46380,23670,36861000,12512000
+2025-05-01,New Brunswick,75+,Man,37420,15730,29781000,6879000
+2025-05-01,New Brunswick,75+,Unknown / Other,0,0,0,0
+2025-05-01,New Brunswick,Unknown,Woman,0,0,0,0
+2025-05-01,New Brunswick,Unknown,Man,0,0,0,0
+2025-05-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2025-05-01,Quebec,65 - 74,Woman,515480,184940,368369000,104363000
+2025-05-01,Quebec,65 - 74,Man,477390,162740,342477000,90392000
+2025-05-01,Quebec,65 - 74,Unknown / Other,30,10,21000,4000
+2025-05-01,Quebec,75+,Woman,485080,239460,378777000,137247000
+2025-05-01,Quebec,75+,Man,374680,146850,293707000,68922000
+2025-05-01,Quebec,75+,Unknown / Other,0,0,0,0
+2025-05-01,Quebec,Unknown,Woman,10,10,7000,2000
+2025-05-01,Quebec,Unknown,Man,20,10,9000,4000
+2025-05-01,Quebec,Unknown,Unknown / Other,0,0,0,0
+2025-05-01,Ontario,65 - 74,Woman,764960,245200,518234000,162833000
+2025-05-01,Ontario,65 - 74,Man,681160,212320,462765000,137780000
+2025-05-01,Ontario,65 - 74,Unknown / Other,110,30,74000,25000
+2025-05-01,Ontario,75+,Woman,730780,273770,533284000,196961000
+2025-05-01,Ontario,75+,Man,562310,165490,414918000,103864000
+2025-05-01,Ontario,75+,Unknown / Other,30,10,20000,10000
+2025-05-01,Ontario,Unknown,Woman,20,10,19000,12000
+2025-05-01,Ontario,Unknown,Man,50,20,36000,12000
+2025-05-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2025-05-01,Manitoba,65 - 74,Woman,68140,18830,48268000,10464000
+2025-05-01,Manitoba,65 - 74,Man,62540,16970,44360000,9455000
+2025-05-01,Manitoba,65 - 74,Unknown / Other,10,0,7000,0
+2025-05-01,Manitoba,75+,Woman,61530,23690,47835000,12540000
+2025-05-01,Manitoba,75+,Man,46100,13330,36038000,6158000
+2025-05-01,Manitoba,75+,Unknown / Other,10,0,2000,0
+2025-05-01,Manitoba,Unknown,Woman,0,0,0,0
+2025-05-01,Manitoba,Unknown,Man,0,0,0,0
+2025-05-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2025-05-01,Saskatchewan,65 - 74,Woman,58840,14810,42494000,8242000
+2025-05-01,Saskatchewan,65 - 74,Man,56080,13960,40679000,7840000
+2025-05-01,Saskatchewan,65 - 74,Unknown / Other,0,0,0,0
+2025-05-01,Saskatchewan,75+,Woman,50840,19590,40273000,9941000
+2025-05-01,Saskatchewan,75+,Man,39520,11700,31414000,5347000
+2025-05-01,Saskatchewan,75+,Unknown / Other,10,0,2000,0
+2025-05-01,Saskatchewan,Unknown,Woman,10,0,2000,0
+2025-05-01,Saskatchewan,Unknown,Man,0,0,0,0
+2025-05-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2025-05-01,Alberta,65 - 74,Woman,200480,57790,139616000,34418000
+2025-05-01,Alberta,65 - 74,Man,189500,50870,132993000,29603000
+2025-05-01,Alberta,65 - 74,Unknown / Other,40,10,24000,6000
+2025-05-01,Alberta,75+,Woman,163170,63000,122806000,39560000
+2025-05-01,Alberta,75+,Man,130350,38930,99063000,21193000
+2025-05-01,Alberta,75+,Unknown / Other,0,0,0,0
+2025-05-01,Alberta,Unknown,Woman,10,10,5000,4000
+2025-05-01,Alberta,Unknown,Man,10,0,12000,0
+2025-05-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2025-05-01,British Columbia,65 - 74,Woman,287140,91410,194431000,58796000
+2025-05-01,British Columbia,65 - 74,Man,256150,79150,175465000,49687000
+2025-05-01,British Columbia,65 - 74,Unknown / Other,20,0,17000,0
+2025-05-01,British Columbia,75+,Woman,269070,102660,195495000,72562000
+2025-05-01,British Columbia,75+,Man,220150,67990,161761000,43094000
+2025-05-01,British Columbia,75+,Unknown / Other,10,0,7000,0
+2025-05-01,British Columbia,Unknown,Woman,20,10,12000,7000
+2025-05-01,British Columbia,Unknown,Man,20,10,11000,4000
+2025-05-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2025-05-01,Yukon,65 - 74,Woman,1980,420,1424000,232000
+2025-05-01,Yukon,65 - 74,Man,2090,530,1509000,329000
+2025-05-01,Yukon,65 - 74,Unknown / Other,0,0,0,0
+2025-05-01,Yukon,75+,Woman,1190,390,935000,201000
+2025-05-01,Yukon,75+,Man,1260,350,1003000,179000
+2025-05-01,Yukon,75+,Unknown / Other,0,0,0,0
+2025-05-01,Yukon,Unknown,Woman,0,0,0,0
+2025-05-01,Yukon,Unknown,Man,0,0,0,0
+2025-05-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2025-05-01,Northwest Territories,65 - 74,Woman,1330,380,958000,231000
+2025-05-01,Northwest Territories,65 - 74,Man,1550,440,1121000,295000
+2025-05-01,Northwest Territories,65 - 74,Unknown / Other,0,0,0,0
+2025-05-01,Northwest Territories,75+,Woman,790,340,615000,222000
+2025-05-01,Northwest Territories,75+,Man,780,310,622000,183000
+2025-05-01,Northwest Territories,75+,Unknown / Other,0,0,0,0
+2025-05-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2025-05-01,Northwest Territories,Unknown,Man,0,0,0,0
+2025-05-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2025-05-01,Nunavut,65 - 74,Woman,590,190,426000,105000
+2025-05-01,Nunavut,65 - 74,Man,670,210,487000,126000
+2025-05-01,Nunavut,65 - 74,Unknown / Other,0,0,0,0
+2025-05-01,Nunavut,75+,Woman,310,150,255000,96000
+2025-05-01,Nunavut,75+,Man,310,100,248000,48000
+2025-05-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2025-05-01,Nunavut,Unknown,Woman,0,0,0,0
+2025-05-01,Nunavut,Unknown,Man,0,0,0,0
+2025-05-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2025-05-01,Outside Canada,65 - 74,Woman,26160,80,10310000,51000
+2025-05-01,Outside Canada,65 - 74,Man,24930,90,10454000,54000
+2025-05-01,Outside Canada,65 - 74,Unknown / Other,20,0,4000,0
+2025-05-01,Outside Canada,75+,Woman,49860,120,18672000,117000
+2025-05-01,Outside Canada,75+,Man,50480,70,18969000,62000
+2025-05-01,Outside Canada,75+,Unknown / Other,0,0,0,0
+2025-05-01,Outside Canada,Unknown,Woman,10,0,2000,0
+2025-05-01,Outside Canada,Unknown,Man,10,0,2000,0
+2025-05-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2025-05-01,Unknown Residence,65 - 74,Woman,4650,3780,3319000,3412000
+2025-05-01,Unknown Residence,65 - 74,Man,5650,4660,4029000,4121000
+2025-05-01,Unknown Residence,65 - 74,Unknown / Other,0,0,0,0
+2025-05-01,Unknown Residence,75+,Woman,8250,6000,6347000,4623000
+2025-05-01,Unknown Residence,75+,Man,5040,3690,3915000,2806000
+2025-05-01,Unknown Residence,75+,Unknown / Other,0,0,0,0
+2025-05-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2025-05-01,Unknown Residence,Unknown,Man,0,0,0,0
+2025-05-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2025-05-01,Total,,,7529580,2568100,5397128000,1554187000
+2025-06-01,Newfoundland and Labrador,65 - 74,Woman,39470,15520,28686000,8180000
+2025-06-01,Newfoundland and Labrador,65 - 74,Man,36990,13090,26942000,6676000
+2025-06-01,Newfoundland and Labrador,65 - 74,Unknown / Other,20,10,11000,3000
+2025-06-01,Newfoundland and Labrador,75+,Woman,31080,18200,24840000,9933000
+2025-06-01,Newfoundland and Labrador,75+,Man,25340,12480,20247000,5572000
+2025-06-01,Newfoundland and Labrador,75+,Unknown / Other,0,0,0,0
+2025-06-01,Newfoundland and Labrador,Unknown,Woman,10,10,2000,2000
+2025-06-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2025-06-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2025-06-01,Prince Edward Island,65 - 74,Woman,10440,3020,7549000,1522000
+2025-06-01,Prince Edward Island,65 - 74,Man,9310,2460,6746000,1206000
+2025-06-01,Prince Edward Island,65 - 74,Unknown / Other,10,0,3000,0
+2025-06-01,Prince Edward Island,75+,Woman,9010,4130,7149000,2136000
+2025-06-01,Prince Edward Island,75+,Man,6980,2460,5548000,1080000
+2025-06-01,Prince Edward Island,75+,Unknown / Other,0,0,0,0
+2025-06-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2025-06-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2025-06-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2025-06-01,Nova Scotia,65 - 74,Woman,67120,21870,48515000,11300000
+2025-06-01,Nova Scotia,65 - 74,Man,60400,18760,43741000,9613000
+2025-06-01,Nova Scotia,65 - 74,Unknown / Other,30,10,23000,7000
+2025-06-01,Nova Scotia,75+,Woman,57850,24910,45883000,12440000
+2025-06-01,Nova Scotia,75+,Man,45230,15510,35868000,6359000
+2025-06-01,Nova Scotia,75+,Unknown / Other,10,0,2000,0
+2025-06-01,Nova Scotia,Unknown,Woman,0,0,0,0
+2025-06-01,Nova Scotia,Unknown,Man,0,0,0,0
+2025-06-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2025-06-01,New Brunswick,65 - 74,Woman,55620,20630,40270000,10853000
+2025-06-01,New Brunswick,65 - 74,Man,51600,17530,37434000,9132000
+2025-06-01,New Brunswick,65 - 74,Unknown / Other,10,0,11000,0
+2025-06-01,New Brunswick,75+,Woman,46520,23690,36969000,12550000
+2025-06-01,New Brunswick,75+,Man,37560,15780,29889000,6916000
+2025-06-01,New Brunswick,75+,Unknown / Other,0,0,0,0
+2025-06-01,New Brunswick,Unknown,Woman,0,0,0,0
+2025-06-01,New Brunswick,Unknown,Man,0,0,0,0
+2025-06-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2025-06-01,Quebec,65 - 74,Woman,515680,184460,368534000,104229000
+2025-06-01,Quebec,65 - 74,Man,477290,162220,342412000,90285000
+2025-06-01,Quebec,65 - 74,Unknown / Other,50,0,42000,0
+2025-06-01,Quebec,75+,Woman,486270,239480,379720000,137328000
+2025-06-01,Quebec,75+,Man,375910,147030,294684000,69091000
+2025-06-01,Quebec,75+,Unknown / Other,0,0,0,0
+2025-06-01,Quebec,Unknown,Woman,0,0,0,0
+2025-06-01,Quebec,Unknown,Man,0,0,0,0
+2025-06-01,Quebec,Unknown,Unknown / Other,0,0,0,0
+2025-06-01,Ontario,65 - 74,Woman,764710,245170,518093000,163024000
+2025-06-01,Ontario,65 - 74,Man,681000,212260,462675000,137979000
+2025-06-01,Ontario,65 - 74,Unknown / Other,150,50,97000,34000
+2025-06-01,Ontario,75+,Woman,733580,274520,535355000,197932000
+2025-06-01,Ontario,75+,Man,564640,166130,416685000,104420000
+2025-06-01,Ontario,75+,Unknown / Other,40,20,22000,12000
+2025-06-01,Ontario,Unknown,Woman,20,0,16000,0
+2025-06-01,Ontario,Unknown,Man,50,20,33000,13000
+2025-06-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2025-06-01,Manitoba,65 - 74,Woman,68200,18820,48298000,10481000
+2025-06-01,Manitoba,65 - 74,Man,62570,16920,44385000,9455000
+2025-06-01,Manitoba,65 - 74,Unknown / Other,20,10,9000,1000
+2025-06-01,Manitoba,75+,Woman,61630,23670,47920000,12533000
+2025-06-01,Manitoba,75+,Man,46180,13290,36100000,6164000
+2025-06-01,Manitoba,75+,Unknown / Other,10,0,2000,0
+2025-06-01,Manitoba,Unknown,Woman,0,0,0,0
+2025-06-01,Manitoba,Unknown,Man,0,0,0,0
+2025-06-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2025-06-01,Saskatchewan,65 - 74,Woman,58820,14770,42477000,8237000
+2025-06-01,Saskatchewan,65 - 74,Man,56020,13880,40633000,7806000
+2025-06-01,Saskatchewan,65 - 74,Unknown / Other,0,0,0,0
+2025-06-01,Saskatchewan,75+,Woman,50970,19560,40379000,9948000
+2025-06-01,Saskatchewan,75+,Man,39620,11670,31497000,5335000
+2025-06-01,Saskatchewan,75+,Unknown / Other,10,0,2000,0
+2025-06-01,Saskatchewan,Unknown,Woman,10,0,2000,0
+2025-06-01,Saskatchewan,Unknown,Man,0,0,0,0
+2025-06-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2025-06-01,Alberta,65 - 74,Woman,200590,57760,139693000,34420000
+2025-06-01,Alberta,65 - 74,Man,189490,50740,132959000,29571000
+2025-06-01,Alberta,65 - 74,Unknown / Other,40,10,25000,8000
+2025-06-01,Alberta,75+,Woman,163590,63010,123121000,39640000
+2025-06-01,Alberta,75+,Man,130810,38940,99424000,21233000
+2025-06-01,Alberta,75+,Unknown / Other,10,0,2000,0
+2025-06-01,Alberta,Unknown,Woman,10,10,3000,3000
+2025-06-01,Alberta,Unknown,Man,20,10,9000,2000
+2025-06-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2025-06-01,British Columbia,65 - 74,Woman,286980,91200,194343000,58703000
+2025-06-01,British Columbia,65 - 74,Man,255640,78760,175125000,49490000
+2025-06-01,British Columbia,65 - 74,Unknown / Other,40,0,27000,0
+2025-06-01,British Columbia,75+,Woman,269880,102790,196078000,72776000
+2025-06-01,British Columbia,75+,Man,220600,68000,162124000,43163000
+2025-06-01,British Columbia,75+,Unknown / Other,10,0,6000,0
+2025-06-01,British Columbia,Unknown,Woman,20,10,11000,6000
+2025-06-01,British Columbia,Unknown,Man,0,0,0,0
+2025-06-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2025-06-01,Yukon,65 - 74,Woman,1960,410,1414000,231000
+2025-06-01,Yukon,65 - 74,Man,2090,520,1509000,328000
+2025-06-01,Yukon,65 - 74,Unknown / Other,0,0,0,0
+2025-06-01,Yukon,75+,Woman,1210,390,947000,201000
+2025-06-01,Yukon,75+,Man,1270,360,1005000,181000
+2025-06-01,Yukon,75+,Unknown / Other,0,0,0,0
+2025-06-01,Yukon,Unknown,Woman,0,0,0,0
+2025-06-01,Yukon,Unknown,Man,0,0,0,0
+2025-06-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2025-06-01,Northwest Territories,65 - 74,Woman,1340,370,959000,229000
+2025-06-01,Northwest Territories,65 - 74,Man,1530,420,1111000,294000
+2025-06-01,Northwest Territories,65 - 74,Unknown / Other,0,0,0,0
+2025-06-01,Northwest Territories,75+,Woman,790,340,613000,222000
+2025-06-01,Northwest Territories,75+,Man,790,320,628000,186000
+2025-06-01,Northwest Territories,75+,Unknown / Other,0,0,0,0
+2025-06-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2025-06-01,Northwest Territories,Unknown,Man,0,0,0,0
+2025-06-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2025-06-01,Nunavut,65 - 74,Woman,580,190,424000,105000
+2025-06-01,Nunavut,65 - 74,Man,660,200,482000,128000
+2025-06-01,Nunavut,65 - 74,Unknown / Other,0,0,0,0
+2025-06-01,Nunavut,75+,Woman,310,150,256000,97000
+2025-06-01,Nunavut,75+,Man,300,90,246000,47000
+2025-06-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2025-06-01,Nunavut,Unknown,Woman,0,0,0,0
+2025-06-01,Nunavut,Unknown,Man,0,0,0,0
+2025-06-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2025-06-01,Outside Canada,65 - 74,Woman,26010,90,10266000,62000
+2025-06-01,Outside Canada,65 - 74,Man,24760,100,10386000,67000
+2025-06-01,Outside Canada,65 - 74,Unknown / Other,40,0,11000,0
+2025-06-01,Outside Canada,75+,Woman,49970,140,18729000,134000
+2025-06-01,Outside Canada,75+,Man,50540,90,19031000,70000
+2025-06-01,Outside Canada,75+,Unknown / Other,10,0,2000,0
+2025-06-01,Outside Canada,Unknown,Woman,0,0,0,0
+2025-06-01,Outside Canada,Unknown,Man,10,0,2000,0
+2025-06-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2025-06-01,Unknown Residence,65 - 74,Woman,4580,3720,3271000,3373000
+2025-06-01,Unknown Residence,65 - 74,Man,5580,4590,3977000,4057000
+2025-06-01,Unknown Residence,65 - 74,Unknown / Other,10,10,2000,3000
+2025-06-01,Unknown Residence,75+,Woman,8150,5950,6273000,4594000
+2025-06-01,Unknown Residence,75+,Man,5000,3670,3873000,2787000
+2025-06-01,Unknown Residence,75+,Unknown / Other,0,0,0,0
+2025-06-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2025-06-01,Unknown Residence,Unknown,Man,0,0,0,0
+2025-06-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2025-06-01,Total,,,7539270,2567310,5404808000,1556222000
+2025-07-01,Newfoundland and Labrador,65 - 74,Woman,39540,15390,29029000,8021000
+2025-07-01,Newfoundland and Labrador,65 - 74,Man,37010,12920,27228000,6590000
+2025-07-01,Newfoundland and Labrador,65 - 74,Unknown / Other,20,0,21000,0
+2025-07-01,Newfoundland and Labrador,75+,Woman,31220,17760,25195000,9500000
+2025-07-01,Newfoundland and Labrador,75+,Man,25450,12230,20543000,5423000
+2025-07-01,Newfoundland and Labrador,75+,Unknown / Other,0,0,0,0
+2025-07-01,Newfoundland and Labrador,Unknown,Woman,10,10,2000,2000
+2025-07-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2025-07-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2025-07-01,Prince Edward Island,65 - 74,Woman,10460,2910,7638000,1453000
+2025-07-01,Prince Edward Island,65 - 74,Man,9320,2340,6824000,1145000
+2025-07-01,Prince Edward Island,65 - 74,Unknown / Other,10,10,6000,1000
+2025-07-01,Prince Edward Island,75+,Woman,9060,3950,7252000,2008000
+2025-07-01,Prince Edward Island,75+,Man,7010,2360,5619000,1023000
+2025-07-01,Prince Edward Island,75+,Unknown / Other,0,0,0,0
+2025-07-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2025-07-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2025-07-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2025-07-01,Nova Scotia,65 - 74,Woman,67210,21260,49065000,10837000
+2025-07-01,Nova Scotia,65 - 74,Man,60430,18270,44205000,9260000
+2025-07-01,Nova Scotia,65 - 74,Unknown / Other,50,10,38000,11000
+2025-07-01,Nova Scotia,75+,Woman,58050,23790,46500000,11610000
+2025-07-01,Nova Scotia,75+,Man,45390,14840,36358000,6005000
+2025-07-01,Nova Scotia,75+,Unknown / Other,10,0,2000,0
+2025-07-01,Nova Scotia,Unknown,Woman,0,0,0,0
+2025-07-01,Nova Scotia,Unknown,Man,0,0,0,0
+2025-07-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2025-07-01,New Brunswick,65 - 74,Woman,55710,20160,40740000,10528000
+2025-07-01,New Brunswick,65 - 74,Man,51630,17230,37829000,8952000
+2025-07-01,New Brunswick,65 - 74,Unknown / Other,40,10,26000,9000
+2025-07-01,New Brunswick,75+,Woman,46640,22860,37440000,11867000
+2025-07-01,New Brunswick,75+,Man,37710,15310,30308000,6649000
+2025-07-01,New Brunswick,75+,Unknown / Other,10,0,2000,0
+2025-07-01,New Brunswick,Unknown,Woman,0,0,0,0
+2025-07-01,New Brunswick,Unknown,Man,0,0,0,0
+2025-07-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2025-07-01,Quebec,65 - 74,Woman,515880,178150,372391000,100186000
+2025-07-01,Quebec,65 - 74,Man,477310,156380,345869000,86624000
+2025-07-01,Quebec,65 - 74,Unknown / Other,110,20,80000,14000
+2025-07-01,Quebec,75+,Woman,487180,229090,384240000,129734000
+2025-07-01,Quebec,75+,Man,377050,142310,298559000,66637000
+2025-07-01,Quebec,75+,Unknown / Other,0,0,0,0
+2025-07-01,Quebec,Unknown,Woman,10,10,5000,1000
+2025-07-01,Quebec,Unknown,Man,10,10,6000,3000
+2025-07-01,Quebec,Unknown,Unknown / Other,0,0,0,0
+2025-07-01,Ontario,65 - 74,Woman,764500,233030,523127000,155114000
+2025-07-01,Ontario,65 - 74,Man,680660,200600,467139000,130400000
+2025-07-01,Ontario,65 - 74,Unknown / Other,330,110,233000,95000
+2025-07-01,Ontario,75+,Woman,735830,256590,542415000,186230000
+2025-07-01,Ontario,75+,Man,566540,156240,422309000,99139000
+2025-07-01,Ontario,75+,Unknown / Other,40,20,22000,19000
+2025-07-01,Ontario,Unknown,Woman,30,20,18000,15000
+2025-07-01,Ontario,Unknown,Man,40,20,30000,11000
+2025-07-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2025-07-01,Manitoba,65 - 74,Woman,68200,17980,48779000,9973000
+2025-07-01,Manitoba,65 - 74,Man,62530,16070,44797000,8997000
+2025-07-01,Manitoba,65 - 74,Unknown / Other,10,0,10000,0
+2025-07-01,Manitoba,75+,Woman,61810,22320,48548000,11690000
+2025-07-01,Manitoba,75+,Man,46330,12580,36588000,5810000
+2025-07-01,Manitoba,75+,Unknown / Other,0,0,0,0
+2025-07-01,Manitoba,Unknown,Woman,0,0,0,0
+2025-07-01,Manitoba,Unknown,Man,0,0,0,0
+2025-07-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2025-07-01,Saskatchewan,65 - 74,Woman,58850,14000,42925000,7808000
+2025-07-01,Saskatchewan,65 - 74,Man,55970,13100,40996000,7350000
+2025-07-01,Saskatchewan,65 - 74,Unknown / Other,10,0,8000,0
+2025-07-01,Saskatchewan,75+,Woman,51090,18370,40879000,9157000
+2025-07-01,Saskatchewan,75+,Man,39780,10900,31950000,4930000
+2025-07-01,Saskatchewan,75+,Unknown / Other,0,0,0,0
+2025-07-01,Saskatchewan,Unknown,Woman,10,0,2000,0
+2025-07-01,Saskatchewan,Unknown,Man,0,0,0,0
+2025-07-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2025-07-01,Alberta,65 - 74,Woman,200790,55160,141217000,32869000
+2025-07-01,Alberta,65 - 74,Man,189810,48410,134507000,28109000
+2025-07-01,Alberta,65 - 74,Unknown / Other,60,20,39000,13000
+2025-07-01,Alberta,75+,Woman,164290,59040,124888000,37062000
+2025-07-01,Alberta,75+,Man,131340,36560,100844000,20003000
+2025-07-01,Alberta,75+,Unknown / Other,0,0,0,0
+2025-07-01,Alberta,Unknown,Woman,10,10,2000,2000
+2025-07-01,Alberta,Unknown,Man,10,10,8000,2000
+2025-07-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2025-07-01,British Columbia,65 - 74,Woman,286820,86210,196181000,55802000
+2025-07-01,British Columbia,65 - 74,Man,255240,74290,176599000,46725000
+2025-07-01,British Columbia,65 - 74,Unknown / Other,80,30,55000,20000
+2025-07-01,British Columbia,75+,Woman,270770,96200,198724000,68587000
+2025-07-01,British Columbia,75+,Man,221380,63990,164357000,41051000
+2025-07-01,British Columbia,75+,Unknown / Other,20,10,7000,2000
+2025-07-01,British Columbia,Unknown,Woman,10,0,9000,0
+2025-07-01,British Columbia,Unknown,Man,0,0,0,0
+2025-07-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2025-07-01,Yukon,65 - 74,Woman,1980,390,1442000,214000
+2025-07-01,Yukon,65 - 74,Man,2080,480,1521000,291000
+2025-07-01,Yukon,65 - 74,Unknown / Other,0,0,0,0
+2025-07-01,Yukon,75+,Woman,1210,350,955000,184000
+2025-07-01,Yukon,75+,Man,1270,330,1020000,162000
+2025-07-01,Yukon,75+,Unknown / Other,0,0,0,0
+2025-07-01,Yukon,Unknown,Woman,0,0,0,0
+2025-07-01,Yukon,Unknown,Man,0,0,0,0
+2025-07-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2025-07-01,Northwest Territories,65 - 74,Woman,1330,340,967000,212000
+2025-07-01,Northwest Territories,65 - 74,Man,1530,400,1118000,268000
+2025-07-01,Northwest Territories,65 - 74,Unknown / Other,0,0,0,0
+2025-07-01,Northwest Territories,75+,Woman,780,310,616000,201000
+2025-07-01,Northwest Territories,75+,Man,790,280,635000,167000
+2025-07-01,Northwest Territories,75+,Unknown / Other,0,0,0,0
+2025-07-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2025-07-01,Northwest Territories,Unknown,Man,0,0,0,0
+2025-07-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2025-07-01,Nunavut,65 - 74,Woman,580,160,431000,90000
+2025-07-01,Nunavut,65 - 74,Man,670,190,487000,117000
+2025-07-01,Nunavut,65 - 74,Unknown / Other,0,0,0,0
+2025-07-01,Nunavut,75+,Woman,310,130,254000,75000
+2025-07-01,Nunavut,75+,Man,310,90,252000,44000
+2025-07-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2025-07-01,Nunavut,Unknown,Woman,0,0,0,0
+2025-07-01,Nunavut,Unknown,Man,0,0,0,0
+2025-07-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2025-07-01,Outside Canada,65 - 74,Woman,25890,80,10317000,59000
+2025-07-01,Outside Canada,65 - 74,Man,24670,80,10459000,59000
+2025-07-01,Outside Canada,65 - 74,Unknown / Other,80,0,20000,0
+2025-07-01,Outside Canada,75+,Woman,50110,100,18988000,109000
+2025-07-01,Outside Canada,75+,Man,50610,60,19266000,57000
+2025-07-01,Outside Canada,75+,Unknown / Other,0,0,0,0
+2025-07-01,Outside Canada,Unknown,Woman,0,0,0,0
+2025-07-01,Outside Canada,Unknown,Man,10,0,2000,0
+2025-07-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2025-07-01,Unknown Residence,65 - 74,Woman,4540,3560,3265000,3203000
+2025-07-01,Unknown Residence,65 - 74,Man,5520,4380,3978000,3891000
+2025-07-01,Unknown Residence,65 - 74,Unknown / Other,10,0,8000,0
+2025-07-01,Unknown Residence,75+,Woman,8010,5600,6227000,4277000
+2025-07-01,Unknown Residence,75+,Man,4920,3490,3855000,2644000
+2025-07-01,Unknown Residence,75+,Unknown / Other,0,0,0,0
+2025-07-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2025-07-01,Unknown Residence,Unknown,Man,0,0,0,0
+2025-07-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2025-07-01,Total,,,7549970,2442310,5467341000,1477425000
+2025-08-01,Newfoundland and Labrador,65 - 74,Woman,39470,15400,28980000,8060000
+2025-08-01,Newfoundland and Labrador,65 - 74,Man,37010,12950,27230000,6627000
+2025-08-01,Newfoundland and Labrador,65 - 74,Unknown / Other,40,20,28000,9000
+2025-08-01,Newfoundland and Labrador,75+,Woman,31430,17900,25369000,9583000
+2025-08-01,Newfoundland and Labrador,75+,Man,25610,12310,20674000,5470000
+2025-08-01,Newfoundland and Labrador,75+,Unknown / Other,0,0,0,0
+2025-08-01,Newfoundland and Labrador,Unknown,Woman,10,10,2000,2000
+2025-08-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2025-08-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2025-08-01,Prince Edward Island,65 - 74,Woman,10460,2910,7647000,1464000
+2025-08-01,Prince Edward Island,65 - 74,Man,9350,2360,6849000,1160000
+2025-08-01,Prince Edward Island,65 - 74,Unknown / Other,10,0,7000,0
+2025-08-01,Prince Edward Island,75+,Woman,9090,3970,7290000,2025000
+2025-08-01,Prince Edward Island,75+,Man,7060,2380,5659000,1033000
+2025-08-01,Prince Edward Island,75+,Unknown / Other,0,0,0,0
+2025-08-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2025-08-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2025-08-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2025-08-01,Nova Scotia,65 - 74,Woman,67230,21390,49086000,10933000
+2025-08-01,Nova Scotia,65 - 74,Man,60520,18420,44265000,9366000
+2025-08-01,Nova Scotia,65 - 74,Unknown / Other,70,20,56000,16000
+2025-08-01,Nova Scotia,75+,Woman,58350,24000,46748000,11743000
+2025-08-01,Nova Scotia,75+,Man,45630,15000,36556000,6082000
+2025-08-01,Nova Scotia,75+,Unknown / Other,10,0,2000,0
+2025-08-01,Nova Scotia,Unknown,Woman,0,0,0,0
+2025-08-01,Nova Scotia,Unknown,Man,0,0,0,0
+2025-08-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2025-08-01,New Brunswick,65 - 74,Woman,55700,20200,40736000,10595000
+2025-08-01,New Brunswick,65 - 74,Man,51630,17310,37832000,9040000
+2025-08-01,New Brunswick,65 - 74,Unknown / Other,60,20,41000,12000
+2025-08-01,New Brunswick,75+,Woman,46920,23080,37657000,11993000
+2025-08-01,New Brunswick,75+,Man,37930,15440,30493000,6713000
+2025-08-01,New Brunswick,75+,Unknown / Other,10,0,2000,0
+2025-08-01,New Brunswick,Unknown,Woman,0,0,0,0
+2025-08-01,New Brunswick,Unknown,Man,0,0,0,0
+2025-08-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2025-08-01,Quebec,65 - 74,Woman,515500,178490,372128000,100665000
+2025-08-01,Quebec,65 - 74,Man,477230,157050,345829000,87345000
+2025-08-01,Quebec,65 - 74,Unknown / Other,160,20,116000,17000
+2025-08-01,Quebec,75+,Woman,489070,230400,385734000,130707000
+2025-08-01,Quebec,75+,Man,378770,143300,299960000,67266000
+2025-08-01,Quebec,75+,Unknown / Other,10,10,5000,2000
+2025-08-01,Quebec,Unknown,Woman,0,0,0,0
+2025-08-01,Quebec,Unknown,Man,10,10,5000,2000
+2025-08-01,Quebec,Unknown,Unknown / Other,0,0,0,0
+2025-08-01,Ontario,65 - 74,Woman,764510,235750,523225000,157230000
+2025-08-01,Ontario,65 - 74,Man,681270,203400,467684000,132707000
+2025-08-01,Ontario,65 - 74,Unknown / Other,570,200,394000,164000
+2025-08-01,Ontario,75+,Woman,739970,260180,545443000,189189000
+2025-08-01,Ontario,75+,Man,569800,158610,424713000,100861000
+2025-08-01,Ontario,75+,Unknown / Other,50,20,26000,24000
+2025-08-01,Ontario,Unknown,Woman,20,0,16000,0
+2025-08-01,Ontario,Unknown,Man,40,20,29000,11000
+2025-08-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2025-08-01,Manitoba,65 - 74,Woman,68190,18120,48773000,10071000
+2025-08-01,Manitoba,65 - 74,Man,62570,16290,44821000,9137000
+2025-08-01,Manitoba,65 - 74,Unknown / Other,40,20,25000,7000
+2025-08-01,Manitoba,75+,Woman,62180,22510,48834000,11809000
+2025-08-01,Manitoba,75+,Man,46680,12740,36871000,5891000
+2025-08-01,Manitoba,75+,Unknown / Other,0,0,0,0
+2025-08-01,Manitoba,Unknown,Woman,0,0,0,0
+2025-08-01,Manitoba,Unknown,Man,0,0,0,0
+2025-08-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2025-08-01,Saskatchewan,65 - 74,Woman,58860,14140,42921000,7916000
+2025-08-01,Saskatchewan,65 - 74,Man,55990,13240,41004000,7451000
+2025-08-01,Saskatchewan,65 - 74,Unknown / Other,30,10,23000,11000
+2025-08-01,Saskatchewan,75+,Woman,51380,18540,41105000,9253000
+2025-08-01,Saskatchewan,75+,Man,40060,11030,32176000,5007000
+2025-08-01,Saskatchewan,75+,Unknown / Other,0,0,0,0
+2025-08-01,Saskatchewan,Unknown,Woman,10,0,2000,0
+2025-08-01,Saskatchewan,Unknown,Man,0,0,0,0
+2025-08-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2025-08-01,Alberta,65 - 74,Woman,201010,55790,141379000,33343000
+2025-08-01,Alberta,65 - 74,Man,190140,49110,134737000,28552000
+2025-08-01,Alberta,65 - 74,Unknown / Other,130,50,93000,36000
+2025-08-01,Alberta,75+,Woman,165530,59830,125846000,37577000
+2025-08-01,Alberta,75+,Man,132450,37160,101716000,20362000
+2025-08-01,Alberta,75+,Unknown / Other,0,0,0,0
+2025-08-01,Alberta,Unknown,Woman,0,0,0,0
+2025-08-01,Alberta,Unknown,Man,10,10,8000,3000
+2025-08-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2025-08-01,British Columbia,65 - 74,Woman,286740,87050,196135000,56394000
+2025-08-01,British Columbia,65 - 74,Man,255230,75080,176618000,47320000
+2025-08-01,British Columbia,65 - 74,Unknown / Other,210,70,148000,53000
+2025-08-01,British Columbia,75+,Woman,272480,97270,199993000,69401000
+2025-08-01,British Columbia,75+,Man,222930,64890,165529000,41658000
+2025-08-01,British Columbia,75+,Unknown / Other,10,0,6000,0
+2025-08-01,British Columbia,Unknown,Woman,10,0,9000,0
+2025-08-01,British Columbia,Unknown,Man,0,0,0,0
+2025-08-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2025-08-01,Yukon,65 - 74,Woman,1970,390,1437000,219000
+2025-08-01,Yukon,65 - 74,Man,2090,500,1522000,301000
+2025-08-01,Yukon,65 - 74,Unknown / Other,10,10,4000,2000
+2025-08-01,Yukon,75+,Woman,1210,350,967000,186000
+2025-08-01,Yukon,75+,Man,1270,340,1021000,168000
+2025-08-01,Yukon,75+,Unknown / Other,0,0,0,0
+2025-08-01,Yukon,Unknown,Woman,0,0,0,0
+2025-08-01,Yukon,Unknown,Man,0,0,0,0
+2025-08-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2025-08-01,Northwest Territories,65 - 74,Woman,1320,350,965000,220000
+2025-08-01,Northwest Territories,65 - 74,Man,1510,400,1112000,274000
+2025-08-01,Northwest Territories,65 - 74,Unknown / Other,0,0,0,0
+2025-08-01,Northwest Territories,75+,Woman,790,320,623000,202000
+2025-08-01,Northwest Territories,75+,Man,800,300,643000,172000
+2025-08-01,Northwest Territories,75+,Unknown / Other,0,0,0,0
+2025-08-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2025-08-01,Northwest Territories,Unknown,Man,0,0,0,0
+2025-08-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2025-08-01,Nunavut,65 - 74,Woman,590,170,430000,92000
+2025-08-01,Nunavut,65 - 74,Man,680,190,494000,122000
+2025-08-01,Nunavut,65 - 74,Unknown / Other,0,0,0,0
+2025-08-01,Nunavut,75+,Woman,310,130,256000,77000
+2025-08-01,Nunavut,75+,Man,300,90,252000,45000
+2025-08-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2025-08-01,Nunavut,Unknown,Woman,0,0,0,0
+2025-08-01,Nunavut,Unknown,Man,0,0,0,0
+2025-08-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2025-08-01,Outside Canada,65 - 74,Woman,25690,90,10246000,67000
+2025-08-01,Outside Canada,65 - 74,Man,24470,100,10385000,69000
+2025-08-01,Outside Canada,65 - 74,Unknown / Other,80,0,26000,0
+2025-08-01,Outside Canada,75+,Woman,50280,110,19071000,125000
+2025-08-01,Outside Canada,75+,Man,50760,80,19352000,66000
+2025-08-01,Outside Canada,75+,Unknown / Other,10,0,3000,0
+2025-08-01,Outside Canada,Unknown,Woman,0,0,0,0
+2025-08-01,Outside Canada,Unknown,Man,0,0,0,0
+2025-08-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2025-08-01,Unknown Residence,65 - 74,Woman,4460,3510,3222000,3167000
+2025-08-01,Unknown Residence,65 - 74,Man,5450,4350,3933000,3867000
+2025-08-01,Unknown Residence,65 - 74,Unknown / Other,0,0,0,0
+2025-08-01,Unknown Residence,75+,Woman,7990,5600,6214000,4287000
+2025-08-01,Unknown Residence,75+,Man,4900,3500,3834000,2653000
+2025-08-01,Unknown Residence,75+,Unknown / Other,0,0,0,0
+2025-08-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2025-08-01,Unknown Residence,Unknown,Man,0,0,0,0
+2025-08-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2025-08-01,Total,,,7570470,2466360,5483329000,1495766000
+2025-09-01,Newfoundland and Labrador,65 - 74,Woman,39490,15400,28987000,8088000
+2025-09-01,Newfoundland and Labrador,65 - 74,Man,36980,12900,27214000,6629000
+2025-09-01,Newfoundland and Labrador,65 - 74,Unknown / Other,50,20,35000,11000
+2025-09-01,Newfoundland and Labrador,75+,Woman,31660,18060,25553000,9679000
+2025-09-01,Newfoundland and Labrador,75+,Man,25840,12430,20864000,5541000
+2025-09-01,Newfoundland and Labrador,75+,Unknown / Other,0,0,0,0
+2025-09-01,Newfoundland and Labrador,Unknown,Woman,10,10,2000,2000
+2025-09-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2025-09-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2025-09-01,Prince Edward Island,65 - 74,Woman,10490,2930,7666000,1483000
+2025-09-01,Prince Edward Island,65 - 74,Man,9400,2380,6878000,1174000
+2025-09-01,Prince Edward Island,65 - 74,Unknown / Other,10,0,9000,0
+2025-09-01,Prince Edward Island,75+,Woman,9130,4000,7318000,2034000
+2025-09-01,Prince Edward Island,75+,Man,7110,2410,5714000,1048000
+2025-09-01,Prince Edward Island,75+,Unknown / Other,0,0,0,0
+2025-09-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2025-09-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2025-09-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2025-09-01,Nova Scotia,65 - 74,Woman,67300,21440,49142000,10994000
+2025-09-01,Nova Scotia,65 - 74,Man,60620,18500,44341000,9474000
+2025-09-01,Nova Scotia,65 - 74,Unknown / Other,110,40,84000,26000
+2025-09-01,Nova Scotia,75+,Woman,58640,24260,46973000,11887000
+2025-09-01,Nova Scotia,75+,Man,45880,15130,36766000,6157000
+2025-09-01,Nova Scotia,75+,Unknown / Other,0,0,0,0
+2025-09-01,Nova Scotia,Unknown,Woman,0,0,0,0
+2025-09-01,Nova Scotia,Unknown,Man,10,0,2000,0
+2025-09-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2025-09-01,New Brunswick,65 - 74,Woman,55710,20190,40740000,10626000
+2025-09-01,New Brunswick,65 - 74,Man,51720,17360,37907000,9109000
+2025-09-01,New Brunswick,65 - 74,Unknown / Other,80,20,61000,22000
+2025-09-01,New Brunswick,75+,Woman,47250,23330,37919000,12131000
+2025-09-01,New Brunswick,75+,Man,38130,15520,30655000,6765000
+2025-09-01,New Brunswick,75+,Unknown / Other,10,0,2000,0
+2025-09-01,New Brunswick,Unknown,Woman,0,0,0,0
+2025-09-01,New Brunswick,Unknown,Man,0,0,0,0
+2025-09-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2025-09-01,Quebec,65 - 74,Woman,515630,179110,372249000,101483000
+2025-09-01,Quebec,65 - 74,Man,477270,157860,345885000,88445000
+2025-09-01,Quebec,65 - 74,Unknown / Other,210,30,152000,25000
+2025-09-01,Quebec,75+,Woman,491100,231320,387344000,131551000
+2025-09-01,Quebec,75+,Man,380760,142450,301563000,67025000
+2025-09-01,Quebec,75+,Unknown / Other,10,10,5000,1000
+2025-09-01,Quebec,Unknown,Woman,10,10,4000,1000
+2025-09-01,Quebec,Unknown,Man,10,10,5000,2000
+2025-09-01,Quebec,Unknown,Unknown / Other,0,0,0,0
+2025-09-01,Ontario,65 - 74,Woman,762810,237160,522143000,158731000
+2025-09-01,Ontario,65 - 74,Man,680680,205330,467359000,134747000
+2025-09-01,Ontario,65 - 74,Unknown / Other,850,310,585000,257000
+2025-09-01,Ontario,75+,Woman,743410,263750,548011000,192220000
+2025-09-01,Ontario,75+,Man,572470,160910,426755000,102550000
+2025-09-01,Ontario,75+,Unknown / Other,50,30,27000,32000
+2025-09-01,Ontario,Unknown,Woman,20,10,14000,7000
+2025-09-01,Ontario,Unknown,Man,30,10,25000,7000
+2025-09-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2025-09-01,Manitoba,65 - 74,Woman,68290,18280,48832000,10179000
+2025-09-01,Manitoba,65 - 74,Man,62800,16430,44976000,9273000
+2025-09-01,Manitoba,65 - 74,Unknown / Other,60,20,48000,15000
+2025-09-01,Manitoba,75+,Woman,62410,22700,49019000,11941000
+2025-09-01,Manitoba,75+,Man,46810,12850,36970000,5959000
+2025-09-01,Manitoba,75+,Unknown / Other,0,0,0,0
+2025-09-01,Manitoba,Unknown,Woman,0,0,0,0
+2025-09-01,Manitoba,Unknown,Man,10,10,2000,1000
+2025-09-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2025-09-01,Saskatchewan,65 - 74,Woman,58850,14210,42915000,8002000
+2025-09-01,Saskatchewan,65 - 74,Man,56070,13390,41064000,7598000
+2025-09-01,Saskatchewan,65 - 74,Unknown / Other,60,20,44000,17000
+2025-09-01,Saskatchewan,75+,Woman,51630,18670,41306000,9342000
+2025-09-01,Saskatchewan,75+,Man,40240,11140,32318000,5077000
+2025-09-01,Saskatchewan,75+,Unknown / Other,10,0,2000,0
+2025-09-01,Saskatchewan,Unknown,Woman,0,0,0,0
+2025-09-01,Saskatchewan,Unknown,Man,0,0,0,0
+2025-09-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2025-09-01,Alberta,65 - 74,Woman,201500,56250,141726000,33703000
+2025-09-01,Alberta,65 - 74,Man,190600,49600,135079000,28948000
+2025-09-01,Alberta,65 - 74,Unknown / Other,240,90,159000,66000
+2025-09-01,Alberta,75+,Woman,166200,60520,126360000,38113000
+2025-09-01,Alberta,75+,Man,132980,37560,102137000,20666000
+2025-09-01,Alberta,75+,Unknown / Other,20,10,5000,9000
+2025-09-01,Alberta,Unknown,Woman,10,10,2000,1000
+2025-09-01,Alberta,Unknown,Man,10,10,7000,1000
+2025-09-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2025-09-01,British Columbia,65 - 74,Woman,286690,87670,196134000,56869000
+2025-09-01,British Columbia,65 - 74,Man,255210,75870,176649000,47999000
+2025-09-01,British Columbia,65 - 74,Unknown / Other,360,130,254000,104000
+2025-09-01,British Columbia,75+,Woman,273780,98460,200964000,70345000
+2025-09-01,British Columbia,75+,Man,223960,65650,166312000,42245000
+2025-09-01,British Columbia,75+,Unknown / Other,20,10,8000,8000
+2025-09-01,British Columbia,Unknown,Woman,10,10,8000,3000
+2025-09-01,British Columbia,Unknown,Man,10,10,4000,1000
+2025-09-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2025-09-01,Yukon,65 - 74,Woman,1970,400,1438000,222000
+2025-09-01,Yukon,65 - 74,Man,2090,520,1526000,312000
+2025-09-01,Yukon,65 - 74,Unknown / Other,0,0,0,0
+2025-09-01,Yukon,75+,Woman,1220,360,971000,191000
+2025-09-01,Yukon,75+,Man,1290,350,1028000,170000
+2025-09-01,Yukon,75+,Unknown / Other,0,0,0,0
+2025-09-01,Yukon,Unknown,Woman,0,0,0,0
+2025-09-01,Yukon,Unknown,Man,0,0,0,0
+2025-09-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2025-09-01,Northwest Territories,65 - 74,Woman,1330,350,968000,224000
+2025-09-01,Northwest Territories,65 - 74,Man,1530,420,1115000,285000
+2025-09-01,Northwest Territories,65 - 74,Unknown / Other,0,0,0,0
+2025-09-01,Northwest Territories,75+,Woman,800,330,631000,211000
+2025-09-01,Northwest Territories,75+,Man,800,290,644000,174000
+2025-09-01,Northwest Territories,75+,Unknown / Other,0,0,0,0
+2025-09-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2025-09-01,Northwest Territories,Unknown,Man,0,0,0,0
+2025-09-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2025-09-01,Nunavut,65 - 74,Woman,590,180,430000,98000
+2025-09-01,Nunavut,65 - 74,Man,670,190,493000,123000
+2025-09-01,Nunavut,65 - 74,Unknown / Other,0,0,0,0
+2025-09-01,Nunavut,75+,Woman,320,140,258000,81000
+2025-09-01,Nunavut,75+,Man,320,100,259000,47000
+2025-09-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2025-09-01,Nunavut,Unknown,Woman,0,0,0,0
+2025-09-01,Nunavut,Unknown,Man,0,0,0,0
+2025-09-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2025-09-01,Outside Canada,65 - 74,Woman,25520,90,10188000,75000
+2025-09-01,Outside Canada,65 - 74,Man,24260,100,10300000,72000
+2025-09-01,Outside Canada,65 - 74,Unknown / Other,120,0,36000,0
+2025-09-01,Outside Canada,75+,Woman,50400,150,19112000,150000
+2025-09-01,Outside Canada,75+,Man,50850,90,19395000,78000
+2025-09-01,Outside Canada,75+,Unknown / Other,10,0,3000,0
+2025-09-01,Outside Canada,Unknown,Woman,0,0,0,0
+2025-09-01,Outside Canada,Unknown,Man,0,0,0,0
+2025-09-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2025-09-01,Unknown Residence,65 - 74,Woman,4420,3490,3192000,3150000
+2025-09-01,Unknown Residence,65 - 74,Man,5390,4330,3886000,3844000
+2025-09-01,Unknown Residence,65 - 74,Unknown / Other,10,0,7000,0
+2025-09-01,Unknown Residence,75+,Woman,7920,5600,6165000,4301000
+2025-09-01,Unknown Residence,75+,Man,4880,3500,3818000,2660000
+2025-09-01,Unknown Residence,75+,Unknown / Other,0,0,0,0
+2025-09-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2025-09-01,Unknown Residence,Unknown,Man,0,0,0,0
+2025-09-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2025-09-01,Total,,,7586460,2485150,5496134000,1512923000
+2025-10-01,Newfoundland and Labrador,65 - 74,Woman,39510,15470,29211000,8197000
+2025-10-01,Newfoundland and Labrador,65 - 74,Man,37000,12960,27417000,6724000
+2025-10-01,Newfoundland and Labrador,65 - 74,Unknown / Other,70,20,55000,14000
+2025-10-01,Newfoundland and Labrador,75+,Woman,31770,18190,25824000,9866000
+2025-10-01,Newfoundland and Labrador,75+,Man,25910,12500,21069000,5635000
+2025-10-01,Newfoundland and Labrador,75+,Unknown / Other,0,0,0,0
+2025-10-01,Newfoundland and Labrador,Unknown,Woman,10,10,2000,2000
+2025-10-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2025-10-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2025-10-01,Prince Edward Island,65 - 74,Woman,10500,2950,7726000,1508000
+2025-10-01,Prince Edward Island,65 - 74,Man,9390,2410,6915000,1205000
+2025-10-01,Prince Edward Island,65 - 74,Unknown / Other,10,0,12000,0
+2025-10-01,Prince Edward Island,75+,Woman,9150,4040,7385000,2070000
+2025-10-01,Prince Edward Island,75+,Man,7140,2420,5775000,1069000
+2025-10-01,Prince Edward Island,75+,Unknown / Other,0,0,0,0
+2025-10-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2025-10-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2025-10-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2025-10-01,Nova Scotia,65 - 74,Woman,67400,21600,49553000,11183000
+2025-10-01,Nova Scotia,65 - 74,Man,60740,18680,44751000,9681000
+2025-10-01,Nova Scotia,65 - 74,Unknown / Other,170,60,125000,39000
+2025-10-01,Nova Scotia,75+,Woman,58750,24490,47402000,12130000
+2025-10-01,Nova Scotia,75+,Man,46010,15310,37121000,6298000
+2025-10-01,Nova Scotia,75+,Unknown / Other,0,0,0,0
+2025-10-01,Nova Scotia,Unknown,Woman,0,0,0,0
+2025-10-01,Nova Scotia,Unknown,Man,10,0,2000,0
+2025-10-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2025-10-01,New Brunswick,65 - 74,Woman,55760,20350,41060000,10823000
+2025-10-01,New Brunswick,65 - 74,Man,51730,17560,38183000,9320000
+2025-10-01,New Brunswick,65 - 74,Unknown / Other,120,40,95000,32000
+2025-10-01,New Brunswick,75+,Woman,47270,23480,38214000,12358000
+2025-10-01,New Brunswick,75+,Man,38220,15660,30939000,6890000
+2025-10-01,New Brunswick,75+,Unknown / Other,10,0,2000,0
+2025-10-01,New Brunswick,Unknown,Woman,0,0,0,0
+2025-10-01,New Brunswick,Unknown,Man,0,0,0,0
+2025-10-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2025-10-01,Quebec,65 - 74,Woman,515810,180360,375012000,103155000
+2025-10-01,Quebec,65 - 74,Man,477620,159150,348574000,90175000
+2025-10-01,Quebec,65 - 74,Unknown / Other,280,50,208000,38000
+2025-10-01,Quebec,75+,Woman,493190,233720,391730000,134159000
+2025-10-01,Quebec,75+,Man,382580,144270,305145000,68600000
+2025-10-01,Quebec,75+,Unknown / Other,10,10,5000,4000
+2025-10-01,Quebec,Unknown,Woman,10,10,4000,1000
+2025-10-01,Quebec,Unknown,Man,10,10,5000,2000
+2025-10-01,Quebec,Unknown,Unknown / Other,0,0,0,0
+2025-10-01,Ontario,65 - 74,Woman,762150,239270,525390000,161460000
+2025-10-01,Ontario,65 - 74,Man,680210,207580,470410000,137415000
+2025-10-01,Ontario,65 - 74,Unknown / Other,1320,500,905000,411000
+2025-10-01,Ontario,75+,Woman,743980,266060,552287000,195408000
+2025-10-01,Ontario,75+,Man,572820,162620,429972000,104461000
+2025-10-01,Ontario,75+,Unknown / Other,60,40,30000,44000
+2025-10-01,Ontario,Unknown,Woman,20,10,11000,8000
+2025-10-01,Ontario,Unknown,Man,30,20,23000,8000
+2025-10-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2025-10-01,Manitoba,65 - 74,Woman,68250,18420,49152000,10370000
+2025-10-01,Manitoba,65 - 74,Man,62830,16650,45324000,9501000
+2025-10-01,Manitoba,65 - 74,Unknown / Other,110,30,78000,31000
+2025-10-01,Manitoba,75+,Woman,62510,22910,49438000,12173000
+2025-10-01,Manitoba,75+,Man,46870,12990,37279000,6079000
+2025-10-01,Manitoba,75+,Unknown / Other,0,0,0,0
+2025-10-01,Manitoba,Unknown,Woman,0,0,0,0
+2025-10-01,Manitoba,Unknown,Man,0,0,0,0
+2025-10-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2025-10-01,Saskatchewan,65 - 74,Woman,58920,14390,43266000,8185000
+2025-10-01,Saskatchewan,65 - 74,Man,56060,13540,41350000,7762000
+2025-10-01,Saskatchewan,65 - 74,Unknown / Other,110,40,78000,32000
+2025-10-01,Saskatchewan,75+,Woman,51630,18810,41597000,9516000
+2025-10-01,Saskatchewan,75+,Man,40280,11300,32575000,5189000
+2025-10-01,Saskatchewan,75+,Unknown / Other,10,0,2000,0
+2025-10-01,Saskatchewan,Unknown,Woman,0,0,0,0
+2025-10-01,Saskatchewan,Unknown,Man,0,0,0,0
+2025-10-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2025-10-01,Alberta,65 - 74,Woman,201830,56920,142956000,34424000
+2025-10-01,Alberta,65 - 74,Man,190850,50220,136215000,29599000
+2025-10-01,Alberta,65 - 74,Unknown / Other,390,150,261000,117000
+2025-10-01,Alberta,75+,Woman,166430,61150,127437000,38849000
+2025-10-01,Alberta,75+,Man,133380,38120,103168000,21139000
+2025-10-01,Alberta,75+,Unknown / Other,20,10,6000,11000
+2025-10-01,Alberta,Unknown,Woman,0,0,0,0
+2025-10-01,Alberta,Unknown,Man,10,10,4000,1000
+2025-10-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2025-10-01,British Columbia,65 - 74,Woman,286470,88540,197363000,57905000
+2025-10-01,British Columbia,65 - 74,Man,254930,76690,177702000,48930000
+2025-10-01,British Columbia,65 - 74,Unknown / Other,590,230,407000,184000
+2025-10-01,British Columbia,75+,Woman,274290,99460,202752000,71559000
+2025-10-01,British Columbia,75+,Man,224430,66590,167843000,43114000
+2025-10-01,British Columbia,75+,Unknown / Other,20,10,8000,9000
+2025-10-01,British Columbia,Unknown,Woman,10,10,6000,3000
+2025-10-01,British Columbia,Unknown,Man,10,10,2000,1000
+2025-10-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2025-10-01,Yukon,65 - 74,Woman,1990,420,1453000,229000
+2025-10-01,Yukon,65 - 74,Man,2090,520,1542000,317000
+2025-10-01,Yukon,65 - 74,Unknown / Other,10,10,5000,2000
+2025-10-01,Yukon,75+,Woman,1230,360,981000,197000
+2025-10-01,Yukon,75+,Man,1280,350,1037000,178000
+2025-10-01,Yukon,75+,Unknown / Other,0,0,0,0
+2025-10-01,Yukon,Unknown,Woman,0,0,0,0
+2025-10-01,Yukon,Unknown,Man,0,0,0,0
+2025-10-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2025-10-01,Northwest Territories,65 - 74,Woman,1330,350,976000,226000
+2025-10-01,Northwest Territories,65 - 74,Man,1520,420,1122000,288000
+2025-10-01,Northwest Territories,65 - 74,Unknown / Other,10,10,4000,2000
+2025-10-01,Northwest Territories,75+,Woman,800,330,636000,212000
+2025-10-01,Northwest Territories,75+,Man,800,290,650000,178000
+2025-10-01,Northwest Territories,75+,Unknown / Other,0,0,0,0
+2025-10-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2025-10-01,Northwest Territories,Unknown,Man,0,0,0,0
+2025-10-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2025-10-01,Nunavut,65 - 74,Woman,570,170,428000,98000
+2025-10-01,Nunavut,65 - 74,Man,680,200,497000,129000
+2025-10-01,Nunavut,65 - 74,Unknown / Other,10,0,2000,0
+2025-10-01,Nunavut,75+,Woman,310,140,261000,84000
+2025-10-01,Nunavut,75+,Man,310,90,260000,46000
+2025-10-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2025-10-01,Nunavut,Unknown,Woman,0,0,0,0
+2025-10-01,Nunavut,Unknown,Man,0,0,0,0
+2025-10-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2025-10-01,Outside Canada,65 - 74,Woman,25350,110,10189000,79000
+2025-10-01,Outside Canada,65 - 74,Man,24070,110,10288000,77000
+2025-10-01,Outside Canada,65 - 74,Unknown / Other,150,0,44000,0
+2025-10-01,Outside Canada,75+,Woman,50580,160,19316000,166000
+2025-10-01,Outside Canada,75+,Man,50950,100,19580000,86000
+2025-10-01,Outside Canada,75+,Unknown / Other,10,0,2000,0
+2025-10-01,Outside Canada,Unknown,Woman,0,0,0,0
+2025-10-01,Outside Canada,Unknown,Man,0,0,0,0
+2025-10-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2025-10-01,Unknown Residence,65 - 74,Woman,4360,3450,3166000,3130000
+2025-10-01,Unknown Residence,65 - 74,Man,5320,4260,3853000,3801000
+2025-10-01,Unknown Residence,65 - 74,Unknown / Other,20,10,14000,8000
+2025-10-01,Unknown Residence,75+,Woman,7770,5510,6080000,4271000
+2025-10-01,Unknown Residence,75+,Man,4730,3410,3727000,2622000
+2025-10-01,Unknown Residence,75+,Unknown / Other,0,0,0,0
+2025-10-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2025-10-01,Unknown Residence,Unknown,Man,0,0,0,0
+2025-10-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2025-10-01,Total,,,7594170,2509760,5540931000,1541498000
+2025-11-01,Newfoundland and Labrador,65 - 74,Woman,39540,15440,29241000,8201000
+2025-11-01,Newfoundland and Labrador,65 - 74,Man,37020,12960,27432000,6725000
+2025-11-01,Newfoundland and Labrador,65 - 74,Unknown / Other,90,40,67000,23000
+2025-11-01,Newfoundland and Labrador,75+,Woman,31960,18300,25971000,9928000
+2025-11-01,Newfoundland and Labrador,75+,Man,26060,12580,21188000,5669000
+2025-11-01,Newfoundland and Labrador,75+,Unknown / Other,0,0,0,0
+2025-11-01,Newfoundland and Labrador,Unknown,Woman,0,0,0,0
+2025-11-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2025-11-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2025-11-01,Prince Edward Island,65 - 74,Woman,10500,2960,7725000,1517000
+2025-11-01,Prince Edward Island,65 - 74,Man,9380,2410,6914000,1211000
+2025-11-01,Prince Edward Island,65 - 74,Unknown / Other,20,10,15000,2000
+2025-11-01,Prince Edward Island,75+,Woman,9190,4060,7416000,2082000
+2025-11-01,Prince Edward Island,75+,Man,7190,2430,5813000,1071000
+2025-11-01,Prince Edward Island,75+,Unknown / Other,0,0,0,0
+2025-11-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2025-11-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2025-11-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2025-11-01,Nova Scotia,65 - 74,Woman,67470,21680,49611000,11256000
+2025-11-01,Nova Scotia,65 - 74,Man,60750,18740,44757000,9739000
+2025-11-01,Nova Scotia,65 - 74,Unknown / Other,210,80,155000,54000
+2025-11-01,Nova Scotia,75+,Woman,58970,24630,47575000,12212000
+2025-11-01,Nova Scotia,75+,Man,46210,15370,37288000,6337000
+2025-11-01,Nova Scotia,75+,Unknown / Other,0,0,0,0
+2025-11-01,Nova Scotia,Unknown,Woman,0,0,0,0
+2025-11-01,Nova Scotia,Unknown,Man,0,0,0,0
+2025-11-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2025-11-01,New Brunswick,65 - 74,Woman,55810,20390,41106000,10877000
+2025-11-01,New Brunswick,65 - 74,Man,51830,17610,38264000,9379000
+2025-11-01,New Brunswick,65 - 74,Unknown / Other,170,70,123000,48000
+2025-11-01,New Brunswick,75+,Woman,47430,23580,38336000,12416000
+2025-11-01,New Brunswick,75+,Man,38320,15710,31027000,6924000
+2025-11-01,New Brunswick,75+,Unknown / Other,10,0,2000,0
+2025-11-01,New Brunswick,Unknown,Woman,0,0,0,0
+2025-11-01,New Brunswick,Unknown,Man,0,0,0,0
+2025-11-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2025-11-01,Quebec,65 - 74,Woman,516030,180380,375220000,103296000
+2025-11-01,Quebec,65 - 74,Man,478040,159160,348941000,90432000
+2025-11-01,Quebec,65 - 74,Unknown / Other,390,60,291000,51000
+2025-11-01,Quebec,75+,Woman,494930,234540,393108000,134751000
+2025-11-01,Quebec,75+,Man,384240,144930,306481000,69021000
+2025-11-01,Quebec,75+,Unknown / Other,10,0,4000,0
+2025-11-01,Quebec,Unknown,Woman,10,10,4000,2000
+2025-11-01,Quebec,Unknown,Man,0,0,0,0
+2025-11-01,Quebec,Unknown,Unknown / Other,0,0,0,0
+2025-11-01,Ontario,65 - 74,Woman,764260,240590,526954000,162402000
+2025-11-01,Ontario,65 - 74,Man,682160,208890,471801000,138517000
+2025-11-01,Ontario,65 - 74,Unknown / Other,2240,870,1516000,716000
+2025-11-01,Ontario,75+,Woman,746760,267600,554316000,196747000
+2025-11-01,Ontario,75+,Man,575080,163720,431688000,105227000
+2025-11-01,Ontario,75+,Unknown / Other,60,30,32000,48000
+2025-11-01,Ontario,Unknown,Woman,10,0,8000,0
+2025-11-01,Ontario,Unknown,Man,30,10,18000,5000
+2025-11-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2025-11-01,Manitoba,65 - 74,Woman,68220,18480,49134000,10408000
+2025-11-01,Manitoba,65 - 74,Man,62900,16800,45373000,9597000
+2025-11-01,Manitoba,65 - 74,Unknown / Other,160,70,116000,59000
+2025-11-01,Manitoba,75+,Woman,62730,23000,49609000,12227000
+2025-11-01,Manitoba,75+,Man,47010,13040,37383000,6106000
+2025-11-01,Manitoba,75+,Unknown / Other,0,0,0,0
+2025-11-01,Manitoba,Unknown,Woman,0,0,0,0
+2025-11-01,Manitoba,Unknown,Man,0,0,0,0
+2025-11-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2025-11-01,Saskatchewan,65 - 74,Woman,58980,14470,43316000,8248000
+2025-11-01,Saskatchewan,65 - 74,Man,56150,13630,41412000,7827000
+2025-11-01,Saskatchewan,65 - 74,Unknown / Other,150,70,108000,50000
+2025-11-01,Saskatchewan,75+,Woman,51760,18860,41708000,9553000
+2025-11-01,Saskatchewan,75+,Man,40380,11330,32663000,5213000
+2025-11-01,Saskatchewan,75+,Unknown / Other,0,0,0,0
+2025-11-01,Saskatchewan,Unknown,Woman,0,0,0,0
+2025-11-01,Saskatchewan,Unknown,Man,0,0,0,0
+2025-11-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2025-11-01,Alberta,65 - 74,Woman,202020,57140,143117000,34560000
+2025-11-01,Alberta,65 - 74,Man,191210,50540,136497000,29798000
+2025-11-01,Alberta,65 - 74,Unknown / Other,560,220,386000,176000
+2025-11-01,Alberta,75+,Woman,167190,61520,128012000,39119000
+2025-11-01,Alberta,75+,Man,133920,38410,103603000,21323000
+2025-11-01,Alberta,75+,Unknown / Other,20,20,7000,15000
+2025-11-01,Alberta,Unknown,Woman,0,0,0,0
+2025-11-01,Alberta,Unknown,Man,0,0,0,0
+2025-11-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2025-11-01,British Columbia,65 - 74,Woman,286290,88770,197300000,58054000
+2025-11-01,British Columbia,65 - 74,Man,254810,76920,177676000,49091000
+2025-11-01,British Columbia,65 - 74,Unknown / Other,810,340,563000,263000
+2025-11-01,British Columbia,75+,Woman,275470,100110,203637000,72080000
+2025-11-01,British Columbia,75+,Man,225400,67150,168585000,43524000
+2025-11-01,British Columbia,75+,Unknown / Other,30,20,10000,16000
+2025-11-01,British Columbia,Unknown,Woman,0,0,0,0
+2025-11-01,British Columbia,Unknown,Man,0,0,0,0
+2025-11-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2025-11-01,Yukon,65 - 74,Woman,2000,420,1462000,231000
+2025-11-01,Yukon,65 - 74,Man,2090,530,1537000,322000
+2025-11-01,Yukon,65 - 74,Unknown / Other,0,0,0,0
+2025-11-01,Yukon,75+,Woman,1230,360,985000,197000
+2025-11-01,Yukon,75+,Man,1290,360,1047000,181000
+2025-11-01,Yukon,75+,Unknown / Other,0,0,0,0
+2025-11-01,Yukon,Unknown,Woman,0,0,0,0
+2025-11-01,Yukon,Unknown,Man,0,0,0,0
+2025-11-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2025-11-01,Northwest Territories,65 - 74,Woman,1340,360,979000,225000
+2025-11-01,Northwest Territories,65 - 74,Man,1520,410,1123000,289000
+2025-11-01,Northwest Territories,65 - 74,Unknown / Other,10,10,5000,3000
+2025-11-01,Northwest Territories,75+,Woman,800,320,636000,212000
+2025-11-01,Northwest Territories,75+,Man,800,290,651000,179000
+2025-11-01,Northwest Territories,75+,Unknown / Other,0,0,0,0
+2025-11-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2025-11-01,Northwest Territories,Unknown,Man,0,0,0,0
+2025-11-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2025-11-01,Nunavut,65 - 74,Woman,580,180,428000,98000
+2025-11-01,Nunavut,65 - 74,Man,680,200,499000,132000
+2025-11-01,Nunavut,65 - 74,Unknown / Other,10,10,3000,1000
+2025-11-01,Nunavut,75+,Woman,320,140,264000,85000
+2025-11-01,Nunavut,75+,Man,320,100,262000,47000
+2025-11-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2025-11-01,Nunavut,Unknown,Woman,0,0,0,0
+2025-11-01,Nunavut,Unknown,Man,0,0,0,0
+2025-11-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2025-11-01,Outside Canada,65 - 74,Woman,24730,110,9938000,82000
+2025-11-01,Outside Canada,65 - 74,Man,23240,120,9885000,83000
+2025-11-01,Outside Canada,65 - 74,Unknown / Other,180,0,56000,0
+2025-11-01,Outside Canada,75+,Woman,49950,160,19037000,176000
+2025-11-01,Outside Canada,75+,Man,50050,100,19150000,88000
+2025-11-01,Outside Canada,75+,Unknown / Other,10,0,3000,0
+2025-11-01,Outside Canada,Unknown,Woman,0,0,0,0
+2025-11-01,Outside Canada,Unknown,Man,0,0,0,0
+2025-11-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2025-11-01,Unknown Residence,65 - 74,Woman,4170,3270,3031000,2965000
+2025-11-01,Unknown Residence,65 - 74,Man,5110,4080,3705000,3638000
+2025-11-01,Unknown Residence,65 - 74,Unknown / Other,30,10,21000,9000
+2025-11-01,Unknown Residence,75+,Woman,7290,5170,5724000,3991000
+2025-11-01,Unknown Residence,75+,Man,4440,3200,3516000,2461000
+2025-11-01,Unknown Residence,75+,Unknown / Other,0,0,0,0
+2025-11-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2025-11-01,Unknown Residence,Unknown,Man,0,0,0,0
+2025-11-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2025-11-01,Total,,,7610820,2520640,5554595000,1549906000
+2025-12-01,Newfoundland and Labrador,65 - 74,Woman,39580,15450,29271000,8228000
+2025-12-01,Newfoundland and Labrador,65 - 74,Man,37060,12990,27459000,6767000
+2025-12-01,Newfoundland and Labrador,65 - 74,Unknown / Other,110,40,83000,30000
+2025-12-01,Newfoundland and Labrador,75+,Woman,32110,18370,26092000,9978000
+2025-12-01,Newfoundland and Labrador,75+,Man,26180,12620,21295000,5696000
+2025-12-01,Newfoundland and Labrador,75+,Unknown / Other,0,0,0,0
+2025-12-01,Newfoundland and Labrador,Unknown,Woman,0,0,0,0
+2025-12-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2025-12-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2025-12-01,Prince Edward Island,65 - 74,Woman,10560,3000,7763000,1532000
+2025-12-01,Prince Edward Island,65 - 74,Man,9400,2420,6935000,1226000
+2025-12-01,Prince Edward Island,65 - 74,Unknown / Other,30,10,19000,4000
+2025-12-01,Prince Edward Island,75+,Woman,9220,4080,7438000,2100000
+2025-12-01,Prince Edward Island,75+,Man,7200,2430,5821000,1073000
+2025-12-01,Prince Edward Island,75+,Unknown / Other,0,0,0,0
+2025-12-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2025-12-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2025-12-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2025-12-01,Nova Scotia,65 - 74,Woman,67640,21760,49736000,11331000
+2025-12-01,Nova Scotia,65 - 74,Man,60870,18810,44842000,9812000
+2025-12-01,Nova Scotia,65 - 74,Unknown / Other,280,110,207000,82000
+2025-12-01,Nova Scotia,75+,Woman,59100,24700,47690000,12266000
+2025-12-01,Nova Scotia,75+,Man,46340,15440,37401000,6381000
+2025-12-01,Nova Scotia,75+,Unknown / Other,0,0,0,0
+2025-12-01,Nova Scotia,Unknown,Woman,0,0,0,0
+2025-12-01,Nova Scotia,Unknown,Man,0,0,0,0
+2025-12-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2025-12-01,New Brunswick,65 - 74,Woman,55920,20500,41183000,10971000
+2025-12-01,New Brunswick,65 - 74,Man,51920,17680,38331000,9452000
+2025-12-01,New Brunswick,65 - 74,Unknown / Other,200,80,155000,64000
+2025-12-01,New Brunswick,75+,Woman,47570,23660,38450000,12503000
+2025-12-01,New Brunswick,75+,Man,38430,15770,31118000,6956000
+2025-12-01,New Brunswick,75+,Unknown / Other,0,0,0,0
+2025-12-01,New Brunswick,Unknown,Woman,0,0,0,0
+2025-12-01,New Brunswick,Unknown,Man,0,0,0,0
+2025-12-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2025-12-01,Quebec,65 - 74,Woman,518400,182040,376963000,105068000
+2025-12-01,Quebec,65 - 74,Man,480920,161230,351075000,92581000
+2025-12-01,Quebec,65 - 74,Unknown / Other,570,90,428000,71000
+2025-12-01,Quebec,75+,Woman,499850,237770,397035000,137289000
+2025-12-01,Quebec,75+,Man,387340,146890,308968000,70529000
+2025-12-01,Quebec,75+,Unknown / Other,10,0,7000,0
+2025-12-01,Quebec,Unknown,Woman,0,0,0,0
+2025-12-01,Quebec,Unknown,Man,0,0,0,0
+2025-12-01,Quebec,Unknown,Unknown / Other,0,0,0,0
+2025-12-01,Ontario,65 - 74,Woman,767430,242170,529207000,163484000
+2025-12-01,Ontario,65 - 74,Man,684490,210380,473511000,139565000
+2025-12-01,Ontario,65 - 74,Unknown / Other,3530,1400,2372000,1157000
+2025-12-01,Ontario,75+,Woman,748830,268870,555861000,197800000
+2025-12-01,Ontario,75+,Man,576830,164820,432994000,105884000
+2025-12-01,Ontario,75+,Unknown / Other,90,60,42000,65000
+2025-12-01,Ontario,Unknown,Woman,10,0,7000,0
+2025-12-01,Ontario,Unknown,Man,10,0,10000,0
+2025-12-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2025-12-01,Manitoba,65 - 74,Woman,68460,18620,49309000,10496000
+2025-12-01,Manitoba,65 - 74,Man,63120,16930,45534000,9679000
+2025-12-01,Manitoba,65 - 74,Unknown / Other,250,120,178000,103000
+2025-12-01,Manitoba,75+,Woman,62900,23060,49743000,12280000
+2025-12-01,Manitoba,75+,Man,47170,13080,37518000,6134000
+2025-12-01,Manitoba,75+,Unknown / Other,0,0,0,0
+2025-12-01,Manitoba,Unknown,Woman,0,0,0,0
+2025-12-01,Manitoba,Unknown,Man,0,0,0,0
+2025-12-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2025-12-01,Saskatchewan,65 - 74,Woman,59250,14560,43512000,8318000
+2025-12-01,Saskatchewan,65 - 74,Man,56340,13760,41551000,7921000
+2025-12-01,Saskatchewan,65 - 74,Unknown / Other,210,90,147000,72000
+2025-12-01,Saskatchewan,75+,Woman,51850,18900,41782000,9588000
+2025-12-01,Saskatchewan,75+,Man,40470,11330,32743000,5223000
+2025-12-01,Saskatchewan,75+,Unknown / Other,0,0,0,0
+2025-12-01,Saskatchewan,Unknown,Woman,0,0,0,0
+2025-12-01,Saskatchewan,Unknown,Man,0,0,0,0
+2025-12-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2025-12-01,Alberta,65 - 74,Woman,203390,57660,144117000,34919000
+2025-12-01,Alberta,65 - 74,Man,192220,50960,137261000,30049000
+2025-12-01,Alberta,65 - 74,Unknown / Other,850,360,579000,277000
+2025-12-01,Alberta,75+,Woman,167730,61800,128417000,39355000
+2025-12-01,Alberta,75+,Man,134450,38650,104012000,21490000
+2025-12-01,Alberta,75+,Unknown / Other,20,10,9000,17000
+2025-12-01,Alberta,Unknown,Woman,0,0,0,0
+2025-12-01,Alberta,Unknown,Man,0,0,0,0
+2025-12-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2025-12-01,British Columbia,65 - 74,Woman,287230,89270,197977000,58392000
+2025-12-01,British Columbia,65 - 74,Man,255770,77530,178401000,49477000
+2025-12-01,British Columbia,65 - 74,Unknown / Other,1200,500,829000,395000
+2025-12-01,British Columbia,75+,Woman,276500,100720,204401000,72564000
+2025-12-01,British Columbia,75+,Man,226080,67550,169090000,43786000
+2025-12-01,British Columbia,75+,Unknown / Other,40,30,12000,24000
+2025-12-01,British Columbia,Unknown,Woman,0,0,0,0
+2025-12-01,British Columbia,Unknown,Man,0,0,0,0
+2025-12-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2025-12-01,Yukon,65 - 74,Woman,1990,410,1459000,230000
+2025-12-01,Yukon,65 - 74,Man,2100,530,1543000,323000
+2025-12-01,Yukon,65 - 74,Unknown / Other,10,0,9000,0
+2025-12-01,Yukon,75+,Woman,1250,380,998000,203000
+2025-12-01,Yukon,75+,Man,1300,360,1058000,185000
+2025-12-01,Yukon,75+,Unknown / Other,0,0,0,0
+2025-12-01,Yukon,Unknown,Woman,0,0,0,0
+2025-12-01,Yukon,Unknown,Man,0,0,0,0
+2025-12-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2025-12-01,Northwest Territories,65 - 74,Woman,1340,360,990000,227000
+2025-12-01,Northwest Territories,65 - 74,Man,1530,420,1129000,296000
+2025-12-01,Northwest Territories,65 - 74,Unknown / Other,20,10,10000,3000
+2025-12-01,Northwest Territories,75+,Woman,800,320,640000,217000
+2025-12-01,Northwest Territories,75+,Man,810,300,651000,180000
+2025-12-01,Northwest Territories,75+,Unknown / Other,0,0,0,0
+2025-12-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2025-12-01,Northwest Territories,Unknown,Man,0,0,0,0
+2025-12-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2025-12-01,Nunavut,65 - 74,Woman,580,170,434000,99000
+2025-12-01,Nunavut,65 - 74,Man,680,200,503000,131000
+2025-12-01,Nunavut,65 - 74,Unknown / Other,10,10,3000,1000
+2025-12-01,Nunavut,75+,Woman,320,150,263000,89000
+2025-12-01,Nunavut,75+,Man,320,100,262000,46000
+2025-12-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2025-12-01,Nunavut,Unknown,Woman,0,0,0,0
+2025-12-01,Nunavut,Unknown,Man,0,0,0,0
+2025-12-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2025-12-01,Outside Canada,65 - 74,Woman,24760,110,9942000,84000
+2025-12-01,Outside Canada,65 - 74,Man,23280,140,9880000,94000
+2025-12-01,Outside Canada,65 - 74,Unknown / Other,230,0,75000,0
+2025-12-01,Outside Canada,75+,Woman,50220,190,19138000,183000
+2025-12-01,Outside Canada,75+,Man,50290,110,19263000,97000
+2025-12-01,Outside Canada,75+,Unknown / Other,10,0,5000,0
+2025-12-01,Outside Canada,Unknown,Woman,0,0,0,0
+2025-12-01,Outside Canada,Unknown,Man,0,0,0,0
+2025-12-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2025-12-01,Unknown Residence,65 - 74,Woman,2450,1650,1763000,1399000
+2025-12-01,Unknown Residence,65 - 74,Man,3000,2130,2156000,1783000
+2025-12-01,Unknown Residence,65 - 74,Unknown / Other,40,10,33000,10000
+2025-12-01,Unknown Residence,75+,Woman,3340,2280,2570000,1758000
+2025-12-01,Unknown Residence,75+,Man,2270,1610,1770000,1192000
+2025-12-01,Unknown Residence,75+,Unknown / Other,0,0,0,0
+2025-12-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2025-12-01,Unknown Residence,Unknown,Man,0,0,0,0
+2025-12-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2025-12-01,Total,,,7636530,2533040,5573454000,1559361000
+2026-01-01,Newfoundland and Labrador,65 - 74,Woman,39530,15380,29319000,8226000
+2026-01-01,Newfoundland and Labrador,65 - 74,Man,37030,12860,27520000,6732000
+2026-01-01,Newfoundland and Labrador,65 - 74,Unknown / Other,140,60,106000,45000
+2026-01-01,Newfoundland and Labrador,75+,Woman,32240,18420,26278000,10049000
+2026-01-01,Newfoundland and Labrador,75+,Man,26290,12680,21447000,5745000
+2026-01-01,Newfoundland and Labrador,75+,Unknown / Other,0,0,0,0
+2026-01-01,Newfoundland and Labrador,Unknown,Woman,0,0,0,0
+2026-01-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2026-01-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2026-01-01,Prince Edward Island,65 - 74,Woman,10550,2990,7791000,1533000
+2026-01-01,Prince Edward Island,65 - 74,Man,9390,2400,6950000,1220000
+2026-01-01,Prince Edward Island,65 - 74,Unknown / Other,30,0,22000,0
+2026-01-01,Prince Edward Island,75+,Woman,9240,4080,7478000,2120000
+2026-01-01,Prince Edward Island,75+,Man,7230,2470,5859000,1089000
+2026-01-01,Prince Edward Island,75+,Unknown / Other,0,0,0,0
+2026-01-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2026-01-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2026-01-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2026-01-01,Nova Scotia,65 - 74,Woman,67640,21760,49884000,11380000
+2026-01-01,Nova Scotia,65 - 74,Man,60880,18760,44987000,9844000
+2026-01-01,Nova Scotia,65 - 74,Unknown / Other,330,140,245000,105000
+2026-01-01,Nova Scotia,75+,Woman,59190,24780,47907000,12369000
+2026-01-01,Nova Scotia,75+,Man,46460,15510,37615000,6436000
+2026-01-01,Nova Scotia,75+,Unknown / Other,0,0,0,0
+2026-01-01,Nova Scotia,Unknown,Woman,0,0,0,0
+2026-01-01,Nova Scotia,Unknown,Man,0,0,0,0
+2026-01-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2026-01-01,New Brunswick,65 - 74,Woman,55910,20420,41300000,10967000
+2026-01-01,New Brunswick,65 - 74,Man,51920,17590,38453000,9466000
+2026-01-01,New Brunswick,65 - 74,Unknown / Other,250,100,186000,79000
+2026-01-01,New Brunswick,75+,Woman,47690,23720,38662000,12597000
+2026-01-01,New Brunswick,75+,Man,38540,15840,31293000,7011000
+2026-01-01,New Brunswick,75+,Unknown / Other,0,0,0,0
+2026-01-01,New Brunswick,Unknown,Woman,0,0,0,0
+2026-01-01,New Brunswick,Unknown,Man,0,0,0,0
+2026-01-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2026-01-01,Quebec,65 - 74,Woman,519480,181770,378982000,105445000
+2026-01-01,Quebec,65 - 74,Man,482230,161090,353241000,93083000
+2026-01-01,Quebec,65 - 74,Unknown / Other,850,120,633000,102000
+2026-01-01,Quebec,75+,Woman,501210,238540,399299000,138271000
+2026-01-01,Quebec,75+,Man,388530,147530,310840000,71177000
+2026-01-01,Quebec,75+,Unknown / Other,10,0,8000,0
+2026-01-01,Quebec,Unknown,Woman,10,10,2000,2000
+2026-01-01,Quebec,Unknown,Man,0,0,0,0
+2026-01-01,Quebec,Unknown,Unknown / Other,0,0,0,0
+2026-01-01,Ontario,65 - 74,Woman,771250,242700,533592000,164496000
+2026-01-01,Ontario,65 - 74,Man,688040,210900,477603000,140546000
+2026-01-01,Ontario,65 - 74,Unknown / Other,5130,2020,3449000,1649000
+2026-01-01,Ontario,75+,Woman,750230,269880,558531000,199344000
+2026-01-01,Ontario,75+,Man,578040,165640,435174000,106787000
+2026-01-01,Ontario,75+,Unknown / Other,110,70,49000,87000
+2026-01-01,Ontario,Unknown,Woman,0,0,0,0
+2026-01-01,Ontario,Unknown,Man,0,0,0,0
+2026-01-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2026-01-01,Manitoba,65 - 74,Woman,68600,18640,49551000,10557000
+2026-01-01,Manitoba,65 - 74,Man,63300,16960,45802000,9741000
+2026-01-01,Manitoba,65 - 74,Unknown / Other,330,150,232000,132000
+2026-01-01,Manitoba,75+,Woman,62900,23050,49900000,12356000
+2026-01-01,Manitoba,75+,Man,47180,13090,37633000,6173000
+2026-01-01,Manitoba,75+,Unknown / Other,10,10,1000,5000
+2026-01-01,Manitoba,Unknown,Woman,0,0,0,0
+2026-01-01,Manitoba,Unknown,Man,0,0,0,0
+2026-01-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2026-01-01,Saskatchewan,65 - 74,Woman,59340,14530,43704000,8336000
+2026-01-01,Saskatchewan,65 - 74,Man,56460,13730,41761000,7966000
+2026-01-01,Saskatchewan,65 - 74,Unknown / Other,270,120,193000,96000
+2026-01-01,Saskatchewan,75+,Woman,51900,18910,41939000,9656000
+2026-01-01,Saskatchewan,75+,Man,40510,11360,32885000,5270000
+2026-01-01,Saskatchewan,75+,Unknown / Other,0,0,0,0
+2026-01-01,Saskatchewan,Unknown,Woman,0,0,0,0
+2026-01-01,Saskatchewan,Unknown,Man,0,0,0,0
+2026-01-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2026-01-01,Alberta,65 - 74,Woman,204140,57780,145079000,35177000
+2026-01-01,Alberta,65 - 74,Man,192870,51080,138139000,30264000
+2026-01-01,Alberta,65 - 74,Unknown / Other,1130,450,772000,345000
+2026-01-01,Alberta,75+,Woman,168170,62000,129139000,39697000
+2026-01-01,Alberta,75+,Man,134820,38770,104628000,21643000
+2026-01-01,Alberta,75+,Unknown / Other,30,20,13000,21000
+2026-01-01,Alberta,Unknown,Woman,0,0,0,0
+2026-01-01,Alberta,Unknown,Man,0,0,0,0
+2026-01-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2026-01-01,British Columbia,65 - 74,Woman,287700,89380,198910000,58632000
+2026-01-01,British Columbia,65 - 74,Man,256370,77750,179380000,49878000
+2026-01-01,British Columbia,65 - 74,Unknown / Other,1620,660,1108000,521000
+2026-01-01,British Columbia,75+,Woman,277270,101220,205570000,73239000
+2026-01-01,British Columbia,75+,Man,226680,67890,170055000,44140000
+2026-01-01,British Columbia,75+,Unknown / Other,30,20,12000,25000
+2026-01-01,British Columbia,Unknown,Woman,0,0,0,0
+2026-01-01,British Columbia,Unknown,Man,0,0,0,0
+2026-01-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2026-01-01,Yukon,65 - 74,Woman,2020,420,1478000,231000
+2026-01-01,Yukon,65 - 74,Man,2090,530,1548000,327000
+2026-01-01,Yukon,65 - 74,Unknown / Other,10,0,10000,0
+2026-01-01,Yukon,75+,Woman,1250,370,1006000,204000
+2026-01-01,Yukon,75+,Man,1320,370,1068000,189000
+2026-01-01,Yukon,75+,Unknown / Other,0,0,0,0
+2026-01-01,Yukon,Unknown,Woman,0,0,0,0
+2026-01-01,Yukon,Unknown,Man,0,0,0,0
+2026-01-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2026-01-01,Northwest Territories,65 - 74,Woman,1350,350,1003000,225000
+2026-01-01,Northwest Territories,65 - 74,Man,1540,420,1136000,295000
+2026-01-01,Northwest Territories,65 - 74,Unknown / Other,20,10,11000,4000
+2026-01-01,Northwest Territories,75+,Woman,810,330,646000,219000
+2026-01-01,Northwest Territories,75+,Man,820,310,660000,185000
+2026-01-01,Northwest Territories,75+,Unknown / Other,0,0,0,0
+2026-01-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2026-01-01,Northwest Territories,Unknown,Man,0,0,0,0
+2026-01-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2026-01-01,Nunavut,65 - 74,Woman,590,170,440000,101000
+2026-01-01,Nunavut,65 - 74,Man,680,210,505000,134000
+2026-01-01,Nunavut,65 - 74,Unknown / Other,0,0,0,0
+2026-01-01,Nunavut,75+,Woman,320,150,265000,89000
+2026-01-01,Nunavut,75+,Man,330,90,273000,48000
+2026-01-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2026-01-01,Nunavut,Unknown,Woman,0,0,0,0
+2026-01-01,Nunavut,Unknown,Man,0,0,0,0
+2026-01-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2026-01-01,Outside Canada,65 - 74,Woman,24770,120,9984000,90000
+2026-01-01,Outside Canada,65 - 74,Man,23320,150,9928000,102000
+2026-01-01,Outside Canada,65 - 74,Unknown / Other,300,10,100000,2000
+2026-01-01,Outside Canada,75+,Woman,50370,180,19268000,176000
+2026-01-01,Outside Canada,75+,Man,50440,120,19410000,99000
+2026-01-01,Outside Canada,75+,Unknown / Other,20,0,5000,0
+2026-01-01,Outside Canada,Unknown,Woman,0,0,0,0
+2026-01-01,Outside Canada,Unknown,Man,0,0,0,0
+2026-01-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2026-01-01,Unknown Residence,65 - 74,Woman,2470,1640,1787000,1399000
+2026-01-01,Unknown Residence,65 - 74,Man,2990,2110,2152000,1769000
+2026-01-01,Unknown Residence,65 - 74,Unknown / Other,60,10,47000,12000
+2026-01-01,Unknown Residence,75+,Woman,3250,2230,2517000,1735000
+2026-01-01,Unknown Residence,75+,Man,2240,1580,1755000,1186000
+2026-01-01,Unknown Residence,75+,Unknown / Other,0,0,0,0
+2026-01-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2026-01-01,Unknown Residence,Unknown,Man,0,0,0,0
+2026-01-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2026-01-01,Total,,,7660670,2539670,5608136000,1570719000
+2026-02-01,Newfoundland and Labrador,65 - 74,Woman,39560,15310,29345000,8202000
+2026-02-01,Newfoundland and Labrador,65 - 74,Man,37030,12800,27524000,6717000
+2026-02-01,Newfoundland and Labrador,65 - 74,Unknown / Other,180,80,135000,62000
+2026-02-01,Newfoundland and Labrador,75+,Woman,32380,18480,26394000,10077000
+2026-02-01,Newfoundland and Labrador,75+,Man,26430,12740,21563000,5773000
+2026-02-01,Newfoundland and Labrador,75+,Unknown / Other,10,0,2000,0
+2026-02-01,Newfoundland and Labrador,Unknown,Woman,0,0,0,0
+2026-02-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2026-02-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2026-02-01,Prince Edward Island,65 - 74,Woman,10560,2990,7792000,1534000
+2026-02-01,Prince Edward Island,65 - 74,Man,9420,2400,6964000,1215000
+2026-02-01,Prince Edward Island,65 - 74,Unknown / Other,40,10,29000,7000
+2026-02-01,Prince Edward Island,75+,Woman,9280,4100,7507000,2134000
+2026-02-01,Prince Edward Island,75+,Man,7240,2460,5867000,1084000
+2026-02-01,Prince Edward Island,75+,Unknown / Other,0,0,0,0
+2026-02-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2026-02-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2026-02-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2026-02-01,Nova Scotia,65 - 74,Woman,67780,21760,49984000,11392000
+2026-02-01,Nova Scotia,65 - 74,Man,61080,18750,45126000,9847000
+2026-02-01,Nova Scotia,65 - 74,Unknown / Other,400,170,291000,130000
+2026-02-01,Nova Scotia,75+,Woman,59370,24830,48054000,12403000
+2026-02-01,Nova Scotia,75+,Man,46600,15560,37732000,6463000
+2026-02-01,Nova Scotia,75+,Unknown / Other,0,0,0,0
+2026-02-01,Nova Scotia,Unknown,Woman,0,0,0,0
+2026-02-01,Nova Scotia,Unknown,Man,0,0,0,0
+2026-02-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2026-02-01,New Brunswick,65 - 74,Woman,56000,20420,41363000,10967000
+2026-02-01,New Brunswick,65 - 74,Man,51910,17590,38436000,9468000
+2026-02-01,New Brunswick,65 - 74,Unknown / Other,300,140,224000,104000
+2026-02-01,New Brunswick,75+,Woman,47820,23760,38769000,12626000
+2026-02-01,New Brunswick,75+,Man,38700,15890,31422000,7033000
+2026-02-01,New Brunswick,75+,Unknown / Other,0,0,0,0
+2026-02-01,New Brunswick,Unknown,Woman,0,0,0,0
+2026-02-01,New Brunswick,Unknown,Man,0,0,0,0
+2026-02-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2026-02-01,Quebec,65 - 74,Woman,519770,181180,379258000,105206000
+2026-02-01,Quebec,65 - 74,Man,482850,160470,353775000,92925000
+2026-02-01,Quebec,65 - 74,Unknown / Other,1120,170,825000,135000
+2026-02-01,Quebec,75+,Woman,502270,238710,400141000,138445000
+2026-02-01,Quebec,75+,Man,389620,147810,311722000,71386000
+2026-02-01,Quebec,75+,Unknown / Other,20,10,8000,7000
+2026-02-01,Quebec,Unknown,Woman,10,10,2000,7000
+2026-02-01,Quebec,Unknown,Man,0,0,0,0
+2026-02-01,Quebec,Unknown,Unknown / Other,0,0,0,0
+2026-02-01,Ontario,65 - 74,Woman,772590,242780,534507000,164531000
+2026-02-01,Ontario,65 - 74,Man,689420,210760,478614000,140483000
+2026-02-01,Ontario,65 - 74,Unknown / Other,6130,2450,4110000,1988000
+2026-02-01,Ontario,75+,Woman,752540,270610,560219000,200092000
+2026-02-01,Ontario,75+,Man,580250,166410,436765000,107416000
+2026-02-01,Ontario,75+,Unknown / Other,130,80,52000,104000
+2026-02-01,Ontario,Unknown,Woman,0,0,0,0
+2026-02-01,Ontario,Unknown,Man,0,0,0,0
+2026-02-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2026-02-01,Manitoba,65 - 74,Woman,68630,18630,49574000,10564000
+2026-02-01,Manitoba,65 - 74,Man,63430,16990,45890000,9789000
+2026-02-01,Manitoba,65 - 74,Unknown / Other,390,180,269000,149000
+2026-02-01,Manitoba,75+,Woman,63040,23080,50006000,12382000
+2026-02-01,Manitoba,75+,Man,47280,13130,37710000,6202000
+2026-02-01,Manitoba,75+,Unknown / Other,10,10,1000,6000
+2026-02-01,Manitoba,Unknown,Woman,0,0,0,0
+2026-02-01,Manitoba,Unknown,Man,0,0,0,0
+2026-02-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2026-02-01,Saskatchewan,65 - 74,Woman,59440,14530,43788000,8351000
+2026-02-01,Saskatchewan,65 - 74,Man,56570,13730,41853000,7982000
+2026-02-01,Saskatchewan,65 - 74,Unknown / Other,310,130,227000,109000
+2026-02-01,Saskatchewan,75+,Woman,51970,18900,42011000,9667000
+2026-02-01,Saskatchewan,75+,Man,40610,11400,32965000,5289000
+2026-02-01,Saskatchewan,75+,Unknown / Other,0,0,0,0
+2026-02-01,Saskatchewan,Unknown,Woman,0,0,0,0
+2026-02-01,Saskatchewan,Unknown,Man,0,0,0,0
+2026-02-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2026-02-01,Alberta,65 - 74,Woman,204560,57850,145390000,35216000
+2026-02-01,Alberta,65 - 74,Man,193320,51180,138479000,30338000
+2026-02-01,Alberta,65 - 74,Unknown / Other,1290,530,879000,393000
+2026-02-01,Alberta,75+,Woman,168740,62180,129574000,39894000
+2026-02-01,Alberta,75+,Man,135310,38880,105018000,21724000
+2026-02-01,Alberta,75+,Unknown / Other,30,20,13000,24000
+2026-02-01,Alberta,Unknown,Woman,0,0,0,0
+2026-02-01,Alberta,Unknown,Man,0,0,0,0
+2026-02-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2026-02-01,British Columbia,65 - 74,Woman,287830,89310,199038000,58609000
+2026-02-01,British Columbia,65 - 74,Man,256650,77690,179626000,49839000
+2026-02-01,British Columbia,65 - 74,Unknown / Other,1910,780,1295000,608000
+2026-02-01,British Columbia,75+,Woman,278240,101550,206272000,73505000
+2026-02-01,British Columbia,75+,Man,227500,68230,170664000,44409000
+2026-02-01,British Columbia,75+,Unknown / Other,30,20,14000,29000
+2026-02-01,British Columbia,Unknown,Woman,0,0,0,0
+2026-02-01,British Columbia,Unknown,Man,0,0,0,0
+2026-02-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2026-02-01,Yukon,65 - 74,Woman,2010,410,1478000,229000
+2026-02-01,Yukon,65 - 74,Man,2090,530,1542000,326000
+2026-02-01,Yukon,65 - 74,Unknown / Other,20,10,12000,4000
+2026-02-01,Yukon,75+,Woman,1250,370,1007000,205000
+2026-02-01,Yukon,75+,Man,1330,370,1073000,187000
+2026-02-01,Yukon,75+,Unknown / Other,0,0,0,0
+2026-02-01,Yukon,Unknown,Woman,0,0,0,0
+2026-02-01,Yukon,Unknown,Man,0,0,0,0
+2026-02-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2026-02-01,Northwest Territories,65 - 74,Woman,1370,360,1008000,225000
+2026-02-01,Northwest Territories,65 - 74,Man,1520,410,1128000,291000
+2026-02-01,Northwest Territories,65 - 74,Unknown / Other,10,0,13000,0
+2026-02-01,Northwest Territories,75+,Woman,810,340,645000,219000
+2026-02-01,Northwest Territories,75+,Man,830,310,667000,187000
+2026-02-01,Northwest Territories,75+,Unknown / Other,10,0,2000,0
+2026-02-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2026-02-01,Northwest Territories,Unknown,Man,0,0,0,0
+2026-02-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2026-02-01,Nunavut,65 - 74,Woman,590,170,440000,102000
+2026-02-01,Nunavut,65 - 74,Man,680,200,505000,136000
+2026-02-01,Nunavut,65 - 74,Unknown / Other,10,10,5000,1000
+2026-02-01,Nunavut,75+,Woman,320,150,269000,91000
+2026-02-01,Nunavut,75+,Man,330,100,276000,49000
+2026-02-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2026-02-01,Nunavut,Unknown,Woman,0,0,0,0
+2026-02-01,Nunavut,Unknown,Man,0,0,0,0
+2026-02-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2026-02-01,Outside Canada,65 - 74,Woman,24770,110,9993000,90000
+2026-02-01,Outside Canada,65 - 74,Man,23320,140,9949000,104000
+2026-02-01,Outside Canada,65 - 74,Unknown / Other,320,0,113000,0
+2026-02-01,Outside Canada,75+,Woman,50590,180,19355000,178000
+2026-02-01,Outside Canada,75+,Man,50690,130,19525000,100000
+2026-02-01,Outside Canada,75+,Unknown / Other,30,0,8000,0
+2026-02-01,Outside Canada,Unknown,Woman,0,0,0,0
+2026-02-01,Outside Canada,Unknown,Man,0,0,0,0
+2026-02-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2026-02-01,Unknown Residence,65 - 74,Woman,2790,1720,2003000,1439000
+2026-02-01,Unknown Residence,65 - 74,Man,3190,2120,2303000,1760000
+2026-02-01,Unknown Residence,65 - 74,Unknown / Other,140,40,104000,31000
+2026-02-01,Unknown Residence,75+,Woman,3290,2240,2537000,1741000
+2026-02-01,Unknown Residence,75+,Man,2250,1560,1764000,1174000
+2026-02-01,Unknown Residence,75+,Unknown / Other,0,0,0,0
+2026-02-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2026-02-01,Unknown Residence,Unknown,Man,0,0,0,0
+2026-02-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2026-02-01,Total,,,7680470,2542570,5622823000,1573926000
+2026-03-01,Newfoundland and Labrador,65 - 74,Woman,39610,15290,29372000,8191000
+2026-03-01,Newfoundland and Labrador,65 - 74,Man,37040,12740,27538000,6686000
+2026-03-01,Newfoundland and Labrador,65 - 74,Unknown / Other,220,100,163000,72000
+2026-03-01,Newfoundland and Labrador,75+,Woman,32440,18500,26440000,10099000
+2026-03-01,Newfoundland and Labrador,75+,Man,26480,12730,21597000,5763000
+2026-03-01,Newfoundland and Labrador,75+,Unknown / Other,10,0,2000,0
+2026-03-01,Newfoundland and Labrador,Unknown,Woman,0,0,0,0
+2026-03-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2026-03-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2026-03-01,Prince Edward Island,65 - 74,Woman,10570,3000,7794000,1540000
+2026-03-01,Prince Edward Island,65 - 74,Man,9430,2380,6974000,1213000
+2026-03-01,Prince Edward Island,65 - 74,Unknown / Other,40,10,33000,8000
+2026-03-01,Prince Edward Island,75+,Woman,9300,4100,7521000,2132000
+2026-03-01,Prince Edward Island,75+,Man,7240,2450,5867000,1079000
+2026-03-01,Prince Edward Island,75+,Unknown / Other,0,0,0,0
+2026-03-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2026-03-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2026-03-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2026-03-01,Nova Scotia,65 - 74,Woman,67880,21720,50062000,11375000
+2026-03-01,Nova Scotia,65 - 74,Man,61160,18740,45190000,9853000
+2026-03-01,Nova Scotia,65 - 74,Unknown / Other,460,200,345000,155000
+2026-03-01,Nova Scotia,75+,Woman,59510,24870,48164000,12443000
+2026-03-01,Nova Scotia,75+,Man,46660,15560,37775000,6457000
+2026-03-01,Nova Scotia,75+,Unknown / Other,0,0,0,0
+2026-03-01,Nova Scotia,Unknown,Woman,0,0,0,0
+2026-03-01,Nova Scotia,Unknown,Man,0,0,0,0
+2026-03-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2026-03-01,New Brunswick,65 - 74,Woman,56060,20390,41410000,10948000
+2026-03-01,New Brunswick,65 - 74,Man,52010,17590,38507000,9456000
+2026-03-01,New Brunswick,65 - 74,Unknown / Other,340,150,251000,114000
+2026-03-01,New Brunswick,75+,Woman,47920,23790,38846000,12660000
+2026-03-01,New Brunswick,75+,Man,38720,15870,31446000,7029000
+2026-03-01,New Brunswick,75+,Unknown / Other,0,0,0,0
+2026-03-01,New Brunswick,Unknown,Woman,0,0,0,0
+2026-03-01,New Brunswick,Unknown,Man,0,0,0,0
+2026-03-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2026-03-01,Quebec,65 - 74,Woman,520600,181150,379891000,105255000
+2026-03-01,Quebec,65 - 74,Man,483640,160230,354416000,92914000
+2026-03-01,Quebec,65 - 74,Unknown / Other,1330,200,977000,158000
+2026-03-01,Quebec,75+,Woman,503280,238880,400936000,138580000
+2026-03-01,Quebec,75+,Man,390610,148040,312504000,71585000
+2026-03-01,Quebec,75+,Unknown / Other,10,0,9000,0
+2026-03-01,Quebec,Unknown,Woman,0,0,0,0
+2026-03-01,Quebec,Unknown,Man,10,10,3000,3000
+2026-03-01,Quebec,Unknown,Unknown / Other,0,0,0,0
+2026-03-01,Ontario,65 - 74,Woman,773660,243260,535270000,164898000
+2026-03-01,Ontario,65 - 74,Man,690880,210720,479728000,140519000
+2026-03-01,Ontario,65 - 74,Unknown / Other,7110,2870,4745000,2351000
+2026-03-01,Ontario,75+,Woman,754330,271350,561541000,200649000
+2026-03-01,Ontario,75+,Man,581650,166980,437737000,107864000
+2026-03-01,Ontario,75+,Unknown / Other,190,100,79000,138000
+2026-03-01,Ontario,Unknown,Woman,0,0,0,0
+2026-03-01,Ontario,Unknown,Man,0,0,0,0
+2026-03-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2026-03-01,Manitoba,65 - 74,Woman,68710,18650,49639000,10577000
+2026-03-01,Manitoba,65 - 74,Man,63570,17030,45981000,9805000
+2026-03-01,Manitoba,65 - 74,Unknown / Other,460,200,320000,168000
+2026-03-01,Manitoba,75+,Woman,63170,23110,50116000,12405000
+2026-03-01,Manitoba,75+,Man,47380,13150,37802000,6214000
+2026-03-01,Manitoba,75+,Unknown / Other,0,0,0,0
+2026-03-01,Manitoba,Unknown,Woman,0,0,0,0
+2026-03-01,Manitoba,Unknown,Man,0,0,0,0
+2026-03-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2026-03-01,Saskatchewan,65 - 74,Woman,59570,14560,43886000,8369000
+2026-03-01,Saskatchewan,65 - 74,Man,56700,13720,41947000,7988000
+2026-03-01,Saskatchewan,65 - 74,Unknown / Other,360,150,264000,125000
+2026-03-01,Saskatchewan,75+,Woman,52010,18880,42032000,9671000
+2026-03-01,Saskatchewan,75+,Man,40710,11410,33050000,5306000
+2026-03-01,Saskatchewan,75+,Unknown / Other,0,0,0,0
+2026-03-01,Saskatchewan,Unknown,Woman,0,0,0,0
+2026-03-01,Saskatchewan,Unknown,Man,0,0,0,0
+2026-03-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2026-03-01,Alberta,65 - 74,Woman,205230,57990,145892000,35300000
+2026-03-01,Alberta,65 - 74,Man,193940,51210,138940000,30373000
+2026-03-01,Alberta,65 - 74,Unknown / Other,1490,600,1017000,452000
+2026-03-01,Alberta,75+,Woman,169100,62220,129848000,39969000
+2026-03-01,Alberta,75+,Man,135580,38920,105253000,21767000
+2026-03-01,Alberta,75+,Unknown / Other,30,20,16000,27000
+2026-03-01,Alberta,Unknown,Woman,0,0,0,0
+2026-03-01,Alberta,Unknown,Man,0,0,0,0
+2026-03-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2026-03-01,British Columbia,65 - 74,Woman,288170,89320,199293000,58585000
+2026-03-01,British Columbia,65 - 74,Man,257140,77690,179991000,49837000
+2026-03-01,British Columbia,65 - 74,Unknown / Other,2270,900,1534000,690000
+2026-03-01,British Columbia,75+,Woman,279000,101820,206838000,73732000
+2026-03-01,British Columbia,75+,Man,227990,68390,171033000,44553000
+2026-03-01,British Columbia,75+,Unknown / Other,50,20,21000,32000
+2026-03-01,British Columbia,Unknown,Woman,0,0,0,0
+2026-03-01,British Columbia,Unknown,Man,10,0,2000,0
+2026-03-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2026-03-01,Yukon,65 - 74,Woman,2020,420,1483000,231000
+2026-03-01,Yukon,65 - 74,Man,2100,540,1549000,327000
+2026-03-01,Yukon,65 - 74,Unknown / Other,20,10,12000,5000
+2026-03-01,Yukon,75+,Woman,1270,380,1021000,212000
+2026-03-01,Yukon,75+,Man,1330,380,1080000,190000
+2026-03-01,Yukon,75+,Unknown / Other,0,0,0,0
+2026-03-01,Yukon,Unknown,Woman,0,0,0,0
+2026-03-01,Yukon,Unknown,Man,0,0,0,0
+2026-03-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2026-03-01,Northwest Territories,65 - 74,Woman,1380,370,1015000,226000
+2026-03-01,Northwest Territories,65 - 74,Man,1520,410,1130000,294000
+2026-03-01,Northwest Territories,65 - 74,Unknown / Other,10,0,15000,0
+2026-03-01,Northwest Territories,75+,Woman,810,330,647000,222000
+2026-03-01,Northwest Territories,75+,Man,820,300,667000,184000
+2026-03-01,Northwest Territories,75+,Unknown / Other,10,0,4000,0
+2026-03-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2026-03-01,Northwest Territories,Unknown,Man,0,0,0,0
+2026-03-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2026-03-01,Nunavut,65 - 74,Woman,600,180,441000,100000
+2026-03-01,Nunavut,65 - 74,Man,680,210,505000,139000
+2026-03-01,Nunavut,65 - 74,Unknown / Other,10,10,6000,1000
+2026-03-01,Nunavut,75+,Woman,330,160,271000,94000
+2026-03-01,Nunavut,75+,Man,340,110,280000,51000
+2026-03-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2026-03-01,Nunavut,Unknown,Woman,0,0,0,0
+2026-03-01,Nunavut,Unknown,Man,0,0,0,0
+2026-03-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2026-03-01,Outside Canada,65 - 74,Woman,24760,110,10007000,88000
+2026-03-01,Outside Canada,65 - 74,Man,23420,150,9991000,98000
+2026-03-01,Outside Canada,65 - 74,Unknown / Other,390,10,143000,1000
+2026-03-01,Outside Canada,75+,Woman,50820,190,19444000,178000
+2026-03-01,Outside Canada,75+,Man,50750,130,19587000,99000
+2026-03-01,Outside Canada,75+,Unknown / Other,30,0,8000,0
+2026-03-01,Outside Canada,Unknown,Woman,0,0,0,0
+2026-03-01,Outside Canada,Unknown,Man,0,0,0,0
+2026-03-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2026-03-01,Unknown Residence,65 - 74,Woman,2890,1740,2073000,1451000
+2026-03-01,Unknown Residence,65 - 74,Man,3280,2130,2373000,1777000
+2026-03-01,Unknown Residence,65 - 74,Unknown / Other,200,60,144000,44000
+2026-03-01,Unknown Residence,75+,Woman,3210,2190,2475000,1706000
+2026-03-01,Unknown Residence,75+,Man,2230,1560,1739000,1168000
+2026-03-01,Unknown Residence,75+,Unknown / Other,0,0,0,0
+2026-03-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2026-03-01,Unknown Residence,Unknown,Man,0,0,0,0
+2026-03-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2026-03-01,Total,,,7698270,2545930,5635976000,1577041000
+2026-04-01,Newfoundland and Labrador,65 - 74,Woman,39660,15280,29436000,8193000
+2026-04-01,Newfoundland and Labrador,65 - 74,Man,37080,12730,27588000,6687000
+2026-04-01,Newfoundland and Labrador,65 - 74,Unknown / Other,250,120,192000,90000
+2026-04-01,Newfoundland and Labrador,75+,Woman,32600,18580,26599000,10160000
+2026-04-01,Newfoundland and Labrador,75+,Man,26620,12780,21738000,5798000
+2026-04-01,Newfoundland and Labrador,75+,Unknown / Other,10,0,2000,0
+2026-04-01,Newfoundland and Labrador,Unknown,Woman,0,0,0,0
+2026-04-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2026-04-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2026-04-01,Prince Edward Island,65 - 74,Woman,10620,2990,7844000,1538000
+2026-04-01,Prince Edward Island,65 - 74,Man,9460,2400,7001000,1216000
+2026-04-01,Prince Edward Island,65 - 74,Unknown / Other,60,20,39000,11000
+2026-04-01,Prince Edward Island,75+,Woman,9330,4100,7561000,2144000
+2026-04-01,Prince Edward Island,75+,Man,7300,2470,5921000,1085000
+2026-04-01,Prince Edward Island,75+,Unknown / Other,0,0,0,0
+2026-04-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2026-04-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2026-04-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2026-04-01,Nova Scotia,65 - 74,Woman,68090,21780,50265000,11414000
+2026-04-01,Nova Scotia,65 - 74,Man,61290,18730,45326000,9869000
+2026-04-01,Nova Scotia,65 - 74,Unknown / Other,550,250,405000,188000
+2026-04-01,Nova Scotia,75+,Woman,59820,25010,48452000,12548000
+2026-04-01,Nova Scotia,75+,Man,46940,15660,38046000,6505000
+2026-04-01,Nova Scotia,75+,Unknown / Other,0,0,0,0
+2026-04-01,Nova Scotia,Unknown,Woman,0,0,0,0
+2026-04-01,Nova Scotia,Unknown,Man,0,0,0,0
+2026-04-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2026-04-01,New Brunswick,65 - 74,Woman,56210,20450,41557000,10998000
+2026-04-01,New Brunswick,65 - 74,Man,52160,17610,38658000,9480000
+2026-04-01,New Brunswick,65 - 74,Unknown / Other,420,180,309000,136000
+2026-04-01,New Brunswick,75+,Woman,48110,23880,39042000,12738000
+2026-04-01,New Brunswick,75+,Man,38870,15920,31603000,7058000
+2026-04-01,New Brunswick,75+,Unknown / Other,0,0,0,0
+2026-04-01,New Brunswick,Unknown,Woman,0,0,0,0
+2026-04-01,New Brunswick,Unknown,Man,0,0,0,0
+2026-04-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2026-04-01,Quebec,65 - 74,Woman,522600,181740,381719000,105816000
+2026-04-01,Quebec,65 - 74,Man,485630,160710,356215000,93440000
+2026-04-01,Quebec,65 - 74,Unknown / Other,1680,240,1220000,201000
+2026-04-01,Quebec,75+,Woman,506200,240520,403655000,139940000
+2026-04-01,Quebec,75+,Man,393130,149130,314834000,72268000
+2026-04-01,Quebec,75+,Unknown / Other,30,10,14000,8000
+2026-04-01,Quebec,Unknown,Woman,0,0,0,0
+2026-04-01,Quebec,Unknown,Man,10,10,3000,3000
+2026-04-01,Quebec,Unknown,Unknown / Other,0,0,0,0
+2026-04-01,Ontario,65 - 74,Woman,776550,244170,537851000,165831000
+2026-04-01,Ontario,65 - 74,Man,694030,211410,482548000,141275000
+2026-04-01,Ontario,65 - 74,Unknown / Other,8780,3540,5874000,2935000
+2026-04-01,Ontario,75+,Woman,756940,272990,563965000,202075000
+2026-04-01,Ontario,75+,Man,583970,168120,439799000,108801000
+2026-04-01,Ontario,75+,Unknown / Other,350,210,135000,263000
+2026-04-01,Ontario,Unknown,Woman,40,10,31000,15000
+2026-04-01,Ontario,Unknown,Man,30,0,29000,0
+2026-04-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2026-04-01,Manitoba,65 - 74,Woman,68930,18730,49850000,10641000
+2026-04-01,Manitoba,65 - 74,Man,63840,17110,46227000,9895000
+2026-04-01,Manitoba,65 - 74,Unknown / Other,560,230,395000,196000
+2026-04-01,Manitoba,75+,Woman,63330,23160,50292000,12463000
+2026-04-01,Manitoba,75+,Man,47490,13170,37936000,6234000
+2026-04-01,Manitoba,75+,Unknown / Other,0,0,0,0
+2026-04-01,Manitoba,Unknown,Woman,0,0,0,0
+2026-04-01,Manitoba,Unknown,Man,0,0,0,0
+2026-04-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2026-04-01,Saskatchewan,65 - 74,Woman,59820,14680,44117000,8464000
+2026-04-01,Saskatchewan,65 - 74,Man,56890,13760,42144000,8041000
+2026-04-01,Saskatchewan,65 - 74,Unknown / Other,460,180,335000,151000
+2026-04-01,Saskatchewan,75+,Woman,52070,18860,42125000,9676000
+2026-04-01,Saskatchewan,75+,Man,40840,11430,33188000,5314000
+2026-04-01,Saskatchewan,75+,Unknown / Other,0,0,0,0
+2026-04-01,Saskatchewan,Unknown,Woman,0,0,0,0
+2026-04-01,Saskatchewan,Unknown,Man,0,0,0,0
+2026-04-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2026-04-01,Alberta,65 - 74,Woman,206410,58370,146923000,35601000
+2026-04-01,Alberta,65 - 74,Man,194960,51500,139840000,30597000
+2026-04-01,Alberta,65 - 74,Unknown / Other,1830,730,1251000,544000
+2026-04-01,Alberta,75+,Woman,169770,62530,130476000,40248000
+2026-04-01,Alberta,75+,Man,136260,39140,105882000,21929000
+2026-04-01,Alberta,75+,Unknown / Other,60,30,25000,42000
+2026-04-01,Alberta,Unknown,Woman,0,0,0,0
+2026-04-01,Alberta,Unknown,Man,0,0,0,0
+2026-04-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2026-04-01,British Columbia,65 - 74,Woman,289280,89780,200293000,58887000
+2026-04-01,British Columbia,65 - 74,Man,258220,78010,181016000,50128000
+2026-04-01,British Columbia,65 - 74,Unknown / Other,2810,1100,1893000,862000
+2026-04-01,British Columbia,75+,Woman,279870,102160,207680000,74126000
+2026-04-01,British Columbia,75+,Man,228750,68700,171756000,44820000
+2026-04-01,British Columbia,75+,Unknown / Other,70,40,30000,52000
+2026-04-01,British Columbia,Unknown,Woman,0,0,0,0
+2026-04-01,British Columbia,Unknown,Man,0,0,0,0
+2026-04-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2026-04-01,Yukon,65 - 74,Woman,2010,410,1486000,235000
+2026-04-01,Yukon,65 - 74,Man,2090,520,1549000,326000
+2026-04-01,Yukon,65 - 74,Unknown / Other,30,10,16000,5000
+2026-04-01,Yukon,75+,Woman,1280,380,1026000,212000
+2026-04-01,Yukon,75+,Man,1330,360,1080000,189000
+2026-04-01,Yukon,75+,Unknown / Other,0,0,0,0
+2026-04-01,Yukon,Unknown,Woman,0,0,0,0
+2026-04-01,Yukon,Unknown,Man,0,0,0,0
+2026-04-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2026-04-01,Northwest Territories,65 - 74,Woman,1370,360,1017000,226000
+2026-04-01,Northwest Territories,65 - 74,Man,1530,420,1134000,293000
+2026-04-01,Northwest Territories,65 - 74,Unknown / Other,20,0,18000,0
+2026-04-01,Northwest Territories,75+,Woman,820,340,653000,226000
+2026-04-01,Northwest Territories,75+,Man,840,320,682000,190000
+2026-04-01,Northwest Territories,75+,Unknown / Other,10,10,4000,1000
+2026-04-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2026-04-01,Northwest Territories,Unknown,Man,0,0,0,0
+2026-04-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2026-04-01,Nunavut,65 - 74,Woman,600,180,445000,103000
+2026-04-01,Nunavut,65 - 74,Man,680,210,508000,140000
+2026-04-01,Nunavut,65 - 74,Unknown / Other,10,10,8000,1000
+2026-04-01,Nunavut,75+,Woman,330,170,273000,96000
+2026-04-01,Nunavut,75+,Man,340,100,275000,48000
+2026-04-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2026-04-01,Nunavut,Unknown,Woman,0,0,0,0
+2026-04-01,Nunavut,Unknown,Man,0,0,0,0
+2026-04-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2026-04-01,Outside Canada,65 - 74,Woman,24840,120,10069000,95000
+2026-04-01,Outside Canada,65 - 74,Man,23580,140,10101000,105000
+2026-04-01,Outside Canada,65 - 74,Unknown / Other,460,0,174000,0
+2026-04-01,Outside Canada,75+,Woman,51070,200,19586000,187000
+2026-04-01,Outside Canada,75+,Man,50910,140,19700000,103000
+2026-04-01,Outside Canada,75+,Unknown / Other,40,0,13000,0
+2026-04-01,Outside Canada,Unknown,Woman,0,0,0,0
+2026-04-01,Outside Canada,Unknown,Man,10,0,2000,0
+2026-04-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2026-04-01,Unknown Residence,65 - 74,Woman,3050,1760,2190000,1461000
+2026-04-01,Unknown Residence,65 - 74,Man,3460,2160,2502000,1788000
+2026-04-01,Unknown Residence,65 - 74,Unknown / Other,300,90,220000,72000
+2026-04-01,Unknown Residence,75+,Woman,3170,2170,2447000,1690000
+2026-04-01,Unknown Residence,75+,Man,2180,1520,1703000,1148000
+2026-04-01,Unknown Residence,75+,Unknown / Other,0,0,0,0
+2026-04-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2026-04-01,Unknown Residence,Unknown,Man,0,0,0,0
+2026-04-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2026-04-01,Total,,,7734360,2559230,5668058000,1588596000
+2026-05-01,Newfoundland and Labrador,65 - 74,Woman,39640,15230,29426000,8174000
+2026-05-01,Newfoundland and Labrador,65 - 74,Man,37080,12680,27593000,6670000
+2026-05-01,Newfoundland and Labrador,65 - 74,Unknown / Other,300,140,227000,104000
+2026-05-01,Newfoundland and Labrador,75+,Woman,32720,18620,26693000,10183000
+2026-05-01,Newfoundland and Labrador,75+,Man,26740,12830,21842000,5822000
+2026-05-01,Newfoundland and Labrador,75+,Unknown / Other,10,0,2000,0
+2026-05-01,Newfoundland and Labrador,Unknown,Woman,0,0,0,0
+2026-05-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2026-05-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2026-05-01,Prince Edward Island,65 - 74,Woman,10600,2990,7833000,1540000
+2026-05-01,Prince Edward Island,65 - 74,Man,9470,2400,7004000,1219000
+2026-05-01,Prince Edward Island,65 - 74,Unknown / Other,60,10,46000,12000
+2026-05-01,Prince Edward Island,75+,Woman,9370,4110,7596000,2146000
+2026-05-01,Prince Edward Island,75+,Man,7330,2480,5945000,1092000
+2026-05-01,Prince Edward Island,75+,Unknown / Other,10,0,2000,0
+2026-05-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2026-05-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2026-05-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2026-05-01,Nova Scotia,65 - 74,Woman,68120,21770,50289000,11417000
+2026-05-01,Nova Scotia,65 - 74,Man,61320,18710,45347000,9870000
+2026-05-01,Nova Scotia,65 - 74,Unknown / Other,610,270,452000,203000
+2026-05-01,Nova Scotia,75+,Woman,60020,25080,48619000,12588000
+2026-05-01,Nova Scotia,75+,Man,47130,15720,38206000,6542000
+2026-05-01,Nova Scotia,75+,Unknown / Other,0,0,0,0
+2026-05-01,Nova Scotia,Unknown,Woman,0,0,0,0
+2026-05-01,Nova Scotia,Unknown,Man,10,10,2000,1000
+2026-05-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2026-05-01,New Brunswick,65 - 74,Woman,56190,20400,41546000,10984000
+2026-05-01,New Brunswick,65 - 74,Man,52150,17540,38655000,9457000
+2026-05-01,New Brunswick,65 - 74,Unknown / Other,480,210,356000,154000
+2026-05-01,New Brunswick,75+,Woman,48290,23960,39185000,12789000
+2026-05-01,New Brunswick,75+,Man,39070,15990,31767000,7102000
+2026-05-01,New Brunswick,75+,Unknown / Other,0,0,0,0
+2026-05-01,New Brunswick,Unknown,Woman,0,0,0,0
+2026-05-01,New Brunswick,Unknown,Man,0,0,0,0
+2026-05-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2026-05-01,Quebec,65 - 74,Woman,522940,181440,381978000,105773000
+2026-05-01,Quebec,65 - 74,Man,486480,160530,356845000,93503000
+2026-05-01,Quebec,65 - 74,Unknown / Other,2020,420,1456000,344000
+2026-05-01,Quebec,75+,Woman,509150,241640,406009000,140711000
+2026-05-01,Quebec,75+,Man,395990,150110,317140000,72847000
+2026-05-01,Quebec,75+,Unknown / Other,30,10,15000,16000
+2026-05-01,Quebec,Unknown,Woman,0,0,0,0
+2026-05-01,Quebec,Unknown,Man,10,10,3000,3000
+2026-05-01,Quebec,Unknown,Unknown / Other,0,0,0,0
+2026-05-01,Ontario,65 - 74,Woman,777990,244310,538918000,166067000
+2026-05-01,Ontario,65 - 74,Man,695250,211400,483454000,141512000
+2026-05-01,Ontario,65 - 74,Unknown / Other,9800,4060,6549000,3402000
+2026-05-01,Ontario,75+,Woman,760250,274040,566418000,203042000
+2026-05-01,Ontario,75+,Man,586920,169030,442021000,109472000
+2026-05-01,Ontario,75+,Unknown / Other,400,260,150000,322000
+2026-05-01,Ontario,Unknown,Woman,60,20,39000,15000
+2026-05-01,Ontario,Unknown,Man,40,0,32000,0
+2026-05-01,Ontario,Unknown,Unknown / Other,10,0,5000,0
+2026-05-01,Manitoba,65 - 74,Woman,68960,18730,49867000,10653000
+2026-05-01,Manitoba,65 - 74,Man,63920,17100,46281000,9895000
+2026-05-01,Manitoba,65 - 74,Unknown / Other,610,260,431000,217000
+2026-05-01,Manitoba,75+,Woman,63660,23270,50547000,12539000
+2026-05-01,Manitoba,75+,Man,47770,13250,38154000,6280000
+2026-05-01,Manitoba,75+,Unknown / Other,10,10,5000,8000
+2026-05-01,Manitoba,Unknown,Woman,0,0,0,0
+2026-05-01,Manitoba,Unknown,Man,0,0,0,0
+2026-05-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2026-05-01,Saskatchewan,65 - 74,Woman,59890,14690,44165000,8495000
+2026-05-01,Saskatchewan,65 - 74,Man,56980,13830,42211000,8115000
+2026-05-01,Saskatchewan,65 - 74,Unknown / Other,510,210,369000,165000
+2026-05-01,Saskatchewan,75+,Woman,52290,18880,42302000,9710000
+2026-05-01,Saskatchewan,75+,Man,41060,11450,33372000,5332000
+2026-05-01,Saskatchewan,75+,Unknown / Other,0,0,0,0
+2026-05-01,Saskatchewan,Unknown,Woman,0,0,0,0
+2026-05-01,Saskatchewan,Unknown,Man,0,0,0,0
+2026-05-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2026-05-01,Alberta,65 - 74,Woman,206700,58380,147131000,35635000
+2026-05-01,Alberta,65 - 74,Man,195370,51540,140141000,30656000
+2026-05-01,Alberta,65 - 74,Unknown / Other,2000,800,1371000,615000
+2026-05-01,Alberta,75+,Woman,170770,62850,131252000,40516000
+2026-05-01,Alberta,75+,Man,137220,39370,106627000,22097000
+2026-05-01,Alberta,75+,Unknown / Other,80,50,33000,51000
+2026-05-01,Alberta,Unknown,Woman,0,0,0,0
+2026-05-01,Alberta,Unknown,Man,0,0,0,0
+2026-05-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2026-05-01,British Columbia,65 - 74,Woman,289300,89810,200312000,58902000
+2026-05-01,British Columbia,65 - 74,Man,258220,78010,181040000,50136000
+2026-05-01,British Columbia,65 - 74,Unknown / Other,3060,1210,2064000,957000
+2026-05-01,British Columbia,75+,Woman,281290,102680,208756000,74521000
+2026-05-01,British Columbia,75+,Man,230080,69080,172766000,45109000
+2026-05-01,British Columbia,75+,Unknown / Other,100,70,37000,73000
+2026-05-01,British Columbia,Unknown,Woman,10,10,2000,1000
+2026-05-01,British Columbia,Unknown,Man,0,0,0,0
+2026-05-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2026-05-01,Yukon,65 - 74,Woman,2020,420,1488000,237000
+2026-05-01,Yukon,65 - 74,Man,2110,540,1558000,335000
+2026-05-01,Yukon,65 - 74,Unknown / Other,30,10,18000,8000
+2026-05-01,Yukon,75+,Woman,1290,400,1034000,215000
+2026-05-01,Yukon,75+,Man,1340,360,1089000,190000
+2026-05-01,Yukon,75+,Unknown / Other,0,0,0,0
+2026-05-01,Yukon,Unknown,Woman,0,0,0,0
+2026-05-01,Yukon,Unknown,Man,0,0,0,0
+2026-05-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2026-05-01,Northwest Territories,65 - 74,Woman,1390,370,1023000,231000
+2026-05-01,Northwest Territories,65 - 74,Man,1530,410,1135000,289000
+2026-05-01,Northwest Territories,65 - 74,Unknown / Other,20,0,19000,0
+2026-05-01,Northwest Territories,75+,Woman,830,340,657000,226000
+2026-05-01,Northwest Territories,75+,Man,850,320,688000,192000
+2026-05-01,Northwest Territories,75+,Unknown / Other,10,10,4000,2000
+2026-05-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2026-05-01,Northwest Territories,Unknown,Man,0,0,0,0
+2026-05-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2026-05-01,Nunavut,65 - 74,Woman,600,180,451000,104000
+2026-05-01,Nunavut,65 - 74,Man,690,210,510000,141000
+2026-05-01,Nunavut,65 - 74,Unknown / Other,10,0,7000,0
+2026-05-01,Nunavut,75+,Woman,330,160,274000,95000
+2026-05-01,Nunavut,75+,Man,330,100,277000,48000
+2026-05-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2026-05-01,Nunavut,Unknown,Woman,0,0,0,0
+2026-05-01,Nunavut,Unknown,Man,0,0,0,0
+2026-05-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2026-05-01,Outside Canada,65 - 74,Woman,24840,130,10095000,102000
+2026-05-01,Outside Canada,65 - 74,Man,23620,150,10148000,107000
+2026-05-01,Outside Canada,65 - 74,Unknown / Other,510,0,202000,0
+2026-05-01,Outside Canada,75+,Woman,51320,220,19700000,201000
+2026-05-01,Outside Canada,75+,Man,51090,150,19796000,107000
+2026-05-01,Outside Canada,75+,Unknown / Other,30,0,13000,0
+2026-05-01,Outside Canada,Unknown,Woman,0,0,0,0
+2026-05-01,Outside Canada,Unknown,Man,10,0,2000,0
+2026-05-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2026-05-01,Unknown Residence,65 - 74,Woman,3160,1770,2273000,1473000
+2026-05-01,Unknown Residence,65 - 74,Man,3530,2170,2552000,1791000
+2026-05-01,Unknown Residence,65 - 74,Unknown / Other,370,100,264000,88000
+2026-05-01,Unknown Residence,75+,Woman,3140,2150,2423000,1686000
+2026-05-01,Unknown Residence,75+,Man,2180,1520,1698000,1143000
+2026-05-01,Unknown Residence,75+,Unknown / Other,10,0,4000,0
+2026-05-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2026-05-01,Unknown Residence,Unknown,Man,0,0,0,0
+2026-05-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2026-05-01,Total,,,7761110,2566110,5688316000,1594814000
+2026-06-01,Newfoundland and Labrador,65 - 74,Woman,39580,15170,29381000,8153000
+2026-06-01,Newfoundland and Labrador,65 - 74,Man,37100,12720,27610000,6684000
+2026-06-01,Newfoundland and Labrador,65 - 74,Unknown / Other,340,160,258000,112000
+2026-06-01,Newfoundland and Labrador,75+,Woman,32850,18740,26805000,10259000
+2026-06-01,Newfoundland and Labrador,75+,Man,26830,12890,21911000,5841000
+2026-06-01,Newfoundland and Labrador,75+,Unknown / Other,10,0,2000,0
+2026-06-01,Newfoundland and Labrador,Unknown,Woman,0,0,0,0
+2026-06-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2026-06-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2026-06-01,Prince Edward Island,65 - 74,Woman,10630,3010,7848000,1544000
+2026-06-01,Prince Edward Island,65 - 74,Man,9470,2410,7006000,1221000
+2026-06-01,Prince Edward Island,65 - 74,Unknown / Other,70,20,52000,15000
+2026-06-01,Prince Edward Island,75+,Woman,9430,4140,7633000,2155000
+2026-06-01,Prince Edward Island,75+,Man,7360,2500,5978000,1104000
+2026-06-01,Prince Edward Island,75+,Unknown / Other,10,0,2000,0
+2026-06-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2026-06-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2026-06-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2026-06-01,Nova Scotia,65 - 74,Woman,68160,21880,50316000,11470000
+2026-06-01,Nova Scotia,65 - 74,Man,61300,18770,45333000,9897000
+2026-06-01,Nova Scotia,65 - 74,Unknown / Other,700,310,508000,235000
+2026-06-01,Nova Scotia,75+,Woman,60210,25230,48776000,12664000
+2026-06-01,Nova Scotia,75+,Man,47350,15840,38387000,6585000
+2026-06-01,Nova Scotia,75+,Unknown / Other,10,10,6000,2000
+2026-06-01,Nova Scotia,Unknown,Woman,0,0,0,0
+2026-06-01,Nova Scotia,Unknown,Man,10,10,2000,1000
+2026-06-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2026-06-01,New Brunswick,65 - 74,Woman,56150,20390,41509000,10975000
+2026-06-01,New Brunswick,65 - 74,Man,52130,17570,38637000,9468000
+2026-06-01,New Brunswick,65 - 74,Unknown / Other,550,240,408000,179000
+2026-06-01,New Brunswick,75+,Woman,48500,24110,39363000,12872000
+2026-06-01,New Brunswick,75+,Man,39230,16080,31905000,7130000
+2026-06-01,New Brunswick,75+,Unknown / Other,10,10,4000,3000
+2026-06-01,New Brunswick,Unknown,Woman,0,0,0,0
+2026-06-01,New Brunswick,Unknown,Man,0,0,0,0
+2026-06-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2026-06-01,Quebec,65 - 74,Woman,522800,181090,381853000,105755000
+2026-06-01,Quebec,65 - 74,Man,486880,160300,357115000,93551000
+2026-06-01,Quebec,65 - 74,Unknown / Other,2410,630,1713000,505000
+2026-06-01,Quebec,75+,Woman,510580,242220,407148000,141296000
+2026-06-01,Quebec,75+,Man,397370,150520,318259000,73153000
+2026-06-01,Quebec,75+,Unknown / Other,40,20,18000,23000
+2026-06-01,Quebec,Unknown,Woman,0,0,0,0
+2026-06-01,Quebec,Unknown,Man,0,0,0,0
+2026-06-01,Quebec,Unknown,Unknown / Other,0,0,0,0
+2026-06-01,Ontario,65 - 74,Woman,780220,244770,540402000,166596000
+2026-06-01,Ontario,65 - 74,Man,697040,211620,484617000,141931000
+2026-06-01,Ontario,65 - 74,Unknown / Other,11580,4840,7710000,4054000
+2026-06-01,Ontario,75+,Woman,763080,274970,568471000,203935000
+2026-06-01,Ontario,75+,Man,589130,169630,443690000,109988000
+2026-06-01,Ontario,75+,Unknown / Other,460,310,179000,403000
+2026-06-01,Ontario,Unknown,Woman,50,20,35000,19000
+2026-06-01,Ontario,Unknown,Man,40,10,29000,9000
+2026-06-01,Ontario,Unknown,Unknown / Other,10,0,5000,0
+2026-06-01,Manitoba,65 - 74,Woman,69190,18770,50020000,10711000
+2026-06-01,Manitoba,65 - 74,Man,64040,17070,46360000,9910000
+2026-06-01,Manitoba,65 - 74,Unknown / Other,730,320,510000,260000
+2026-06-01,Manitoba,75+,Woman,63840,23310,50693000,12582000
+2026-06-01,Manitoba,75+,Man,47990,13290,38324000,6318000
+2026-06-01,Manitoba,75+,Unknown / Other,10,0,4000,0
+2026-06-01,Manitoba,Unknown,Woman,0,0,0,0
+2026-06-01,Manitoba,Unknown,Man,0,0,0,0
+2026-06-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2026-06-01,Saskatchewan,65 - 74,Woman,60050,14750,44283000,8552000
+2026-06-01,Saskatchewan,65 - 74,Man,57020,13860,42226000,8149000
+2026-06-01,Saskatchewan,65 - 74,Unknown / Other,590,240,429000,202000
+2026-06-01,Saskatchewan,75+,Woman,52470,18890,42461000,9729000
+2026-06-01,Saskatchewan,75+,Man,41290,11480,33569000,5355000
+2026-06-01,Saskatchewan,75+,Unknown / Other,10,0,3000,0
+2026-06-01,Saskatchewan,Unknown,Woman,0,0,0,0
+2026-06-01,Saskatchewan,Unknown,Man,0,0,0,0
+2026-06-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2026-06-01,Alberta,65 - 74,Woman,207770,58640,147861000,35840000
+2026-06-01,Alberta,65 - 74,Man,196120,51590,140645000,30720000
+2026-06-01,Alberta,65 - 74,Unknown / Other,2310,940,1574000,716000
+2026-06-01,Alberta,75+,Woman,171600,63130,131876000,40708000
+2026-06-01,Alberta,75+,Man,137930,39550,107198000,22224000
+2026-06-01,Alberta,75+,Unknown / Other,100,60,36000,70000
+2026-06-01,Alberta,Unknown,Woman,0,0,0,0
+2026-06-01,Alberta,Unknown,Man,0,0,0,0
+2026-06-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2026-06-01,British Columbia,65 - 74,Woman,290020,89920,200757000,59080000
+2026-06-01,British Columbia,65 - 74,Man,258610,77950,181309000,50152000
+2026-06-01,British Columbia,65 - 74,Unknown / Other,3490,1410,2347000,1117000
+2026-06-01,British Columbia,75+,Woman,282620,103190,209752000,74926000
+2026-06-01,British Columbia,75+,Man,231230,69470,173623000,45398000
+2026-06-01,British Columbia,75+,Unknown / Other,120,70,43000,89000
+2026-06-01,British Columbia,Unknown,Woman,0,0,0,0
+2026-06-01,British Columbia,Unknown,Man,0,0,0,0
+2026-06-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2026-06-01,Yukon,65 - 74,Woman,2010,410,1486000,233000
+2026-06-01,Yukon,65 - 74,Man,2110,540,1553000,337000
+2026-06-01,Yukon,65 - 74,Unknown / Other,30,10,18000,8000
+2026-06-01,Yukon,75+,Woman,1310,390,1049000,218000
+2026-06-01,Yukon,75+,Man,1350,370,1101000,191000
+2026-06-01,Yukon,75+,Unknown / Other,0,0,0,0
+2026-06-01,Yukon,Unknown,Woman,0,0,0,0
+2026-06-01,Yukon,Unknown,Man,0,0,0,0
+2026-06-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2026-06-01,Northwest Territories,65 - 74,Woman,1400,370,1035000,231000
+2026-06-01,Northwest Territories,65 - 74,Man,1540,410,1142000,292000
+2026-06-01,Northwest Territories,65 - 74,Unknown / Other,20,0,22000,0
+2026-06-01,Northwest Territories,75+,Woman,820,330,658000,225000
+2026-06-01,Northwest Territories,75+,Man,850,320,687000,192000
+2026-06-01,Northwest Territories,75+,Unknown / Other,10,10,4000,2000
+2026-06-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2026-06-01,Northwest Territories,Unknown,Man,0,0,0,0
+2026-06-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2026-06-01,Nunavut,65 - 74,Woman,600,180,452000,107000
+2026-06-01,Nunavut,65 - 74,Man,690,210,514000,143000
+2026-06-01,Nunavut,65 - 74,Unknown / Other,20,10,11000,2000
+2026-06-01,Nunavut,75+,Woman,340,160,276000,94000
+2026-06-01,Nunavut,75+,Man,340,110,280000,50000
+2026-06-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2026-06-01,Nunavut,Unknown,Woman,0,0,0,0
+2026-06-01,Nunavut,Unknown,Man,0,0,0,0
+2026-06-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2026-06-01,Outside Canada,65 - 74,Woman,25020,110,10196000,84000
+2026-06-01,Outside Canada,65 - 74,Man,23870,130,10288000,87000
+2026-06-01,Outside Canada,65 - 74,Unknown / Other,560,0,230000,0
+2026-06-01,Outside Canada,75+,Woman,51490,180,19802000,177000
+2026-06-01,Outside Canada,75+,Man,51190,120,19882000,84000
+2026-06-01,Outside Canada,75+,Unknown / Other,40,0,14000,0
+2026-06-01,Outside Canada,Unknown,Woman,0,0,0,0
+2026-06-01,Outside Canada,Unknown,Man,10,0,2000,0
+2026-06-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2026-06-01,Unknown Residence,65 - 74,Woman,3270,1780,2344000,1479000
+2026-06-01,Unknown Residence,65 - 74,Man,3590,2150,2597000,1779000
+2026-06-01,Unknown Residence,65 - 74,Unknown / Other,440,150,306000,115000
+2026-06-01,Unknown Residence,75+,Woman,3050,2110,2355000,1648000
+2026-06-01,Unknown Residence,75+,Man,2110,1490,1650000,1118000
+2026-06-01,Unknown Residence,75+,Unknown / Other,10,0,5000,0
+2026-06-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2026-06-01,Unknown Residence,Unknown,Man,0,0,0,0
+2026-06-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2026-06-01,Total,,,7786910,2573150,5706755000,1601533000
+2026-07-01,Newfoundland and Labrador,65 - 74,Woman,39620,15080,29763000,8100000
+2026-07-01,Newfoundland and Labrador,65 - 74,Man,37070,12660,27918000,6642000
+2026-07-01,Newfoundland and Labrador,65 - 74,Unknown / Other,380,160,288000,114000
+2026-07-01,Newfoundland and Labrador,75+,Woman,32970,18300,27223000,9942000
+2026-07-01,Newfoundland and Labrador,75+,Man,26910,12520,22252000,5691000
+2026-07-01,Newfoundland and Labrador,75+,Unknown / Other,10,0,2000,0
+2026-07-01,Newfoundland and Labrador,Unknown,Woman,10,0,14000,0
+2026-07-01,Newfoundland and Labrador,Unknown,Man,20,10,11000,3000
+2026-07-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2026-07-01,Prince Edward Island,65 - 74,Woman,10680,2960,7986000,1517000
+2026-07-01,Prince Edward Island,65 - 74,Man,9470,2300,7098000,1174000
+2026-07-01,Prince Edward Island,65 - 74,Unknown / Other,80,30,58000,17000
+2026-07-01,Prince Edward Island,75+,Woman,9440,3970,7741000,2068000
+2026-07-01,Prince Edward Island,75+,Man,7380,2450,6066000,1083000
+2026-07-01,Prince Edward Island,75+,Unknown / Other,10,0,2000,0
+2026-07-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2026-07-01,Prince Edward Island,Unknown,Man,10,0,2000,0
+2026-07-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2026-07-01,Nova Scotia,65 - 74,Woman,68330,21020,51059000,11043000
+2026-07-01,Nova Scotia,65 - 74,Man,61430,18130,45972000,9558000
+2026-07-01,Nova Scotia,65 - 74,Unknown / Other,770,300,569000,222000
+2026-07-01,Nova Scotia,75+,Woman,60360,24110,49492000,12024000
+2026-07-01,Nova Scotia,75+,Man,47480,15250,38949000,6337000
+2026-07-01,Nova Scotia,75+,Unknown / Other,0,0,0,0
+2026-07-01,Nova Scotia,Unknown,Woman,30,10,20000,4000
+2026-07-01,Nova Scotia,Unknown,Man,20,20,16000,5000
+2026-07-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2026-07-01,New Brunswick,65 - 74,Woman,56230,20120,42072000,10746000
+2026-07-01,New Brunswick,65 - 74,Man,52130,17270,39109000,9243000
+2026-07-01,New Brunswick,65 - 74,Unknown / Other,610,240,456000,178000
+2026-07-01,New Brunswick,75+,Woman,48680,23360,39985000,12398000
+2026-07-01,New Brunswick,75+,Man,39360,15580,32390000,6965000
+2026-07-01,New Brunswick,75+,Unknown / Other,10,10,6000,3000
+2026-07-01,New Brunswick,Unknown,Woman,20,10,11000,3000
+2026-07-01,New Brunswick,Unknown,Man,30,10,17000,6000
+2026-07-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2026-07-01,Quebec,65 - 74,Woman,523650,175580,387026000,102215000
+2026-07-01,Quebec,65 - 74,Man,487440,154470,361811000,89634000
+2026-07-01,Quebec,65 - 74,Unknown / Other,2210,370,1607000,234000
+2026-07-01,Quebec,75+,Woman,510570,231050,412014000,134404000
+2026-07-01,Quebec,75+,Man,397700,143140,322349000,69508000
+2026-07-01,Quebec,75+,Unknown / Other,30,10,17000,11000
+2026-07-01,Quebec,Unknown,Woman,150,70,113000,35000
+2026-07-01,Quebec,Unknown,Man,170,70,129000,35000
+2026-07-01,Quebec,Unknown,Unknown / Other,10,10,1000,2000
+2026-07-01,Ontario,65 - 74,Woman,781420,234120,547711000,160107000
+2026-07-01,Ontario,65 - 74,Man,697430,200310,490679000,134378000
+2026-07-01,Ontario,65 - 74,Unknown / Other,13120,4840,8853000,4077000
+2026-07-01,Ontario,75+,Woman,765010,261820,576756000,195381000
+2026-07-01,Ontario,75+,Man,590590,161150,450119000,105383000
+2026-07-01,Ontario,75+,Unknown / Other,560,350,219000,459000
+2026-07-01,Ontario,Unknown,Woman,230,100,159000,60000
+2026-07-01,Ontario,Unknown,Man,270,120,187000,69000
+2026-07-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2026-07-01,Manitoba,65 - 74,Woman,69440,17960,50797000,10361000
+2026-07-01,Manitoba,65 - 74,Man,64170,16290,47000000,9522000
+2026-07-01,Manitoba,65 - 74,Unknown / Other,800,300,559000,239000
+2026-07-01,Manitoba,75+,Woman,63970,22430,51410000,12089000
+2026-07-01,Manitoba,75+,Man,48110,12680,38889000,6038000
+2026-07-01,Manitoba,75+,Unknown / Other,10,0,5000,0
+2026-07-01,Manitoba,Unknown,Woman,20,20,15000,5000
+2026-07-01,Manitoba,Unknown,Man,30,10,22000,4000
+2026-07-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2026-07-01,Saskatchewan,65 - 74,Woman,60240,14100,44956000,8158000
+2026-07-01,Saskatchewan,65 - 74,Man,57050,13130,42766000,7705000
+2026-07-01,Saskatchewan,65 - 74,Unknown / Other,650,240,480000,203000
+2026-07-01,Saskatchewan,75+,Woman,52590,18060,43066000,9216000
+2026-07-01,Saskatchewan,75+,Man,41410,10960,34073000,5098000
+2026-07-01,Saskatchewan,75+,Unknown / Other,0,0,0,0
+2026-07-01,Saskatchewan,Unknown,Woman,10,0,12000,0
+2026-07-01,Saskatchewan,Unknown,Man,10,0,13000,0
+2026-07-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2026-07-01,Alberta,65 - 74,Woman,208670,56230,150262000,34530000
+2026-07-01,Alberta,65 - 74,Man,196720,49180,142737000,29301000
+2026-07-01,Alberta,65 - 74,Unknown / Other,2650,960,1821000,760000
+2026-07-01,Alberta,75+,Woman,172150,59900,133886000,38743000
+2026-07-01,Alberta,75+,Man,138360,37670,108844000,21270000
+2026-07-01,Alberta,75+,Unknown / Other,110,80,43000,88000
+2026-07-01,Alberta,Unknown,Woman,60,30,41000,21000
+2026-07-01,Alberta,Unknown,Man,80,30,59000,20000
+2026-07-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2026-07-01,British Columbia,65 - 74,Woman,291020,86420,203804000,57176000
+2026-07-01,British Columbia,65 - 74,Man,258930,73920,183672000,47721000
+2026-07-01,British Columbia,65 - 74,Unknown / Other,3940,1460,2666000,1166000
+2026-07-01,British Columbia,75+,Woman,283370,98180,212824000,71857000
+2026-07-01,British Columbia,75+,Man,231810,65950,176154000,43541000
+2026-07-01,British Columbia,75+,Unknown / Other,160,90,54000,104000
+2026-07-01,British Columbia,Unknown,Woman,100,40,68000,23000
+2026-07-01,British Columbia,Unknown,Man,100,30,74000,18000
+2026-07-01,British Columbia,Unknown,Unknown / Other,10,10,3000,2000
+2026-07-01,Yukon,65 - 74,Woman,2020,400,1503000,231000
+2026-07-01,Yukon,65 - 74,Man,2100,500,1568000,316000
+2026-07-01,Yukon,65 - 74,Unknown / Other,20,10,19000,8000
+2026-07-01,Yukon,75+,Woman,1320,370,1070000,199000
+2026-07-01,Yukon,75+,Man,1350,320,1115000,166000
+2026-07-01,Yukon,75+,Unknown / Other,0,0,0,0
+2026-07-01,Yukon,Unknown,Woman,0,0,0,0
+2026-07-01,Yukon,Unknown,Man,0,0,0,0
+2026-07-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2026-07-01,Northwest Territories,65 - 74,Woman,1400,360,1047000,228000
+2026-07-01,Northwest Territories,65 - 74,Man,1540,400,1161000,293000
+2026-07-01,Northwest Territories,65 - 74,Unknown / Other,40,10,24000,8000
+2026-07-01,Northwest Territories,75+,Woman,840,330,672000,222000
+2026-07-01,Northwest Territories,75+,Man,840,290,697000,180000
+2026-07-01,Northwest Territories,75+,Unknown / Other,0,0,0,0
+2026-07-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2026-07-01,Northwest Territories,Unknown,Man,0,0,0,0
+2026-07-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2026-07-01,Nunavut,65 - 74,Woman,620,190,466000,107000
+2026-07-01,Nunavut,65 - 74,Man,690,200,519000,128000
+2026-07-01,Nunavut,65 - 74,Unknown / Other,20,10,12000,4000
+2026-07-01,Nunavut,75+,Woman,340,150,281000,84000
+2026-07-01,Nunavut,75+,Man,340,80,282000,41000
+2026-07-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2026-07-01,Nunavut,Unknown,Woman,0,0,0,0
+2026-07-01,Nunavut,Unknown,Man,0,0,0,0
+2026-07-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2026-07-01,Outside Canada,65 - 74,Woman,24290,80,10068000,60000
+2026-07-01,Outside Canada,65 - 74,Man,23050,110,10053000,75000
+2026-07-01,Outside Canada,65 - 74,Unknown / Other,610,0,264000,0
+2026-07-01,Outside Canada,75+,Woman,49480,160,19328000,151000
+2026-07-01,Outside Canada,75+,Man,48800,80,19226000,68000
+2026-07-01,Outside Canada,75+,Unknown / Other,40,0,17000,0
+2026-07-01,Outside Canada,Unknown,Woman,0,0,0,0
+2026-07-01,Outside Canada,Unknown,Man,10,10,4000,1000
+2026-07-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2026-07-01,Unknown Residence,65 - 74,Woman,3340,1710,2415000,1424000
+2026-07-01,Unknown Residence,65 - 74,Man,3630,2060,2645000,1723000
+2026-07-01,Unknown Residence,65 - 74,Unknown / Other,500,150,352000,112000
+2026-07-01,Unknown Residence,75+,Woman,2940,1960,2293000,1537000
+2026-07-01,Unknown Residence,75+,Man,2070,1410,1628000,1068000
+2026-07-01,Unknown Residence,75+,Unknown / Other,10,0,6000,0
+2026-07-01,Unknown Residence,Unknown,Woman,10,10,2000,2000
+2026-07-01,Unknown Residence,Unknown,Man,10,10,2000,1000
+2026-07-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2026-07-01,Total,,,7799190,2461140,5786131000,1534523000
+2026-08-01,Newfoundland and Labrador,65 - 74,Woman,39580,15030,29733000,8078000
+2026-08-01,Newfoundland and Labrador,65 - 74,Man,37020,12640,27881000,6641000
+2026-08-01,Newfoundland and Labrador,65 - 74,Unknown / Other,410,170,312000,123000
+2026-08-01,Newfoundland and Labrador,75+,Woman,33140,18410,27362000,10004000
+2026-08-01,Newfoundland and Labrador,75+,Man,27110,12620,22410000,5727000
+2026-08-01,Newfoundland and Labrador,75+,Unknown / Other,10,0,2000,0
+2026-08-01,Newfoundland and Labrador,Unknown,Woman,20,10,16000,3000
+2026-08-01,Newfoundland and Labrador,Unknown,Man,20,10,14000,3000
+2026-08-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2026-08-01,Prince Edward Island,65 - 74,Woman,10680,2950,7986000,1514000
+2026-08-01,Prince Edward Island,65 - 74,Man,9450,2290,7083000,1176000
+2026-08-01,Prince Edward Island,65 - 74,Unknown / Other,80,20,62000,18000
+2026-08-01,Prince Edward Island,75+,Woman,9480,3990,7777000,2087000
+2026-08-01,Prince Edward Island,75+,Man,7440,2470,6113000,1090000
+2026-08-01,Prince Edward Island,75+,Unknown / Other,10,0,2000,0
+2026-08-01,Prince Edward Island,Unknown,Woman,10,0,4000,0
+2026-08-01,Prince Edward Island,Unknown,Man,10,0,4000,0
+2026-08-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2026-08-01,Nova Scotia,65 - 74,Woman,68360,21070,51071000,11096000
+2026-08-01,Nova Scotia,65 - 74,Man,61400,18160,45947000,9583000
+2026-08-01,Nova Scotia,65 - 74,Unknown / Other,820,320,613000,246000
+2026-08-01,Nova Scotia,75+,Woman,60690,24290,49763000,12137000
+2026-08-01,Nova Scotia,75+,Man,47690,15350,39137000,6389000
+2026-08-01,Nova Scotia,75+,Unknown / Other,0,0,0,0
+2026-08-01,Nova Scotia,Unknown,Woman,30,10,22000,4000
+2026-08-01,Nova Scotia,Unknown,Man,20,10,17000,4000
+2026-08-01,Nova Scotia,Unknown,Unknown / Other,10,0,2000,0
+2026-08-01,New Brunswick,65 - 74,Woman,56280,20170,42107000,10788000
+2026-08-01,New Brunswick,65 - 74,Man,52100,17260,39087000,9249000
+2026-08-01,New Brunswick,65 - 74,Unknown / Other,680,280,502000,200000
+2026-08-01,New Brunswick,75+,Woman,48900,23480,40161000,12474000
+2026-08-01,New Brunswick,75+,Man,39610,15710,32591000,7035000
+2026-08-01,New Brunswick,75+,Unknown / Other,10,10,6000,3000
+2026-08-01,New Brunswick,Unknown,Woman,20,10,11000,3000
+2026-08-01,New Brunswick,Unknown,Man,20,0,18000,0
+2026-08-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2026-08-01,Quebec,65 - 74,Woman,522730,175620,386363000,102461000
+2026-08-01,Quebec,65 - 74,Man,486690,154770,361242000,90141000
+2026-08-01,Quebec,65 - 74,Unknown / Other,2440,470,1780000,311000
+2026-08-01,Quebec,75+,Woman,510650,232510,412100000,135450000
+2026-08-01,Quebec,75+,Man,397640,144110,322345000,70120000
+2026-08-01,Quebec,75+,Unknown / Other,40,20,18000,16000
+2026-08-01,Quebec,Unknown,Woman,170,60,134000,32000
+2026-08-01,Quebec,Unknown,Man,210,80,156000,35000
+2026-08-01,Quebec,Unknown,Unknown / Other,10,10,1000,2000
+2026-08-01,Ontario,65 - 74,Woman,781200,235390,547645000,161123000
+2026-08-01,Ontario,65 - 74,Man,697430,201620,490749000,135508000
+2026-08-01,Ontario,65 - 74,Unknown / Other,14380,5410,9726000,4577000
+2026-08-01,Ontario,75+,Woman,768820,264350,579694000,197547000
+2026-08-01,Ontario,75+,Man,593770,163030,452603000,106774000
+2026-08-01,Ontario,75+,Unknown / Other,610,390,237000,524000
+2026-08-01,Ontario,Unknown,Woman,270,100,186000,66000
+2026-08-01,Ontario,Unknown,Man,300,120,208000,65000
+2026-08-01,Ontario,Unknown,Unknown / Other,10,10,5000,6000
+2026-08-01,Manitoba,65 - 74,Woman,69480,18050,50821000,10439000
+2026-08-01,Manitoba,65 - 74,Man,64170,16410,46993000,9614000
+2026-08-01,Manitoba,65 - 74,Unknown / Other,860,330,607000,261000
+2026-08-01,Manitoba,75+,Woman,64270,22630,51651000,12198000
+2026-08-01,Manitoba,75+,Man,48460,12830,39168000,6106000
+2026-08-01,Manitoba,75+,Unknown / Other,20,10,7000,8000
+2026-08-01,Manitoba,Unknown,Woman,10,10,13000,3000
+2026-08-01,Manitoba,Unknown,Man,30,10,23000,4000
+2026-08-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2026-08-01,Saskatchewan,65 - 74,Woman,60280,14190,44981000,8225000
+2026-08-01,Saskatchewan,65 - 74,Man,57130,13250,42820000,7802000
+2026-08-01,Saskatchewan,65 - 74,Unknown / Other,730,270,535000,227000
+2026-08-01,Saskatchewan,75+,Woman,52840,18190,43277000,9301000
+2026-08-01,Saskatchewan,75+,Man,41640,11050,34268000,5159000
+2026-08-01,Saskatchewan,75+,Unknown / Other,0,0,0,0
+2026-08-01,Saskatchewan,Unknown,Woman,20,10,15000,2000
+2026-08-01,Saskatchewan,Unknown,Man,20,0,17000,0
+2026-08-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2026-08-01,Alberta,65 - 74,Woman,208870,56560,150412000,34746000
+2026-08-01,Alberta,65 - 74,Man,197000,49680,142930000,29626000
+2026-08-01,Alberta,65 - 74,Unknown / Other,2880,1070,1976000,852000
+2026-08-01,Alberta,75+,Woman,173250,60550,134778000,39181000
+2026-08-01,Alberta,75+,Man,139320,38120,109622000,21525000
+2026-08-01,Alberta,75+,Unknown / Other,120,80,45000,93000
+2026-08-01,Alberta,Unknown,Woman,70,30,47000,20000
+2026-08-01,Alberta,Unknown,Man,90,30,67000,21000
+2026-08-01,Alberta,Unknown,Unknown / Other,10,0,2000,0
+2026-08-01,British Columbia,65 - 74,Woman,290790,86760,203665000,57440000
+2026-08-01,British Columbia,65 - 74,Man,259060,74390,183765000,48087000
+2026-08-01,British Columbia,65 - 74,Unknown / Other,4230,1590,2868000,1274000
+2026-08-01,British Columbia,75+,Woman,284990,99350,214103000,72675000
+2026-08-01,British Columbia,75+,Man,233270,66810,177312000,44082000
+2026-08-01,British Columbia,75+,Unknown / Other,160,100,55000,110000
+2026-08-01,British Columbia,Unknown,Woman,110,50,79000,21000
+2026-08-01,British Columbia,Unknown,Man,120,40,80000,20000
+2026-08-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2026-08-01,Yukon,65 - 74,Woman,2030,410,1509000,237000
+2026-08-01,Yukon,65 - 74,Man,2100,520,1565000,322000
+2026-08-01,Yukon,65 - 74,Unknown / Other,30,20,21000,9000
+2026-08-01,Yukon,75+,Woman,1330,370,1078000,203000
+2026-08-01,Yukon,75+,Man,1380,340,1129000,169000
+2026-08-01,Yukon,75+,Unknown / Other,0,0,0,0
+2026-08-01,Yukon,Unknown,Woman,0,0,0,0
+2026-08-01,Yukon,Unknown,Man,0,0,0,0
+2026-08-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2026-08-01,Northwest Territories,65 - 74,Woman,1400,350,1045000,226000
+2026-08-01,Northwest Territories,65 - 74,Man,1550,410,1166000,291000
+2026-08-01,Northwest Territories,65 - 74,Unknown / Other,30,10,25000,9000
+2026-08-01,Northwest Territories,75+,Woman,850,340,680000,225000
+2026-08-01,Northwest Territories,75+,Man,860,300,705000,183000
+2026-08-01,Northwest Territories,75+,Unknown / Other,0,0,0,0
+2026-08-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2026-08-01,Northwest Territories,Unknown,Man,0,0,0,0
+2026-08-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2026-08-01,Nunavut,65 - 74,Woman,620,190,466000,109000
+2026-08-01,Nunavut,65 - 74,Man,690,190,521000,131000
+2026-08-01,Nunavut,65 - 74,Unknown / Other,20,10,14000,5000
+2026-08-01,Nunavut,75+,Woman,340,150,283000,85000
+2026-08-01,Nunavut,75+,Man,340,90,284000,43000
+2026-08-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2026-08-01,Nunavut,Unknown,Woman,0,0,0,0
+2026-08-01,Nunavut,Unknown,Man,0,0,0,0
+2026-08-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2026-08-01,Outside Canada,65 - 74,Woman,24560,80,10163000,61000
+2026-08-01,Outside Canada,65 - 74,Man,23370,110,10196000,78000
+2026-08-01,Outside Canada,65 - 74,Unknown / Other,660,10,284000,2000
+2026-08-01,Outside Canada,75+,Woman,50790,150,19808000,137000
+2026-08-01,Outside Canada,75+,Man,50210,80,19775000,67000
+2026-08-01,Outside Canada,75+,Unknown / Other,40,0,17000,0
+2026-08-01,Outside Canada,Unknown,Woman,0,0,0,0
+2026-08-01,Outside Canada,Unknown,Man,10,10,4000,1000
+2026-08-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2026-08-01,Unknown Residence,65 - 74,Woman,3380,1730,2446000,1430000
+2026-08-01,Unknown Residence,65 - 74,Man,3650,2070,2666000,1735000
+2026-08-01,Unknown Residence,65 - 74,Unknown / Other,540,160,372000,120000
+2026-08-01,Unknown Residence,75+,Woman,2910,1950,2270000,1539000
+2026-08-01,Unknown Residence,75+,Man,2040,1400,1614000,1073000
+2026-08-01,Unknown Residence,75+,Unknown / Other,20,10,8000,10000
+2026-08-01,Unknown Residence,Unknown,Woman,10,10,2000,2000
+2026-08-01,Unknown Residence,Unknown,Man,10,10,2000,1000
+2026-08-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2026-08-01,Total,,,7818470,2478620,5800132000,1548063000
+2026-09-01,Newfoundland and Labrador,65 - 74,Woman,39590,15100,29746000,8161000
+2026-09-01,Newfoundland and Labrador,65 - 74,Man,37040,12740,27893000,6731000
+2026-09-01,Newfoundland and Labrador,65 - 74,Unknown / Other,450,190,343000,140000
+2026-09-01,Newfoundland and Labrador,75+,Woman,33260,18570,27474000,10115000
+2026-09-01,Newfoundland and Labrador,75+,Man,27250,12750,22524000,5791000
+2026-09-01,Newfoundland and Labrador,75+,Unknown / Other,0,0,0,0
+2026-09-01,Newfoundland and Labrador,Unknown,Woman,10,0,9000,0
+2026-09-01,Newfoundland and Labrador,Unknown,Man,10,0,10000,0
+2026-09-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2026-09-01,Prince Edward Island,65 - 74,Woman,10700,2970,7995000,1525000
+2026-09-01,Prince Edward Island,65 - 74,Man,9470,2330,7097000,1199000
+2026-09-01,Prince Edward Island,65 - 74,Unknown / Other,100,30,70000,21000
+2026-09-01,Prince Edward Island,75+,Woman,9490,4010,7785000,2103000
+2026-09-01,Prince Edward Island,75+,Man,7480,2490,6150000,1109000
+2026-09-01,Prince Edward Island,75+,Unknown / Other,0,0,0,0
+2026-09-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2026-09-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2026-09-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2026-09-01,Nova Scotia,65 - 74,Woman,68440,21320,51137000,11283000
+2026-09-01,Nova Scotia,65 - 74,Man,61440,18400,45990000,9773000
+2026-09-01,Nova Scotia,65 - 74,Unknown / Other,910,380,684000,290000
+2026-09-01,Nova Scotia,75+,Woman,60870,24570,49911000,12305000
+2026-09-01,Nova Scotia,75+,Man,47860,15560,39278000,6488000
+2026-09-01,Nova Scotia,75+,Unknown / Other,0,0,0,0
+2026-09-01,Nova Scotia,Unknown,Woman,30,10,17000,4000
+2026-09-01,Nova Scotia,Unknown,Man,20,10,14000,5000
+2026-09-01,Nova Scotia,Unknown,Unknown / Other,10,10,2000,1000
+2026-09-01,New Brunswick,65 - 74,Woman,56310,20280,42134000,10912000
+2026-09-01,New Brunswick,65 - 74,Man,52170,17470,39135000,9426000
+2026-09-01,New Brunswick,65 - 74,Unknown / Other,760,330,567000,241000
+2026-09-01,New Brunswick,75+,Woman,49070,23740,40310000,12646000
+2026-09-01,New Brunswick,75+,Man,39750,15860,32715000,7123000
+2026-09-01,New Brunswick,75+,Unknown / Other,10,10,6000,3000
+2026-09-01,New Brunswick,Unknown,Woman,20,10,10000,3000
+2026-09-01,New Brunswick,Unknown,Man,10,0,14000,0
+2026-09-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2026-09-01,Quebec,65 - 74,Woman,523350,177360,386814000,104082000
+2026-09-01,Quebec,65 - 74,Man,487410,156990,361765000,92224000
+2026-09-01,Quebec,65 - 74,Unknown / Other,2370,210,1729000,164000
+2026-09-01,Quebec,75+,Woman,511690,234540,412937000,137213000
+2026-09-01,Quebec,75+,Man,398680,145540,323193000,71154000
+2026-09-01,Quebec,75+,Unknown / Other,30,10,16000,6000
+2026-09-01,Quebec,Unknown,Woman,130,50,105000,30000
+2026-09-01,Quebec,Unknown,Man,150,50,117000,29000
+2026-09-01,Quebec,Unknown,Unknown / Other,0,0,0,0
+2026-09-01,Ontario,65 - 74,Woman,782610,239950,548610000,165091000
+2026-09-01,Ontario,65 - 74,Man,698570,206740,491532000,139984000
+2026-09-01,Ontario,65 - 74,Unknown / Other,16080,6490,10855000,5547000
+2026-09-01,Ontario,75+,Woman,771150,268690,581410000,201783000
+2026-09-01,Ontario,75+,Man,595640,166070,454020000,109294000
+2026-09-01,Ontario,75+,Unknown / Other,680,460,267000,611000
+2026-09-01,Ontario,Unknown,Woman,190,80,138000,58000
+2026-09-01,Ontario,Unknown,Man,240,100,168000,64000
+2026-09-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2026-09-01,Manitoba,65 - 74,Woman,69680,18390,50959000,10685000
+2026-09-01,Manitoba,65 - 74,Man,64300,16740,47066000,9877000
+2026-09-01,Manitoba,65 - 74,Unknown / Other,950,400,670000,314000
+2026-09-01,Manitoba,75+,Woman,64450,22890,51791000,12385000
+2026-09-01,Manitoba,75+,Man,48600,13000,39294000,6222000
+2026-09-01,Manitoba,75+,Unknown / Other,20,10,8000,10000
+2026-09-01,Manitoba,Unknown,Woman,20,10,11000,4000
+2026-09-01,Manitoba,Unknown,Man,20,0,18000,0
+2026-09-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2026-09-01,Saskatchewan,65 - 74,Woman,60430,14470,45082000,8447000
+2026-09-01,Saskatchewan,65 - 74,Man,57210,13540,42887000,8036000
+2026-09-01,Saskatchewan,65 - 74,Unknown / Other,820,340,599000,280000
+2026-09-01,Saskatchewan,75+,Woman,52960,18370,43370000,9459000
+2026-09-01,Saskatchewan,75+,Man,41790,11190,34387000,5244000
+2026-09-01,Saskatchewan,75+,Unknown / Other,10,10,6000,7000
+2026-09-01,Saskatchewan,Unknown,Woman,20,10,11000,2000
+2026-09-01,Saskatchewan,Unknown,Man,20,0,16000,0
+2026-09-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2026-09-01,Alberta,65 - 74,Woman,209690,57670,150974000,35664000
+2026-09-01,Alberta,65 - 74,Man,197490,50900,143281000,30575000
+2026-09-01,Alberta,65 - 74,Unknown / Other,3110,1210,2138000,962000
+2026-09-01,Alberta,75+,Woman,173890,61520,135277000,39933000
+2026-09-01,Alberta,75+,Man,139900,38810,110085000,21991000
+2026-09-01,Alberta,75+,Unknown / Other,120,80,48000,100000
+2026-09-01,Alberta,Unknown,Woman,50,30,35000,17000
+2026-09-01,Alberta,Unknown,Man,70,20,52000,15000
+2026-09-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2026-09-01,British Columbia,65 - 74,Woman,291430,88430,204049000,58758000
+2026-09-01,British Columbia,65 - 74,Man,259560,76100,184127000,49408000
+2026-09-01,British Columbia,65 - 74,Unknown / Other,4620,1840,3120000,1480000
+2026-09-01,British Columbia,75+,Woman,285970,100930,214859000,74020000
+2026-09-01,British Columbia,75+,Man,234060,68060,177913000,45011000
+2026-09-01,British Columbia,75+,Unknown / Other,180,110,63000,134000
+2026-09-01,British Columbia,Unknown,Woman,80,30,62000,20000
+2026-09-01,British Columbia,Unknown,Man,90,40,60000,18000
+2026-09-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2026-09-01,Yukon,65 - 74,Woman,2040,410,1515000,241000
+2026-09-01,Yukon,65 - 74,Man,2090,530,1558000,333000
+2026-09-01,Yukon,65 - 74,Unknown / Other,40,20,24000,9000
+2026-09-01,Yukon,75+,Woman,1340,390,1084000,211000
+2026-09-01,Yukon,75+,Man,1380,340,1136000,170000
+2026-09-01,Yukon,75+,Unknown / Other,0,0,0,0
+2026-09-01,Yukon,Unknown,Woman,0,0,0,0
+2026-09-01,Yukon,Unknown,Man,0,0,0,0
+2026-09-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2026-09-01,Northwest Territories,65 - 74,Woman,1410,360,1049000,227000
+2026-09-01,Northwest Territories,65 - 74,Man,1570,430,1178000,304000
+2026-09-01,Northwest Territories,65 - 74,Unknown / Other,40,20,29000,12000
+2026-09-01,Northwest Territories,75+,Woman,840,340,684000,231000
+2026-09-01,Northwest Territories,75+,Man,850,300,707000,186000
+2026-09-01,Northwest Territories,75+,Unknown / Other,0,0,0,0
+2026-09-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2026-09-01,Northwest Territories,Unknown,Man,0,0,0,0
+2026-09-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2026-09-01,Nunavut,65 - 74,Woman,610,190,464000,109000
+2026-09-01,Nunavut,65 - 74,Man,700,210,526000,137000
+2026-09-01,Nunavut,65 - 74,Unknown / Other,20,0,15000,0
+2026-09-01,Nunavut,75+,Woman,330,140,283000,85000
+2026-09-01,Nunavut,75+,Man,340,80,287000,44000
+2026-09-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2026-09-01,Nunavut,Unknown,Woman,0,0,0,0
+2026-09-01,Nunavut,Unknown,Man,0,0,0,0
+2026-09-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2026-09-01,Outside Canada,65 - 74,Woman,24730,100,10255000,72000
+2026-09-01,Outside Canada,65 - 74,Man,23670,140,10362000,98000
+2026-09-01,Outside Canada,65 - 74,Unknown / Other,710,0,317000,0
+2026-09-01,Outside Canada,75+,Woman,51290,170,20023000,158000
+2026-09-01,Outside Canada,75+,Man,50700,90,20011000,77000
+2026-09-01,Outside Canada,75+,Unknown / Other,40,0,20000,0
+2026-09-01,Outside Canada,Unknown,Woman,10,10,3000,1000
+2026-09-01,Outside Canada,Unknown,Man,0,0,0,0
+2026-09-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2026-09-01,Unknown Residence,65 - 74,Woman,3460,1770,2500000,1468000
+2026-09-01,Unknown Residence,65 - 74,Man,3710,2110,2698000,1752000
+2026-09-01,Unknown Residence,65 - 74,Unknown / Other,600,200,408000,149000
+2026-09-01,Unknown Residence,75+,Woman,2870,1940,2250000,1545000
+2026-09-01,Unknown Residence,75+,Man,2030,1400,1597000,1071000
+2026-09-01,Unknown Residence,75+,Unknown / Other,10,10,7000,12000
+2026-09-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2026-09-01,Unknown Residence,Unknown,Man,10,10,2000,1000
+2026-09-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2026-09-01,Total,,,7840700,2519370,5816043000,1582544000
+2026-10-01,Newfoundland and Labrador,65 - 74,Woman,39570,15220,30140000,8331000
+2026-10-01,Newfoundland and Labrador,65 - 74,Man,36980,12820,28237000,6883000
+2026-10-01,Newfoundland and Labrador,65 - 74,Unknown / Other,480,200,372000,152000
+2026-10-01,Newfoundland and Labrador,75+,Woman,33440,18810,28004000,10447000
+2026-10-01,Newfoundland and Labrador,75+,Man,27370,12920,22950000,5984000
+2026-10-01,Newfoundland and Labrador,75+,Unknown / Other,0,0,0,0
+2026-10-01,Newfoundland and Labrador,Unknown,Woman,0,0,0,0
+2026-10-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2026-10-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2026-10-01,Prince Edward Island,65 - 74,Woman,10700,3010,8106000,1574000
+2026-10-01,Prince Edward Island,65 - 74,Man,9470,2370,7195000,1242000
+2026-10-01,Prince Edward Island,65 - 74,Unknown / Other,110,40,80000,29000
+2026-10-01,Prince Edward Island,75+,Woman,9520,4050,7921000,2158000
+2026-10-01,Prince Edward Island,75+,Man,7510,2530,6263000,1149000
+2026-10-01,Prince Edward Island,75+,Unknown / Other,0,0,0,0
+2026-10-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2026-10-01,Prince Edward Island,Unknown,Man,0,0,0,0
+2026-10-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2026-10-01,Nova Scotia,65 - 74,Woman,68490,21620,51897000,11620000
+2026-10-01,Nova Scotia,65 - 74,Man,61510,18710,46676000,10094000
+2026-10-01,Nova Scotia,65 - 74,Unknown / Other,980,420,741000,325000
+2026-10-01,Nova Scotia,75+,Woman,61060,24950,50777000,12745000
+2026-10-01,Nova Scotia,75+,Man,48030,15810,39974000,6721000
+2026-10-01,Nova Scotia,75+,Unknown / Other,0,0,0,0
+2026-10-01,Nova Scotia,Unknown,Woman,10,10,2000,1000
+2026-10-01,Nova Scotia,Unknown,Man,10,10,4000,2000
+2026-10-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2026-10-01,New Brunswick,65 - 74,Woman,56350,20490,42750000,11216000
+2026-10-01,New Brunswick,65 - 74,Man,52250,17660,39735000,9701000
+2026-10-01,New Brunswick,65 - 74,Unknown / Other,840,360,641000,277000
+2026-10-01,New Brunswick,75+,Woman,49260,24040,41025000,13044000
+2026-10-01,New Brunswick,75+,Man,39900,16120,33295000,7379000
+2026-10-01,New Brunswick,75+,Unknown / Other,10,10,6000,3000
+2026-10-01,New Brunswick,Unknown,Woman,0,0,0,0
+2026-10-01,New Brunswick,Unknown,Man,0,0,0,0
+2026-10-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2026-10-01,Quebec,65 - 74,Woman,523900,179460,392614000,106979000
+2026-10-01,Quebec,65 - 74,Man,487870,159180,367172000,95054000
+2026-10-01,Quebec,65 - 74,Unknown / Other,2660,340,1962000,267000
+2026-10-01,Quebec,75+,Woman,513690,237640,420355000,141538000
+2026-10-01,Quebec,75+,Man,400550,147940,329279000,73633000
+2026-10-01,Quebec,75+,Unknown / Other,30,0,17000,0
+2026-10-01,Quebec,Unknown,Woman,20,10,12000,4000
+2026-10-01,Quebec,Unknown,Man,20,10,14000,3000
+2026-10-01,Quebec,Unknown,Unknown / Other,10,10,2000,1000
+2026-10-01,Ontario,65 - 74,Woman,783080,243550,556628000,170082000
+2026-10-01,Ontario,65 - 74,Man,698960,210530,498721000,144675000
+2026-10-01,Ontario,65 - 74,Unknown / Other,17420,7320,11924000,6332000
+2026-10-01,Ontario,75+,Woman,774070,272750,591842000,207775000
+2026-10-01,Ontario,75+,Man,598150,169200,462337000,112952000
+2026-10-01,Ontario,75+,Unknown / Other,730,520,286000,684000
+2026-10-01,Ontario,Unknown,Woman,40,30,26000,24000
+2026-10-01,Ontario,Unknown,Man,30,30,20000,22000
+2026-10-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2026-10-01,Manitoba,65 - 74,Woman,69690,18710,51673000,11047000
+2026-10-01,Manitoba,65 - 74,Man,64380,17100,47763000,10238000
+2026-10-01,Manitoba,65 - 74,Unknown / Other,1020,450,732000,357000
+2026-10-01,Manitoba,75+,Woman,64730,23280,52752000,12801000
+2026-10-01,Manitoba,75+,Man,48830,13240,40033000,6460000
+2026-10-01,Manitoba,75+,Unknown / Other,10,10,8000,10000
+2026-10-01,Manitoba,Unknown,Woman,0,0,0,0
+2026-10-01,Manitoba,Unknown,Man,0,0,0,0
+2026-10-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2026-10-01,Saskatchewan,65 - 74,Woman,60510,14690,45761000,8723000
+2026-10-01,Saskatchewan,65 - 74,Man,57230,13810,43503000,8340000
+2026-10-01,Saskatchewan,65 - 74,Unknown / Other,870,370,648000,319000
+2026-10-01,Saskatchewan,75+,Woman,53140,18650,44134000,9769000
+2026-10-01,Saskatchewan,75+,Man,42000,11380,35050000,5433000
+2026-10-01,Saskatchewan,75+,Unknown / Other,10,0,6000,0
+2026-10-01,Saskatchewan,Unknown,Woman,0,0,0,0
+2026-10-01,Saskatchewan,Unknown,Man,0,0,0,0
+2026-10-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2026-10-01,Alberta,65 - 74,Woman,210330,58660,153519000,36860000
+2026-10-01,Alberta,65 - 74,Man,197990,51920,145622000,31746000
+2026-10-01,Alberta,65 - 74,Unknown / Other,3340,1350,2317000,1070000
+2026-10-01,Alberta,75+,Woman,174680,62590,137774000,41249000
+2026-10-01,Alberta,75+,Man,140650,39580,112237000,22771000
+2026-10-01,Alberta,75+,Unknown / Other,140,90,56000,108000
+2026-10-01,Alberta,Unknown,Woman,0,0,0,0
+2026-10-01,Alberta,Unknown,Man,10,10,7000,2000
+2026-10-01,Alberta,Unknown,Unknown / Other,0,0,0,0
+2026-10-01,British Columbia,65 - 74,Woman,291810,89810,207134000,60603000
+2026-10-01,British Columbia,65 - 74,Man,259860,77490,186903000,51101000
+2026-10-01,British Columbia,65 - 74,Unknown / Other,4950,2050,3370000,1682000
+2026-10-01,British Columbia,75+,Woman,287320,102650,218908000,76336000
+2026-10-01,British Columbia,75+,Man,235120,69290,181249000,46445000
+2026-10-01,British Columbia,75+,Unknown / Other,200,130,72000,162000
+2026-10-01,British Columbia,Unknown,Woman,20,10,14000,6000
+2026-10-01,British Columbia,Unknown,Man,10,0,12000,0
+2026-10-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2026-10-01,Yukon,65 - 74,Woman,2040,420,1540000,248000
+2026-10-01,Yukon,65 - 74,Man,2100,550,1585000,347000
+2026-10-01,Yukon,65 - 74,Unknown / Other,30,10,25000,10000
+2026-10-01,Yukon,75+,Woman,1350,400,1110000,226000
+2026-10-01,Yukon,75+,Man,1380,340,1155000,174000
+2026-10-01,Yukon,75+,Unknown / Other,0,0,0,0
+2026-10-01,Yukon,Unknown,Woman,0,0,0,0
+2026-10-01,Yukon,Unknown,Man,0,0,0,0
+2026-10-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2026-10-01,Northwest Territories,65 - 74,Woman,1410,360,1066000,233000
+2026-10-01,Northwest Territories,65 - 74,Man,1570,440,1195000,315000
+2026-10-01,Northwest Territories,65 - 74,Unknown / Other,40,20,31000,13000
+2026-10-01,Northwest Territories,75+,Woman,860,350,704000,240000
+2026-10-01,Northwest Territories,75+,Man,850,300,718000,188000
+2026-10-01,Northwest Territories,75+,Unknown / Other,0,0,0,0
+2026-10-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2026-10-01,Northwest Territories,Unknown,Man,0,0,0,0
+2026-10-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2026-10-01,Nunavut,65 - 74,Woman,620,190,480000,113000
+2026-10-01,Nunavut,65 - 74,Man,690,200,530000,139000
+2026-10-01,Nunavut,65 - 74,Unknown / Other,20,0,16000,0
+2026-10-01,Nunavut,75+,Woman,340,150,287000,92000
+2026-10-01,Nunavut,75+,Man,350,100,295000,48000
+2026-10-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2026-10-01,Nunavut,Unknown,Woman,0,0,0,0
+2026-10-01,Nunavut,Unknown,Man,0,0,0,0
+2026-10-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2026-10-01,Outside Canada,65 - 74,Woman,24910,120,10489000,91000
+2026-10-01,Outside Canada,65 - 74,Man,23910,150,10632000,109000
+2026-10-01,Outside Canada,65 - 74,Unknown / Other,770,0,348000,0
+2026-10-01,Outside Canada,75+,Woman,51630,170,20453000,168000
+2026-10-01,Outside Canada,75+,Man,51060,100,20474000,90000
+2026-10-01,Outside Canada,75+,Unknown / Other,50,0,22000,0
+2026-10-01,Outside Canada,Unknown,Woman,0,0,0,0
+2026-10-01,Outside Canada,Unknown,Man,0,0,0,0
+2026-10-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2026-10-01,Unknown Residence,65 - 74,Woman,3550,1800,2599000,1510000
+2026-10-01,Unknown Residence,65 - 74,Man,3750,2130,2764000,1796000
+2026-10-01,Unknown Residence,65 - 74,Unknown / Other,670,250,463000,188000
+2026-10-01,Unknown Residence,75+,Woman,2850,1950,2259000,1573000
+2026-10-01,Unknown Residence,75+,Man,1990,1380,1594000,1083000
+2026-10-01,Unknown Residence,75+,Unknown / Other,20,10,7000,14000
+2026-10-01,Unknown Residence,Unknown,Woman,0,0,0,0
+2026-10-01,Unknown Residence,Unknown,Man,0,0,0,0
+2026-10-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2026-10-01,Total,,,7862870,2559930,5914146000,1633808000
+2026-11-01,Newfoundland and Labrador,65 - 74,Woman,39520,15120,30102000,8294000
+2026-11-01,Newfoundland and Labrador,65 - 74,Man,36940,12770,28208000,6860000
+2026-11-01,Newfoundland and Labrador,65 - 74,Unknown / Other,520,220,397000,164000
+2026-11-01,Newfoundland and Labrador,75+,Woman,33600,18880,28143000,10513000
+2026-11-01,Newfoundland and Labrador,75+,Man,27470,12940,23033000,6004000
+2026-11-01,Newfoundland and Labrador,75+,Unknown / Other,0,0,0,0
+2026-11-01,Newfoundland and Labrador,Unknown,Woman,0,0,0,0
+2026-11-01,Newfoundland and Labrador,Unknown,Man,0,0,0,0
+2026-11-01,Newfoundland and Labrador,Unknown,Unknown / Other,0,0,0,0
+2026-11-01,Prince Edward Island,65 - 74,Woman,10710,3000,8111000,1574000
+2026-11-01,Prince Edward Island,65 - 74,Man,9450,2370,7181000,1247000
+2026-11-01,Prince Edward Island,65 - 74,Unknown / Other,110,30,87000,32000
+2026-11-01,Prince Edward Island,75+,Woman,9550,4070,7941000,2171000
+2026-11-01,Prince Edward Island,75+,Man,7540,2540,6282000,1155000
+2026-11-01,Prince Edward Island,75+,Unknown / Other,0,0,0,0
+2026-11-01,Prince Edward Island,Unknown,Woman,0,0,0,0
+2026-11-01,Prince Edward Island,Unknown,Man,10,10,2000,1000
+2026-11-01,Prince Edward Island,Unknown,Unknown / Other,0,0,0,0
+2026-11-01,Nova Scotia,65 - 74,Woman,68470,21600,51884000,11641000
+2026-11-01,Nova Scotia,65 - 74,Man,61560,18700,46726000,10129000
+2026-11-01,Nova Scotia,65 - 74,Unknown / Other,1040,450,785000,346000
+2026-11-01,Nova Scotia,75+,Woman,61300,25060,50966000,12806000
+2026-11-01,Nova Scotia,75+,Man,48160,15890,40076000,6757000
+2026-11-01,Nova Scotia,75+,Unknown / Other,0,0,0,0
+2026-11-01,Nova Scotia,Unknown,Woman,10,10,7000,3000
+2026-11-01,Nova Scotia,Unknown,Man,10,10,8000,3000
+2026-11-01,Nova Scotia,Unknown,Unknown / Other,0,0,0,0
+2026-11-01,New Brunswick,65 - 74,Woman,56350,20490,42749000,11230000
+2026-11-01,New Brunswick,65 - 74,Man,52200,17670,39698000,9708000
+2026-11-01,New Brunswick,65 - 74,Unknown / Other,910,400,695000,306000
+2026-11-01,New Brunswick,75+,Woman,49430,24130,41173000,13124000
+2026-11-01,New Brunswick,75+,Man,40020,16150,33397000,7411000
+2026-11-01,New Brunswick,75+,Unknown / Other,10,10,6000,3000
+2026-11-01,New Brunswick,Unknown,Woman,10,10,4000,4000
+2026-11-01,New Brunswick,Unknown,Man,0,0,0,0
+2026-11-01,New Brunswick,Unknown,Unknown / Other,0,0,0,0
+2026-11-01,Quebec,65 - 74,Woman,524120,179310,392784000,107054000
+2026-11-01,Quebec,65 - 74,Man,487910,159170,367204000,95293000
+2026-11-01,Quebec,65 - 74,Unknown / Other,2950,480,2180000,375000
+2026-11-01,Quebec,75+,Woman,515130,238380,421535000,142160000
+2026-11-01,Quebec,75+,Man,402010,148570,330483000,74040000
+2026-11-01,Quebec,75+,Unknown / Other,30,0,18000,0
+2026-11-01,Quebec,Unknown,Woman,60,30,46000,13000
+2026-11-01,Quebec,Unknown,Man,80,20,64000,10000
+2026-11-01,Quebec,Unknown,Unknown / Other,10,10,2000,1000
+2026-11-01,Ontario,65 - 74,Woman,783210,244280,556728000,170736000
+2026-11-01,Ontario,65 - 74,Man,698970,211220,498779000,145308000
+2026-11-01,Ontario,65 - 74,Unknown / Other,18550,7950,12692000,6906000
+2026-11-01,Ontario,75+,Woman,776620,274130,593789000,208878000
+2026-11-01,Ontario,75+,Man,600310,170290,464001000,113729000
+2026-11-01,Ontario,75+,Unknown / Other,780,560,303000,734000
+2026-11-01,Ontario,Unknown,Woman,100,40,75000,37000
+2026-11-01,Ontario,Unknown,Man,100,50,71000,38000
+2026-11-01,Ontario,Unknown,Unknown / Other,0,0,0,0
+2026-11-01,Manitoba,65 - 74,Woman,69750,18810,51705000,11129000
+2026-11-01,Manitoba,65 - 74,Man,64490,17190,47837000,10317000
+2026-11-01,Manitoba,65 - 74,Unknown / Other,1100,500,785000,389000
+2026-11-01,Manitoba,75+,Woman,65000,23400,52967000,12883000
+2026-11-01,Manitoba,75+,Man,49070,13360,40229000,6535000
+2026-11-01,Manitoba,75+,Unknown / Other,20,20,8000,13000
+2026-11-01,Manitoba,Unknown,Woman,20,10,10000,3000
+2026-11-01,Manitoba,Unknown,Man,20,10,12000,3000
+2026-11-01,Manitoba,Unknown,Unknown / Other,0,0,0,0
+2026-11-01,Saskatchewan,65 - 74,Woman,60570,14780,45798000,8812000
+2026-11-01,Saskatchewan,65 - 74,Man,57250,13890,43514000,8416000
+2026-11-01,Saskatchewan,65 - 74,Unknown / Other,940,410,693000,340000
+2026-11-01,Saskatchewan,75+,Woman,53320,18690,44287000,9807000
+2026-11-01,Saskatchewan,75+,Man,42180,11460,35196000,5477000
+2026-11-01,Saskatchewan,75+,Unknown / Other,10,0,6000,0
+2026-11-01,Saskatchewan,Unknown,Woman,10,10,6000,3000
+2026-11-01,Saskatchewan,Unknown,Man,0,0,0,0
+2026-11-01,Saskatchewan,Unknown,Unknown / Other,0,0,0,0
+2026-11-01,Alberta,65 - 74,Woman,210890,59050,153886000,37162000
+2026-11-01,Alberta,65 - 74,Man,198390,52330,145883000,32045000
+2026-11-01,Alberta,65 - 74,Unknown / Other,3610,1470,2505000,1163000
+2026-11-01,Alberta,75+,Woman,175540,63000,138449000,41585000
+2026-11-01,Alberta,75+,Man,141390,39900,112829000,22969000
+2026-11-01,Alberta,75+,Unknown / Other,140,90,61000,114000
+2026-11-01,Alberta,Unknown,Woman,30,20,21000,13000
+2026-11-01,Alberta,Unknown,Man,30,10,20000,7000
+2026-11-01,Alberta,Unknown,Unknown / Other,10,10,3000,2000
+2026-11-01,British Columbia,65 - 74,Woman,292030,90210,207289000,60872000
+2026-11-01,British Columbia,65 - 74,Man,259950,77820,186948000,51365000
+2026-11-01,British Columbia,65 - 74,Unknown / Other,5300,2230,3599000,1825000
+2026-11-01,British Columbia,75+,Woman,288650,103350,219899000,76887000
+2026-11-01,British Columbia,75+,Man,236300,69870,182167000,46836000
+2026-11-01,British Columbia,75+,Unknown / Other,220,150,77000,172000
+2026-11-01,British Columbia,Unknown,Woman,40,20,29000,16000
+2026-11-01,British Columbia,Unknown,Man,30,20,27000,14000
+2026-11-01,British Columbia,Unknown,Unknown / Other,0,0,0,0
+2026-11-01,Yukon,65 - 74,Woman,2050,420,1541000,250000
+2026-11-01,Yukon,65 - 74,Man,2100,550,1589000,348000
+2026-11-01,Yukon,65 - 74,Unknown / Other,30,10,28000,11000
+2026-11-01,Yukon,75+,Woman,1350,400,1118000,225000
+2026-11-01,Yukon,75+,Man,1390,350,1160000,179000
+2026-11-01,Yukon,75+,Unknown / Other,0,0,0,0
+2026-11-01,Yukon,Unknown,Woman,0,0,0,0
+2026-11-01,Yukon,Unknown,Man,0,0,0,0
+2026-11-01,Yukon,Unknown,Unknown / Other,0,0,0,0
+2026-11-01,Northwest Territories,65 - 74,Woman,1400,360,1068000,234000
+2026-11-01,Northwest Territories,65 - 74,Man,1570,440,1192000,317000
+2026-11-01,Northwest Territories,65 - 74,Unknown / Other,50,20,32000,15000
+2026-11-01,Northwest Territories,75+,Woman,870,360,713000,241000
+2026-11-01,Northwest Territories,75+,Man,860,310,726000,191000
+2026-11-01,Northwest Territories,75+,Unknown / Other,0,0,0,0
+2026-11-01,Northwest Territories,Unknown,Woman,0,0,0,0
+2026-11-01,Northwest Territories,Unknown,Man,0,0,0,0
+2026-11-01,Northwest Territories,Unknown,Unknown / Other,0,0,0,0
+2026-11-01,Nunavut,65 - 74,Woman,620,190,480000,115000
+2026-11-01,Nunavut,65 - 74,Man,700,210,535000,143000
+2026-11-01,Nunavut,65 - 74,Unknown / Other,30,10,19000,6000
+2026-11-01,Nunavut,75+,Woman,340,160,287000,93000
+2026-11-01,Nunavut,75+,Man,340,100,290000,50000
+2026-11-01,Nunavut,75+,Unknown / Other,0,0,0,0
+2026-11-01,Nunavut,Unknown,Woman,0,0,0,0
+2026-11-01,Nunavut,Unknown,Man,0,0,0,0
+2026-11-01,Nunavut,Unknown,Unknown / Other,0,0,0,0
+2026-11-01,Outside Canada,65 - 74,Woman,24950,130,10526000,100000
+2026-11-01,Outside Canada,65 - 74,Man,24010,160,10706000,118000
+2026-11-01,Outside Canada,65 - 74,Unknown / Other,840,10,382000,2000
+2026-11-01,Outside Canada,75+,Woman,51960,190,20608000,190000
+2026-11-01,Outside Canada,75+,Man,51290,120,20603000,101000
+2026-11-01,Outside Canada,75+,Unknown / Other,60,10,25000,2000
+2026-11-01,Outside Canada,Unknown,Woman,0,0,0,0
+2026-11-01,Outside Canada,Unknown,Man,0,0,0,0
+2026-11-01,Outside Canada,Unknown,Unknown / Other,0,0,0,0
+2026-11-01,Unknown Residence,65 - 74,Woman,3660,1830,2681000,1537000
+2026-11-01,Unknown Residence,65 - 74,Man,3800,2140,2799000,1801000
+2026-11-01,Unknown Residence,65 - 74,Unknown / Other,750,280,520000,229000
+2026-11-01,Unknown Residence,75+,Woman,2820,1930,2238000,1564000
+2026-11-01,Unknown Residence,75+,Man,1990,1390,1589000,1083000
+2026-11-01,Unknown Residence,75+,Unknown / Other,20,10,7000,15000
+2026-11-01,Unknown Residence,Unknown,Woman,10,10,2000,1000
+2026-11-01,Unknown Residence,Unknown,Man,0,0,0,0
+2026-11-01,Unknown Residence,Unknown,Unknown / Other,0,0,0,0
+2026-11-01,Total,,,7882080,2571090,5928663000,1643169000

@@ -1,0 +1,9 @@
+column,null_values,blank_values,outer_whitespace
+Month,0,0,0
+Province/Territory,0,0,0
+Age-Based Rate,0,20,0
+Gender,0,20,0
+OAS #,0,0,0
+GIS #,0,0,0
+OAS $,0,0,0
+GIS $,0,0,0
