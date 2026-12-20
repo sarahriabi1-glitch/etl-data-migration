@@ -1,298 +1,140 @@
+# OAS Data Migration & ETL Pipeline
 
+## Project Overview
 
-\# OAS Data Migration \& ETL Pipeline
+This project is an end-to-end ETL (Extract, Transform, Load) proof of concept that simulates the migration of Old Age Security (OAS) statistical data from a CSV source into a relational SQLite database.
 
+The objective is to preserve data quality, consistency and integrity throughout the migration through data profiling, business-rule validation, conditional upsert and post-migration reconciliation.
 
+## Pipeline Architecture
 
-\## Project Overview
+![ETL Pipeline Architecture](migration_architecture.png)
 
-
-
-This project demonstrates an end-to-end ETL (Extract, Transform, Load) pipeline designed to migrate Old Age Security (OAS) statistical data into a relational database.
-
-
-
-The objective is to ensure data quality, consistency, accuracy and integrity throughout the migration process while implementing validation, reconciliation and performance monitoring.
-
-
-
-\## Project Objectives
-
-
-
-\- Extract data from a CSV source.
-
-\- Clean, transform and standardize data.
-
-\- Identify missing values, duplicates and inconsistencies.
-
-\- Apply data validation and business rules.
-
-\- Load transformed data into a relational database.
-
-\- Reconcile source and target data.
-
-\- Generate data quality and migration performance reports.
-
-
-
-\## Pipeline Architecture
-
-
-
-!\[ETL Pipeline Architecture](migration\_architecture.png)
-
-
-
-\## Technologies Used
-
-
-
-\- Python
-
-\- Pandas
-
-\- SQL
-
-\- SQLite
-
-\- Jupyter Notebook
-
-\- CSV
-
-\- Git and GitHub
-
-
-
-\## Dataset
-
-
-
-The project uses Old Age Security (OAS) Monthly Statistics, a Canadian public statistical dataset.
-
-
-
-The source dataset contains approximately 2,720 records, including information related to:
-
-
-
-\- Reporting periods
-
-\- Provinces and territories
-
-\- Age-based benefit rates
-
-\- Gender
-
-\- OAS and GIS beneficiary counts
-
-\- OAS and GIS payment amounts
-
-
-
-\*\*Source:\*\* Employment and Social Development Canada (ESDC)
-
-
-
-\[Old Age Security Monthly Statistics](https://open.canada.ca/data/en/dataset/7ca30e18-619a-457a-8ee2-b9cc78938cad)
-
-
-
-\*\*Data licence:\*\* Open Government Licence - Canada
-
-
-
-\## ETL Process
-
-
-
-\### 1. Extraction
-
-
-
-\- Import the source CSV dataset.
-
-\- Inspect the data structure and column types.
-
-\- Perform initial data profiling.
-
-\- Identify missing values and potential inconsistencies.
-
-
-
-\### 2. Transformation
-
-
-
-\- Standardize column names.
-
-\- Convert data types.
-
-\- Standardize date formats.
-
-\- Handle missing values.
-
-\- Apply business rules.
-
-\- Prepare data for database integration.
-
-
-
-\### 3. Loading
-
-
-
-\- Connect to a relational database.
-
-\- Create the target table.
-
-\- Load transformed records.
-
-\- Verify the integrity of the loaded data.
-
-
-
-\### 4. Data Validation and Reconciliation
-
-
-
-\- Compare source and target records.
-
-\- Identify missing or inconsistent records.
-
-\- Verify data completeness and accuracy.
-
-\- Check for duplicate records.
-
-\- Generate validation reports.
-
-
-
-\### 5. Monitoring and Reporting
-
-
-
-The pipeline includes reporting files designed to monitor migration quality and performance:
-
-
-
-\- Source data quality report
-
-\- Migration validation report
-
-\- Migration KPI report
-
-
-
-\## Project Structure
-
-
-
-&#x20;   etl-data-migration/
-
-&#x20;   ├── data/
-
-&#x20;   │   ├── source/
-
-&#x20;   │   │   └── OAS\_Monthly\_Statistics.csv
-
-&#x20;   │   └── processed/
-
-&#x20;   │       └── OAS\_transformed.csv
-
-&#x20;   ├── database/
-
-&#x20;   ├── reports/
-
-&#x20;   │   ├── migration\_kpis.csv
-
-&#x20;   │   ├── migration\_validation.csv
-
-&#x20;   │   └── source\_quality.csv
-
-&#x20;   ├── migration\_architecture.png
-
-&#x20;   ├── OAS\_ETL\_Pipeline.ipynb
-
-&#x20;   ├── requirements.txt
-
-&#x20;   ├── .gitignore
-
-&#x20;   └── README.md
-
-
-
-\## How to Run the Project
-
-
-
-1\. Clone the repository.
-
-2\. Install the required Python dependencies.
-
-3\. Open OAS\_ETL\_Pipeline.ipynb in Jupyter Notebook.
-
-4\. Run the notebook cells sequentially.
-
-5\. Review the transformed data and migration reports.
-
-
-
-\## Migration Results
-
-
+## Migration Results
 
 | Metric | Result |
-
-|---|---:|
-
+| --- | ---: |
 | Source records | 2,720 |
-
 | Target records | 2,720 |
-
-| Record completeness | 100% |
-
+| Record count completeness | 100% |
 | Duplicate primary keys | 0 |
-
-| Numerical discrepancies | 0 |
-
+| Numerical discrepancies (reconciliation) | 0 |
 | Record-level integrity | Passed |
-
 | Source file integrity (SHA-256) | Passed |
-
 | Post-migration validation checks | 4/4 passed |
 
+These results reflect the tested dataset, covering April 2025 through November 2026.
 
+## Technologies
 
+- Python and Pandas
+- SQL and SQLite
+- Jupyter Notebook
+- CSV
+- Git and GitHub
 
+## Dataset
 
-\## Future Improvements
+The dataset contains monthly aggregate statistics on Old Age Security (OAS) and the Guaranteed Income Supplement (GIS), including the reporting month, province or territory, age group, gender, beneficiary counts and payment amounts.
 
+- **Source:** Employment and Social Development Canada (ESDC)
+- **Dataset:** [Old Age Security Monthly Statistics](https://open.canada.ca/data/en/dataset/7ca30e18-619a-457a-8ee2-b9cc78938cad)
+- **Data licence:** Open Government Licence – Canada
+- **Dataset size:** 2,720 rows and 8 columns
 
+The data are aggregate statistics, not individual beneficiary records. Monthly totals are preserved during migration; care must be taken not to double-count totals and detailed records in subsequent analyses.
 
-\- Automate pipeline execution and scheduling.
+## ETL Process
 
-\- Implement automated data quality tests.
+### 1. Extraction
 
-\- Improve logging and exception handling.
+- Import the CSV source and preserve the original values.
+- Calculate a SHA-256 fingerprint of the source file.
+- Inspect the dataset structure, column types and missing-value indicators.
 
-\- Develop incremental loading capabilities.
+### 2. Data Quality and Transformation
 
-\- Explore cloud-based deployment.
+- Check for duplicate records and composite keys.
+- Validate numerical values, non-negative counts and payment amounts.
+- Verify consistency between beneficiary counts and payment amounts.
+- Preserve intentionally blank age and gender values for monthly total records.
+- Standardize column names, dates and data types.
+- Export the transformed dataset.
 
-\- Create an interactive dashboard for migration KPIs.
+### 3. Loading
 
+- Create a relational target table with a composite primary key and non-negative value constraints.
+- Insert new records and update changed records using conditional SQL upsert.
+- Use transactions to support reliable loading.
 
+### 4. Validation and Reconciliation
 
-\## Author
+- Compare source and target record counts.
+- Reconcile numerical totals.
+- Compare records at the individual row level.
+- Verify that the original source file has not changed using SHA-256.
 
+### 5. Reporting
 
+The notebook generates a migration validation report. The repository also includes supporting migration KPI and source quality report files.
+
+## Project Structure
+
+```text
+etl-data-migration/
+├── data/
+│   ├── source/
+│   │   └── OAS_Monthly_Statistics.csv
+│   └── processed/
+│       └── OAS_transformed.csv
+├── reports/
+│   ├── migration_kpis.csv
+│   ├── migration_validation.csv
+│   └── source_quality.csv
+├── migration_architecture.png
+├── OAS_ETL_Pipeline.ipynb
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+The SQLite database directory and database file are created locally by the notebook and excluded from version control.
+
+## How to Run the Project
+
+1. Clone the repository and navigate to its root directory.
+
+   ```bash
+   git clone https://github.com/sarahriabi1-glitch/etl-data-migration.git
+   cd etl-data-migration
+   ```
+
+2. Install the Python dependencies.
+
+   ```bash
+   python -m pip install -r requirements.txt
+   ```
+
+3. Launch Jupyter Notebook.
+
+   ```bash
+   jupyter notebook OAS_ETL_Pipeline.ipynb
+   ```
+
+4. Run the notebook cells sequentially from the beginning.
+5. Review the SQLite database, transformed CSV and migration validation report.
+
+## Future Improvements
+
+- Automate pipeline execution and scheduling.
+- Implement automated data quality tests.
+- Improve logging and exception handling.
+- Extend incremental loading and monitoring capabilities.
+- Explore cloud-based deployment.
+- Create an interactive dashboard for migration KPIs.
+
+## Author
 
 Sarah Riabi
 
-
-
 Applied Data Science | Data Analytics | Business Intelligence
-
-
-
